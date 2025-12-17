@@ -1,7 +1,55 @@
 import subprocess
 import os
+import sys
+import shutil
 from typing import Optional
 from src.utils.logger import logger
+
+
+def get_ffprobe_path() -> str:
+    """
+    获取 ffprobe 可执行文件的路径
+    优先查找系统 PATH，其次查找常见 Linux 路径，最后查找项目 tools 目录
+    """
+    # 1. 检查系统 PATH
+    if shutil.which("ffprobe"):
+        return "ffprobe"
+    
+    # 2. 检查常见的 Linux 绝对路径 (解决 systemd PATH 问题)
+    common_paths = [
+        "/usr/bin/ffprobe",
+        "/usr/local/bin/ffprobe",
+        "/snap/bin/ffprobe"
+    ]
+    for path in common_paths:
+        if os.path.exists(path) and os.access(path, os.X_OK):
+            return path
+
+    # 3. 检查项目 tools 目录
+    project_root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    tools_dir = os.path.join(project_root, "tools")
+    
+    executable_name = "ffprobe.exe" if sys.platform == "win32" else "ffprobe"
+    local_ffprobe = os.path.join(tools_dir, executable_name)
+    
+    # 如果 Windows 下没有找到 .exe，尝试找无后缀的
+    if sys.platform == "win32" and not os.path.exists(local_ffprobe):
+        local_ffprobe_no_ext = os.path.join(tools_dir, "ffprobe")
+        if os.path.exists(local_ffprobe_no_ext):
+            local_ffprobe = local_ffprobe_no_ext
+
+    if os.path.exists(local_ffprobe):
+        # 确保有执行权限 (Linux/macOS)
+        if sys.platform != "win32" and not os.access(local_ffprobe, os.X_OK):
+            try:
+                os.chmod(local_ffprobe, 0o755)
+            except Exception as e:
+                logger.warning(f"无法为 {local_ffprobe} 添加执行权限: {e}")
+        return local_ffprobe
+    
+    # 4. 如果都找不到，记录详细日志并返回默认命令
+    logger.warning("未在 PATH 或 tools 目录中找到 ffprobe，将尝试直接调用 'ffprobe'")
+    return "ffprobe"
 
 
 def get_media_duration(file_path: str) -> Optional[int]:
@@ -25,9 +73,12 @@ def get_media_duration(file_path: str) -> Optional[int]:
             logger.warning(f"文件不存在: {file_path}")
             return None
             
+        # 获取 ffprobe 路径
+        ffprobe_cmd = get_ffprobe_path()
+
         # 使用 ffprobe 获取媒体信息
         cmd = [
-            "ffprobe",
+            ffprobe_cmd,
             "-v", "error",
             "-show_entries", "format=duration",
             "-of", "default=noprint_wrappers=1:nokey=1",

@@ -8,7 +8,7 @@ def test_chinese_metadata_audio():
     """测试包含中文元数据的音频文件"""
     
     # 服务器地址
-    base_url = "http://localhost:60000"
+    base_url = "https://capcuthelper.dongshangai.com"
     api_url = f"{base_url}/openapi/v1/get_audio_duration"
     
     # 测试数据 - 使用包含中文元数据的音频文件

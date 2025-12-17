@@ -124,6 +124,10 @@ Environment="PATH=/var/www/capcut-mate/.venv/bin"
 EnvironmentFile=/var/www/capcut-mate/.env
 ExecStart=/var/www/capcut-mate/.venv/bin/uvicorn main:app --host 127.0.0.1 --port 30000 --workers 4 --log-level info
 
+# 👇 关键：指定日志输出路径
+StandardOutput=append:/var/www/capcut-mate/logs/app.log
+StandardError=append:/var/www/capcut-mate/logs/error.log
+
 
 Restart=always
 RestartSec=5

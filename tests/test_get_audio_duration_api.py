@@ -8,12 +8,12 @@ def test_get_audio_duration_api():
     """测试 get_audio_duration 接口"""
     
     # 服务器地址
-    base_url = "http://localhost:60000"
+    base_url = "https://capcuthelper.dongshangai.com"
     api_url = f"{base_url}/openapi/v1/get_audio_duration"
     
     # 测试数据
     test_data = {
-        "mp3_url": "https://www.soundjay.com/misc/sounds/bell-ringing-05.wav"
+        "mp3_url": "https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3"
     }
     
     # 请求头
