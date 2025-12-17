@@ -4,11 +4,11 @@ components:
             value:
                 ReqExample:
                     audio_infos: '[{"audio_url":"https://www.jcaigc.cn/output/upload/2025-10-27-23/20251027234830.mp3","duration":23184000,"end":23184000,"start":0}]'
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
                 RespExample:
                     audio_ids:
                         - 9000bc9efb744c3196fb1d225993f43d
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
                     track_id: a2d21e5a343c4f1eba3c9234bea16658
         add_captions:
             value:
@@ -17,7 +17,7 @@ components:
                     alpha: 1
                     bold: false
                     captions: '[{"start":0,"end":10000000,"text":"你好，剪映","keyword":"好","keyword_color":"#457616","keyword_font_size":15,"font_size":15}]'
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025120615531620e864b1
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=2025120615531620e864b1
                     font_size: 15
                     has_shadow: false
                     italic: false
@@ -32,7 +32,7 @@ components:
                     transform_y: 0
                     underline: false
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025120615531620e864b1
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=2025120615531620e864b1
                     segment_ids:
                         - 64af24de7d554170a35e164715a02d56
                     segment_infos:
@@ -45,10 +45,10 @@ components:
         add_effects:
             value:
                 ReqExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
                     effect_infos: '[{"effect_title": "录制边框 III","start": 0,"end": 5000000}]'
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
                     effect_ids:
                         - 34c70fba3619444fa897110b40b39386
                     segment_ids:
@@ -58,14 +58,14 @@ components:
             value:
                 ReqExample:
                     alpha: 1
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
                     image_infos: '[{"image_url":"https://assets.jcaigc.cn/demo.png","width":1920,"height":1080,"start":0,"end":5000000,"duration":5000000,"animation":"淡入淡出","transition":"溶解","transition_duration":500000}]'
                     scale_x: 1
                     scale_y: 1
                     transform_x: 0
                     transform_y: 0
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
                     image_ids:
                         - fa67760440104ca3adacdfd694fc25da
                     segment_ids:
@@ -78,12 +78,12 @@ components:
         add_keyframes:
             value:
                 ReqExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
                     keyframes: '[{"segment_id":"81e787883bc14dbda144c4a0f49262c2","property":"KFTypePositionX","offset":0.5,"value":-0.1}]'
                 RespExample:
                     affected_segments:
                         - 81e787883bc14dbda144c4a0f49262c2
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
                     keyframes_added: 1
         add_masks:
             value:
@@ -96,7 +96,7 @@ components:
         add_sticker:
             value:
                 ReqExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
                     end: 5000000
                     scale: 1
                     start: 0
@@ -104,7 +104,7 @@ components:
                     transform_x: 0
                     transform_y: 0
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
                     duration: 5000000
                     segment_id: 7902e009fcfb44768f6f73e9432b5d5b
                     sticker_id: "7326810673609018675"
@@ -123,7 +123,7 @@ components:
             value:
                 ReqExample:
                     alpha: 1
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
                     scale_x: 1
                     scale_y: 1
                     scene_timelines: []
@@ -131,7 +131,7 @@ components:
                     transform_y: 0
                     video_infos: '[{"video_url": "https://assets.jcaigc.cn/min.mp4","width": 1920,"height": 1080,"start": 0,"end": 3000000,"duration": 6000000,"mask": "","transition": "","transition_duration": 500000,"volume": 1}]'
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
                     segment_ids:
                         - 20285056b4194e2c8944b587ceb592a7
                     track_id: 720274203a11442280b64570caf362c4
@@ -143,13 +143,13 @@ components:
                     height: 1920
                     width: 1080
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
                     tip_url: ""
         easy_create_material:
             value:
                 ReqExample:
                     audio_url: https://assets.jcaigc.cn/test1.mp3
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262348074813d881
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262348074813d881
                     font_size: 15
                     img_url: https://assets.jcaigc.cn/demp.png
                     text: 简创AIGC官网：www.jcaigc.cn
@@ -157,7 +157,7 @@ components:
                     text_transform_y: 0
                     video_url: https://assets.jcaigc.cn/min.mp4
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=202511262348074813d881
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262348074813d881
                     message: 成功
         get_audio_duration:
             value:
@@ -280,9 +280,9 @@ components:
         save_draft:
             value:
                 ReqExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=20251126220753b7e35362
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=20251126220753b7e35362
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=20251126220753b7e35362
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=20251126220753b7e35362
                     message: 成功
 info:
     description: 剪映小助手一个开源且免费的剪映插件，兼容剪映V5.9及以上所有版本。
@@ -1207,4 +1207,4 @@ paths:
                     description: ""
             summary: 保存剪映草稿
 servers:
-    - url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1
+    - url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1

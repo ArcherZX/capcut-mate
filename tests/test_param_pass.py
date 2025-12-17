@@ -12,7 +12,7 @@ def test_create_draft_with_custom_params():
 
     # 假设API运行在本地8000端口
     base_url = "https://capcuthelper.dongshangai.com"
-    endpoint = "/openapi/v1/create_draft"
+    endpoint = "/openapi/capcut-mate/v1/create_draft"
     url = f"{base_url}{endpoint}"
 
     for height, width in test_cases:

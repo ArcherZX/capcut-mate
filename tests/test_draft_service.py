@@ -31,7 +31,7 @@ def test_create_draft_service(mocker):
 
 def test_create_draft_api():
     """测试创建草稿的API接口"""
-    response = client.post("/openapi/v1/create_draft", json={"height": 1080, "width": 1920})
+    response = client.post("/openapi/capcut-mate/v1/create_draft", json={"height": 1080, "width": 1920})
     assert response.status_code == 200
     assert "message" in response.json()
     assert "draft_id" in response.json()

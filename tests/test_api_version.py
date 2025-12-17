@@ -7,7 +7,7 @@ client = TestClient(app)
 
 def test_v1_create_draft():
     """测试v1版本的create_draft接口"""
-    response = client.post("/openapi/v1/create_draft", params={"height": 1080, "width": 1920})
+    response = client.post("/openapi/capcut-mate/v1/create_draft", params={"height": 1080, "width": 1920})
     assert response.status_code == 200
     assert "message" in response.json()
     assert "draft_id" in response.json()

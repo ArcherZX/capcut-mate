@@ -60,7 +60,7 @@ POST /openapi/capcut-mate/v1/create_draft
 
 ```json
 {
-  "draft_url": "https://cm.jcaigc.cn/openapi/v1/get_draft?draft_id=2025092811473036584258",
+  "draft_url": "https://cm.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258",
   "tip_url": "https://help.assets.jcaigc.cn/draft-usage"
 }
 ```
