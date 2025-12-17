@@ -130,7 +130,7 @@ POST /openapi/capcut-mate/v1/get_image_animations
 #### 1. 获取所有入场动画
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_image_animations \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_image_animations \
   -H "Content-Type: application/json" \
   -d '{
     "mode": 0,
@@ -141,7 +141,7 @@ curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_image_anim
 #### 2. 获取VIP出场动画
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_image_animations \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_image_animations \
   -H "Content-Type: application/json" \
   -d '{
     "mode": 1,
@@ -152,7 +152,7 @@ curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_image_anim
 #### 3. 获取免费循环动画
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_image_animations \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_image_animations \
   -H "Content-Type: application/json" \
   -d '{
     "mode": 2,

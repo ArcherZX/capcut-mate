@@ -18,7 +18,7 @@ POST /openapi/capcut-mate/v1/gen_video_status
 
 ```json
 {
-  "draft_url": "https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258"
+  "draft_url": "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258"
 }
 ```
 
@@ -34,7 +34,7 @@ POST /openapi/capcut-mate/v1/gen_video_status
 
 - **draft_url**: 草稿的完整URL，用于标识要查询状态的视频生成任务
   - 格式：必须是有效的URL格式
-  - 示例：`"https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258"`
+  - 示例：`"https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258"`
   - 获取方式：通过 [gen_video](./gen_video.md) 接口提交任务后返回的draft_url
 
 ## 响应格式
@@ -45,7 +45,7 @@ POST /openapi/capcut-mate/v1/gen_video_status
 
 ```json
 {
-  "draft_url": "https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258",
+  "draft_url": "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258",
   "status": "pending",
   "progress": 0,
   "video_url": "",
@@ -60,7 +60,7 @@ POST /openapi/capcut-mate/v1/gen_video_status
 
 ```json
 {
-  "draft_url": "https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258", 
+  "draft_url": "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258", 
   "status": "processing",
   "progress": 65,
   "video_url": "",
@@ -75,7 +75,7 @@ POST /openapi/capcut-mate/v1/gen_video_status
 
 ```json
 {
-  "draft_url": "https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258",
+  "draft_url": "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258",
   "status": "completed",
   "progress": 100,
   "video_url": "https://video-output.assets.jcaigc.cn/generated/video_abc123def456ghi789.mp4",
@@ -90,7 +90,7 @@ POST /openapi/capcut-mate/v1/gen_video_status
 
 ```json
 {
-  "draft_url": "https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258",
+  "draft_url": "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258",
   "status": "failed",
   "progress": 0,
   "video_url": "",
@@ -139,7 +139,7 @@ POST /openapi/capcut-mate/v1/gen_video_status
 #### 1. 查询任务状态
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/gen_video_status \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/gen_video_status \
   -H "Content-Type: application/json" \
   -d '{
     "draft_url": "YOUR_DRAFT_URL"

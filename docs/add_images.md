@@ -18,7 +18,7 @@ POST /openapi/capcut-mate/v1/add_images
 
 ```json
 {
-  "draft_url": "https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258",
+  "draft_url": "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258",
   "image_infos": "[{\"image_url\":\"https://assets.jcaigc.cn/image1.jpg\",\"width\":1920,\"height\":1080,\"start\":0,\"end\":5000000}]",
   "alpha": 1.0,
   "scale_x": 1.0,
@@ -109,7 +109,7 @@ POST /openapi/capcut-mate/v1/add_images
 
 ```json
 {
-  "draft_url": "https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258",
+  "draft_url": "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258",
   "track_id": "video-track-uuid",
   "image_ids": ["image1-uuid", "image2-uuid"],
   "segment_ids": ["segment1-uuid", "segment2-uuid"],
@@ -148,7 +148,7 @@ POST /openapi/capcut-mate/v1/add_images
 #### 1. 基本图片添加
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/add_images \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/add_images \
   -H "Content-Type: application/json" \
   -d '{
     "draft_url": "YOUR_DRAFT_URL",
@@ -159,7 +159,7 @@ curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/add_images \
 #### 2. 带透明度的图片
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/add_images \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/add_images \
   -H "Content-Type: application/json" \
   -d '{
     "draft_url": "YOUR_DRAFT_URL",
@@ -171,7 +171,7 @@ curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/add_images \
 #### 3. 带缩放和位置偏移的图片
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/add_images \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/add_images \
   -H "Content-Type: application/json" \
   -d '{
     "draft_url": "YOUR_DRAFT_URL",

@@ -18,7 +18,7 @@ POST /openapi/capcut-mate/v1/easy_create_material
 
 ```json
 {
-  "draft_url": "https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258",
+  "draft_url": "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258",
   "audio_url": "https://assets.jcaigc.cn/audio.mp3",
   "text": "Hello World",
   "img_url": "https://s.coze.cn/t/JTa5Ne6_liY/",
@@ -48,7 +48,7 @@ POST /openapi/capcut-mate/v1/easy_create_material
 
 - **draft_url**: 目标草稿的完整URL
   - 格式：必须是有效的剪映草稿URL
-  - 示例：`"https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258"`
+  - 示例：`"https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258"`
 
 - **audio_url**: 音频文件URL
   - 必填参数，不能为空或"null"
@@ -117,7 +117,7 @@ POST /openapi/capcut-mate/v1/easy_create_material
 
 ```json
 {
-  "draft_url": "https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258"
+  "draft_url": "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258"
 }
 ```
 
@@ -142,7 +142,7 @@ POST /openapi/capcut-mate/v1/easy_create_material
 #### 1. 添加所有类型素材
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/easy_create_material \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/easy_create_material \
   -H "Content-Type: application/json" \
   -d '{
     "draft_url": "YOUR_DRAFT_URL",
@@ -159,7 +159,7 @@ curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/easy_create_ma
 #### 2. 仅添加音频和文字
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/easy_create_material \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/easy_create_material \
   -H "Content-Type: application/json" \
   -d '{
     "draft_url": "YOUR_DRAFT_URL",
@@ -173,7 +173,7 @@ curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/easy_create_ma
 #### 3. 最简请求（仅音频）
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/easy_create_material \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/easy_create_material \
   -H "Content-Type: application/json" \
   -d '{
     "draft_url": "YOUR_DRAFT_URL",

@@ -49,7 +49,7 @@ def add_videos(
         transform_y: Y轴位置偏移(像素)[可选]，默认值为0
     
     Returns:
-        "draft_url": "https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=...",
+        "draft_url": "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=...",
         "track_id": "video-track-uuid",
         "video_ids": ["video1-uuid", "video2-uuid", "video3-uuid"],
         "segment_ids": ["segment1-uuid", "segment2-uuid", "segment3-uuid"],

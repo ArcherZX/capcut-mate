@@ -67,7 +67,7 @@ POST /openapi/capcut-mate/v1/get_url
 #### 1. 基本使用
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_url \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_url \
   -H "Content-Type: application/json" \
   -d '{
     "output": "[魂牵梦萦https://sf.com；中国人https://jcaigc.cn],\"[]\""

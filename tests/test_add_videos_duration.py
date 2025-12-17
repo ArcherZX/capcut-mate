@@ -6,7 +6,7 @@ def test_add_videos_with_duration():
     """测试带duration参数的视频添加接口"""
     
     # 1. 先创建一个草稿
-    create_draft_url = "http://localhost:8000/v1/create_draft"
+    create_draft_url = "https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/create_draft"
     create_draft_data = {
         "width": 1920,
         "height": 1080
@@ -25,7 +25,7 @@ def test_add_videos_with_duration():
         print(f"Draft created successfully: {draft_url}")
         
         # 2. 添加视频 - 测试指定duration的情况
-        add_videos_url = "http://localhost:8000/v1/add_videos"
+        add_videos_url = "https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/add_videos"
         video_infos = [
             {
                 "video_url": "https://example.com/video1.mp4",
@@ -82,7 +82,7 @@ def test_add_videos_with_duration():
             
     except Exception as e:
         print(f"Error occurred: {e}")
-        print("Make sure the server is running on http://localhost:8000")
+        print("Make sure the server is running on https://capcuthelper.dongshangai.com/openapi/capcut-mate")
 
 if __name__ == "__main__":
     test_add_videos_with_duration()

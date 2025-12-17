@@ -6,7 +6,7 @@ def test_caption_transform():
     """测试字幕位置变换功能"""
     
     # 1. 先创建一个草稿
-    create_draft_url = "http://localhost:8000/v1/create_draft"
+    create_draft_url = "https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/create_draft"
     create_draft_data = {
         "width": 1920,
         "height": 1080
@@ -25,7 +25,7 @@ def test_caption_transform():
         print(f"Draft created successfully: {draft_url}")
         
         # 2. 添加带位置变换的字幕
-        add_captions_url = "http://localhost:8000/v1/add_captions"
+        add_captions_url = "https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/add_captions"
         captions = [
             {
                 "start": 0,
@@ -59,7 +59,7 @@ def test_caption_transform():
             
     except Exception as e:
         print(f"Error occurred: {e}")
-        print("Make sure the server is running on http://localhost:8000")
+        print("Make sure the server is running on https://capcuthelper.dongshangai.com/openapi/capcut-mate")
 
 
 if __name__ == "__main__":

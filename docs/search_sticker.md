@@ -97,7 +97,7 @@ POST /openapi/capcut-mate/v1/search_sticker
 #### 1. 搜索关键词为"人"的贴纸
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/search_sticker \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/search_sticker \
   -H "Content-Type: application/json" \
   -d '{
     "keyword": "人"
@@ -107,7 +107,7 @@ curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/search_sticker
 #### 2. 搜索关键词为"动物"的贴纸
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/search_sticker \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/search_sticker \
   -H "Content-Type: application/json" \
   -d '{
     "keyword": "动物"

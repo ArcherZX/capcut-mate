@@ -6,7 +6,7 @@ def test_add_images():
     """测试图片添加接口"""
     
     # 1. 先创建一个草稿
-    create_draft_url = "http://localhost:8000/v1/create_draft"
+    create_draft_url = "https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/create_draft"
     create_draft_data = {
         "width": 1920,
         "height": 1080
@@ -25,7 +25,7 @@ def test_add_images():
         print(f"Draft created successfully: {draft_url}")
         
         # 2. 添加图片
-        add_images_url = "http://localhost:8000/v1/add_images"
+        add_images_url = "https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/add_images"
         image_infos = [
             {
                 "image_url": "https://example.com/image1.jpg",
@@ -80,7 +80,7 @@ def test_add_images():
             
     except Exception as e:
         print(f"Error occurred: {e}")
-        print("Make sure the server is running on http://localhost:8000")
+        print("Make sure the server is running on https://capcuthelper.dongshangai.com/openapi/capcut-mate")
 
 
 if __name__ == "__main__":

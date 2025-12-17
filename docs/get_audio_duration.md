@@ -71,7 +71,7 @@ POST /openapi/capcut-mate/v1/get_audio_duration
 #### 1. 基本获取音频时长
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_audio_duration \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_audio_duration \
   -H "Content-Type: application/json" \
   -d '{
     "mp3_url": "https://assets.jcaigc.cn/audio/sample.mp3"

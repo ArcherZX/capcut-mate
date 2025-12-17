@@ -18,7 +18,7 @@ POST /openapi/capcut-mate/v1/gen_video
 
 ```json
 {
-  "draft_url": "https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258"
+  "draft_url": "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258"
 }
 ```
 
@@ -33,8 +33,8 @@ POST /openapi/capcut-mate/v1/gen_video
 #### 草稿URL参数
 
 - **draft_url**: 草稿的完整URL地址
-  - 格式：`https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id={草稿ID}`
-  - 示例：`"https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258"`
+  - 格式：`https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id={草稿ID}`
+  - 示例：`"https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2025092811473036584258"`
   - 获取方式：通过[创建草稿](./create_draft.md)或[保存草稿](./save_draft.md)接口获取
 
 ## 响应格式
@@ -68,7 +68,7 @@ POST /openapi/capcut-mate/v1/gen_video
 #### 1. 基本视频生成
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/gen_video \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/gen_video \
   -H "Content-Type: application/json" \
   -d '{
     "draft_url": "YOUR_DRAFT_URL"

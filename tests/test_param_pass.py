@@ -41,7 +41,7 @@ def test_create_draft_with_custom_params():
             print("Test passed!")
         except Exception as e:
             print(f"Error occurred: {e}")
-            print("Make sure the server is running on http://localhost:8000")
+            print("Make sure the server is running on https://capcuthelper.dongshangai.com/openapi/capcut-mate")
 
 
 if __name__ == "__main__":

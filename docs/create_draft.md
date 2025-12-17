@@ -87,7 +87,7 @@ POST /openapi/capcut-mate/v1/create_draft
 #### 1. 创建默认分辨率草稿
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/create_draft \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/create_draft \
   -H "Content-Type: application/json" \
   -d '{}'
 ```
@@ -95,7 +95,7 @@ curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/create_draft \
 #### 2. 创建自定义分辨率草稿
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/create_draft \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/create_draft \
   -H "Content-Type: application/json" \
   -d '{
     "width": 1280,
@@ -106,7 +106,7 @@ curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/create_draft \
 #### 3. 创建竖屏短视频草稿
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/create_draft \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/create_draft \
   -H "Content-Type: application/json" \
   -d '{
     "width": 1080,

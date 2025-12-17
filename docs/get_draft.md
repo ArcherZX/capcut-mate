@@ -72,14 +72,14 @@ GET /openapi/capcut-mate/v1/get_draft
 #### 1. 基本获取草稿文件列表
 
 ```bash
-curl -X GET "https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=2f52a63b-8c6a-4417-8b01-1b2a569ccb6c" \
+curl -X GET "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=2f52a63b-8c6a-4417-8b01-1b2a569ccb6c" \
   -H "Content-Type: application/json"
 ```
 
 #### 2. 使用完整的draft_id
 
 ```bash
-curl -X GET "https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/get_draft?draft_id=7e8f9a0b-1c2d-3e4f-5g6h-7i8j9k0l1m2n" \
+curl -X GET "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=7e8f9a0b-1c2d-3e4f-5g6h-7i8j9k0l1m2n" \
   -H "Content-Type: application/json"
 ```
 

@@ -98,7 +98,7 @@ POST /openapi/capcut-mate/v1/add_text_style
 #### 1. 基本文本样式创建
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/add_text_style \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/add_text_style \
   -H "Content-Type: application/json" \
   -d '{
     "text": "五个快乐到死的顶级思维",
@@ -109,7 +109,7 @@ curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/add_text_style
 #### 2. 自定义字体大小
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/add_text_style \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/add_text_style \
   -H "Content-Type: application/json" \
   -d '{
     "text": "五个快乐到死的顶级思维",
@@ -122,7 +122,7 @@ curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/add_text_style
 #### 3. 自定义关键词颜色
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/add_text_style \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/add_text_style \
   -H "Content-Type: application/json" \
   -d '{
     "text": "五个快乐到死的顶级思维",

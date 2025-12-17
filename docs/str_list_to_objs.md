@@ -78,7 +78,7 @@ POST /openapi/capcut-mate/v1/str_list_to_objs
 #### 1. 基本使用
 
 ```bash
-curl -X POST https://capcut-mate.jcaigc.cn/openapi/capcut-mate/v1/str_list_to_objs \
+curl -X POST https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/str_list_to_objs \
   -H "Content-Type: application/json" \
   -d '{
     "infos": [
