@@ -28,12 +28,12 @@ def test_add_videos_with_duration():
         add_videos_url = "https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/add_videos"
         video_infos = [
             {
-                "video_url": "https://example.com/video1.mp4",
+                "video_url": "https://dowload-1315996929.cos.ap-shanghai.myqcloud.com/Fangdder%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B_20251201_13212923.mp4",
                 "width": 1920,
                 "height": 1080,
                 "start": 0,
-                "end": 3000000,  # 3秒
-                "duration": 6000000,  # 指定6秒，比实际播放时长长
+                "end": 3000000,  
+                "duration": 6000000,  
                 "volume": 0.8
             },
             {

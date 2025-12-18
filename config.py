@@ -15,7 +15,7 @@ DRAFT_URL = os.getenv("DRAFT_URL", "https://capcuthelper.dongshangai.com/openapi
 DOWNLOAD_URL = os.getenv("DOWNLOAD_URL", "https://capcuthelper.dongshangai.com/openapi/capcut-mate/")
 
 # 草稿提示URL
-TIP_URL = os.getenv("TIP_URL", "https://docs.jcaigc.cn/")
+TIP_URL = os.getenv("TIP_URL", "https://www.dongshangai.com/")
 
 # 贴纸配置文件路径
 STICKER_CONFIG_PATH = os.path.join(os.path.dirname(__file__), "config", "sticker.json")

@@ -36,9 +36,9 @@ components:
                     segment_ids:
                         - 64af24de7d554170a35e164715a02d56
                     segment_infos:
-                        - end: 10000000
-                          id: 64af24de7d554170a35e164715a02d56
-                          start: 0
+                        -   end: 10000000
+                            id: 64af24de7d554170a35e164715a02d56
+                            start: 0
                     text_ids:
                         - d3d852b619834d68982d80f9c69c23c9
                     track_id: 7eaa2b726a9c40cf9136ef4ae1f9e28e
@@ -71,9 +71,9 @@ components:
                     segment_ids:
                         - 2d19f38d5f544eecad18847e5eac1745
                     segment_infos:
-                        - end: 5000000
-                          id: 2d19f38d5f544eecad18847e5eac1745
-                          start: 0
+                        -   end: 5000000
+                            id: 2d19f38d5f544eecad18847e5eac1745
+                            start: 0
                     track_id: 38c8dfee92374137998715329494a8f9
         add_keyframes:
             value:
@@ -100,14 +100,14 @@ components:
                     end: 5000000
                     scale: 1
                     start: 0
-                    sticker_id: "7326810673609018675"
+                    sticker_id: '7326810673609018675'
                     transform_x: 0
                     transform_y: 0
                 RespExample:
                     draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
                     duration: 5000000
                     segment_id: 7902e009fcfb44768f6f73e9432b5d5b
-                    sticker_id: "7326810673609018675"
+                    sticker_id: '7326810673609018675'
                     track_id: 10b612824bcd4dd882ab764d145dd7ce
         add_text_style:
             value:
@@ -144,7 +144,7 @@ components:
                     width: 1080
                 RespExample:
                     draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
-                    tip_url: ""
+                    tip_url: ''
         easy_create_material:
             value:
                 ReqExample:
@@ -172,62 +172,62 @@ components:
                     type: in
                 RespExample:
                     effects:
-                        - category_id: pic_ruchang
-                          category_name: 图片入场
-                          duration: 600000
-                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/fade_in_pic_icon
-                          id: "35395179"
-                          material_type: sticker
-                          name: 渐显出现
-                          panel: ""
-                          path: ""
-                          platform: all
-                          request_id: ""
-                          resource_id: "7314291622525538844"
-                          start: 0
-                          type: in
-                        - category_id: pic_ruchang
-                          category_name: 图片入场
-                          duration: 800000
-                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/scale_in_pic_icon
-                          id: "77035160"
-                          material_type: sticker
-                          name: 缩放入场
-                          panel: ""
-                          path: ""
-                          platform: all
-                          request_id: ""
-                          resource_id: "7397306443147252234"
-                          start: 0
-                          type: in
-                        - category_id: pic_ruchang
-                          category_name: 图片入场
-                          duration: 700000
-                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/fly_in_pic_icon
-                          id: "12345679"
-                          material_type: sticker
-                          name: 飞入效果
-                          panel: ""
-                          path: ""
-                          platform: all
-                          request_id: ""
-                          resource_id: "7298765432109876544"
-                          start: 0
-                          type: in
-                        - category_id: pic_ruchang
-                          category_name: 图片入场
-                          duration: 900000
-                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/light_emerge_pic_icon
-                          id: "98765432"
-                          material_type: sticker
-                          name: 光影浮现
-                          panel: ""
-                          path: ""
-                          platform: all
-                          request_id: ""
-                          resource_id: "7456789012345678901"
-                          start: 0
-                          type: in
+                        -   category_id: pic_ruchang
+                            category_name: 图片入场
+                            duration: 600000
+                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/fade_in_pic_icon
+                            id: '35395179'
+                            material_type: sticker
+                            name: 渐显出现
+                            panel: ''
+                            path: ''
+                            platform: all
+                            request_id: ''
+                            resource_id: '7314291622525538844'
+                            start: 0
+                            type: in
+                        -   category_id: pic_ruchang
+                            category_name: 图片入场
+                            duration: 800000
+                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/scale_in_pic_icon
+                            id: '77035160'
+                            material_type: sticker
+                            name: 缩放入场
+                            panel: ''
+                            path: ''
+                            platform: all
+                            request_id: ''
+                            resource_id: '7397306443147252234'
+                            start: 0
+                            type: in
+                        -   category_id: pic_ruchang
+                            category_name: 图片入场
+                            duration: 700000
+                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/fly_in_pic_icon
+                            id: '12345679'
+                            material_type: sticker
+                            name: 飞入效果
+                            panel: ''
+                            path: ''
+                            platform: all
+                            request_id: ''
+                            resource_id: '7298765432109876544'
+                            start: 0
+                            type: in
+                        -   category_id: pic_ruchang
+                            category_name: 图片入场
+                            duration: 900000
+                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/light_emerge_pic_icon
+                            id: '98765432'
+                            material_type: sticker
+                            name: 光影浮现
+                            panel: ''
+                            path: ''
+                            platform: all
+                            request_id: ''
+                            resource_id: '7456789012345678901'
+                            start: 0
+                            type: in
         get_text_animations:
             value:
                 ReqExample:
@@ -235,48 +235,48 @@ components:
                     type: in
                 RespExample:
                     effects:
-                        - category_id: ruchang
-                          category_name: 入场
-                          duration: 500000
-                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/459c196951cadbd024456a63db89481f
-                          id: "35395178"
-                          material_type: sticker
-                          name: 冰雪飘动
-                          panel: ""
-                          path: ""
-                          platform: all
-                          request_id: ""
-                          resource_id: "7314291622525538843"
-                          start: 0
-                          type: in
-                        - category_id: ruchang
-                          category_name: 入场
-                          duration: 500000
-                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/c15f5c313f8170c558043abf300a0692
-                          id: "77035159"
-                          material_type: sticker
-                          name: 变色输入
-                          panel: ""
-                          path: ""
-                          platform: all
-                          request_id: ""
-                          resource_id: "7397306443147252233"
-                          start: 0
-                          type: in
-                        - category_id: ruchang
-                          category_name: 入场
-                          duration: 750000
-                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/fade_in_icon
-                          id: "12345678"
-                          material_type: sticker
-                          name: 渐显入场
-                          panel: ""
-                          path: ""
-                          platform: all
-                          request_id: ""
-                          resource_id: "7298765432109876543"
-                          start: 0
-                          type: in
+                        -   category_id: ruchang
+                            category_name: 入场
+                            duration: 500000
+                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/459c196951cadbd024456a63db89481f
+                            id: '35395178'
+                            material_type: sticker
+                            name: 冰雪飘动
+                            panel: ''
+                            path: ''
+                            platform: all
+                            request_id: ''
+                            resource_id: '7314291622525538843'
+                            start: 0
+                            type: in
+                        -   category_id: ruchang
+                            category_name: 入场
+                            duration: 500000
+                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/c15f5c313f8170c558043abf300a0692
+                            id: '77035159'
+                            material_type: sticker
+                            name: 变色输入
+                            panel: ''
+                            path: ''
+                            platform: all
+                            request_id: ''
+                            resource_id: '7397306443147252233'
+                            start: 0
+                            type: in
+                        -   category_id: ruchang
+                            category_name: 入场
+                            duration: 750000
+                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/fade_in_icon
+                            id: '12345678'
+                            material_type: sticker
+                            name: 渐显入场
+                            panel: ''
+                            path: ''
+                            platform: all
+                            request_id: ''
+                            resource_id: '7298765432109876543'
+                            start: 0
+                            type: in
         save_draft:
             value:
                 ReqExample:
@@ -309,7 +309,7 @@ paths:
                                 - audio_infos
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -330,8 +330,6 @@ paths:
                                         type: string
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: 批量添加音频
     /add_captions:
         post:
@@ -394,9 +392,28 @@ paths:
                                     description: 垂直缩放
                                     type: number
                                 shadow_info:
-                                    default: '{}'
                                     description: 文本阴影
-                                    type: string
+                                    properties:
+                                        shadow_alpha:
+                                            default: 1
+                                            description: 阴影不透明度, 取值范围为[0, 1]
+                                            type: number
+                                        shadow_angle:
+                                            default: 0
+                                            description: 阴影角度, 取值范围为[-180, 180]
+                                            type: number
+                                        shadow_color:
+                                            description: 阴影颜色（十六进制）
+                                            type: string
+                                        shadow_diffuse:
+                                            default: 0
+                                            description: 阴影扩散程度, 取值范围为[0, 100]
+                                            type: number
+                                        shadow_distance:
+                                            default: 0
+                                            description: 阴影距离, 取值范围为[0, 100]
+                                            type: number
+                                    type: object
                                 style_text:
                                     default: 0
                                     description: 是否使用样式文本
@@ -425,7 +442,7 @@ paths:
                                 - captions
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -461,8 +478,6 @@ paths:
                                         type: string
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: 批量添加字幕
     /add_effects:
         post:
@@ -483,7 +498,7 @@ paths:
                                 - effect_infos
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -508,8 +523,6 @@ paths:
                                         type: string
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: 添加特效
     /add_images:
         post:
@@ -550,7 +563,7 @@ paths:
                                 - image_infos
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -586,8 +599,6 @@ paths:
                                         type: string
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: 批量添加图片
     /add_keyframes:
         post:
@@ -608,7 +619,7 @@ paths:
                                 - keyframes
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -629,8 +640,6 @@ paths:
                                         x-global-disable: true
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: 添加关键帧
     /add_masks:
         post:
@@ -643,7 +652,7 @@ paths:
                                 X:
                                     description: 对应剪映的X位置
                                     type: integer
-                                "Y":
+                                Y:
                                     description: 对应剪映的Y位置
                                     type: integer
                                 draft_url:
@@ -682,7 +691,7 @@ paths:
                                 - name
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -710,8 +719,6 @@ paths:
                                         x-global-disable: true
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: 增加蒙版
     /add_sticker:
         post:
@@ -752,7 +759,7 @@ paths:
                                 - sticker_id
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -775,8 +782,6 @@ paths:
                                         type: string
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: '添加贴纸，批处理时，并发要设置成1 '
     /add_text_style:
         post:
@@ -809,7 +814,7 @@ paths:
                                 - text
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -824,8 +829,6 @@ paths:
                                         type: string
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: 创建文本富文本样式
     /add_videos:
         post:
@@ -882,7 +885,7 @@ paths:
                                 - video_infos
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -907,8 +910,6 @@ paths:
                                         type: array
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: 批量添加视频
     /create_draft:
         post:
@@ -928,7 +929,7 @@ paths:
                                     type: integer
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -945,8 +946,6 @@ paths:
                                         type: string
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: 插件入口-创建草稿
     /easy_create_material:
         post:
@@ -988,7 +987,7 @@ paths:
                                 - draft_url
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -1002,11 +1001,9 @@ paths:
                                         type: string
                                 type: object
                     description: new desc
-                default:
-                    description: ""
-            summary: |-
-                快速上手，简易创建素材轨道
-                create_draft+easy_create_material即可
+            summary: '快速上手，简易创建素材轨道
+
+                create_draft+easy_create_material即可'
     /get_audio_duration:
         post:
             operationId: get_audio_duration
@@ -1022,7 +1019,7 @@ paths:
                                 - mp3_url
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -1037,8 +1034,6 @@ paths:
                                         x-global-disable: true
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: 获取音频/视频文件时长
     /get_image_animations:
         post:
@@ -1058,7 +1053,7 @@ paths:
                                     type: string
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -1104,8 +1099,6 @@ paths:
                                         x-global-disable: true
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: 获取图片出入场动画
     /get_text_animations:
         post:
@@ -1125,7 +1118,7 @@ paths:
                                     type: string
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -1171,8 +1164,6 @@ paths:
                                         x-global-disable: true
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: 获取文字出入场动画
     /save_draft:
         post:
@@ -1189,7 +1180,7 @@ paths:
                                 - draft_url
                             type: object
             responses:
-                "200":
+                '200':
                     content:
                         application/json:
                             schema:
@@ -1203,8 +1194,966 @@ paths:
                                         type: string
                                 type: object
                     description: new desc
-                default:
-                    description: ""
             summary: 保存剪映草稿
+    /timelines:
+        post:
+            operationId: timelines
+            summary: 自定义创建时间线列表
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            properties:
+                                duration:
+                                    type: integer
+                                    title: Duration
+                                    description: 总时长
+                                num:
+                                    type: integer
+                                    title: Num
+                                    description: 时间线的个数，值为2即表示将总时长分为2个小段
+                                start:
+                                    type: integer
+                                    title: Start
+                                    description: 开始时间
+                                type:
+                                    type: integer
+                                    title: Type
+                                    description: '0: 平均分，1：随机'
+                            type: object
+                            required:
+                                - duration
+                                - num
+                                - start
+                                - type
+                            title: TimelinesRequest
+                            description: 时间线请求参数
+                required: true
+            responses:
+                '200':
+                    description: Successful Response
+                    content:
+                        application/json:
+                            schema:
+                                properties:
+                                    timelines:
+                                        items:
+                                            properties:
+                                                start:
+                                                    type: integer
+                                                    title: Start
+                                                    description: 开始时间
+                                                end:
+                                                    type: integer
+                                                    title: End
+                                                    description: 结束时间
+                                            type: object
+                                            required:
+                                                - start
+                                                - end
+                                            title: TimelineItem
+                                            description: 时间线项
+                                        type: array
+                                        title: Timelines
+                                        description: 分割后的时间线列表
+                                    all_timelines:
+                                        items:
+                                            properties:
+                                                start:
+                                                    type: integer
+                                                    title: Start
+                                                    description: 开始时间
+                                                end:
+                                                    type: integer
+                                                    title: End
+                                                    description: 结束时间
+                                            type: object
+                                            required:
+                                                - start
+                                                - end
+                                            title: TimelineItem
+                                            description: 时间线项
+                                        type: array
+                                        title: All Timelines
+                                        description: 完整的时间线列表
+                                type: object
+                                required:
+                                    - timelines
+                                    - all_timelines
+                                title: TimelinesResponse
+                                description: 时间线响应参数
+    /audio_timelines:
+        post:
+            operationId: audio_timelines
+            summary: 从音频列表中获取时间线列表
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            properties:
+                                links:
+                                    items:
+                                        type: string
+                                    type: array
+                                    title: Links
+                                    description: 音频文件URL数组
+                            type: object
+                            required:
+                                - links
+                            title: AudioTimelinesRequest
+                            description: 音频时间线请求参数
+                required: true
+            responses:
+                '200':
+                    description: Successful Response
+                    content:
+                        application/json:
+                            schema:
+                                properties:
+                                    timelines:
+                                        items:
+                                            properties:
+                                                start:
+                                                    type: integer
+                                                    title: Start
+                                                    description: 开始时间（微秒）
+                                                end:
+                                                    type: integer
+                                                    title: End
+                                                    description: 结束时间（微秒）
+                                            type: object
+                                            required:
+                                                - start
+                                                - end
+                                            title: TimelineItem
+                                            description: 时间线项
+                                        type: array
+                                        title: Timelines
+                                        description: 分割后的时间线列表
+                                    all_timelines:
+                                        items:
+                                            properties:
+                                                start:
+                                                    type: integer
+                                                    title: Start
+                                                    description: 开始时间（微秒）
+                                                end:
+                                                    type: integer
+                                                    title: End
+                                                    description: 结束时间（微秒）
+                                            type: object
+                                            required:
+                                                - start
+                                                - end
+                                            title: TimelineItem
+                                            description: 时间线项
+                                        type: array
+                                        title: All Timelines
+                                        description: 完整的时间线列表
+                                type: object
+                                required:
+                                    - timelines
+                                    - all_timelines
+                                title: AudioTimelinesResponse
+                                description: 音频时间线响应参数
+    /audio_infos:
+        post:
+            operationId: audio_infos
+            summary: 根据时间线制作音频数据
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            properties:
+                                mp3_urls:
+                                    items:
+                                        type: string
+                                    type: array
+                                    title: Mp3 Urls
+                                    description: 音频文件URL数组
+                                timelines:
+                                    items:
+                                        properties:
+                                            start:
+                                                type: integer
+                                                title: Start
+                                                description: 开始时间（微秒）
+                                            end:
+                                                type: integer
+                                                title: End
+                                                description: 结束时间（微秒）
+                                        type: object
+                                        required:
+                                            - start
+                                            - end
+                                        title: TimelineItem
+                                        description: 时间线项
+                                    type: array
+                                    title: Timelines
+                                    description: 时间线数组
+                                audio_effect:
+                                    title: Audio Effect
+                                    description: 音频效果
+                                    type: string
+                                    nullable: true
+                                volume:
+                                    title: Volume
+                                    description: 音量
+                                    type: number
+                                    nullable: true
+                            type: object
+                            required:
+                                - mp3_urls
+                                - timelines
+                            title: AudioInfosRequest
+                            description: 音频信息请求参数
+                required: true
+            responses:
+                '200':
+                    description: Successful Response
+                    content:
+                        application/json:
+                            schema:
+                                properties:
+                                    infos:
+                                        type: string
+                                        title: Infos
+                                        description: JSON字符串格式的音频信息
+                                type: object
+                                required:
+                                    - infos
+                                title: AudioInfosResponse
+                                description: 音频信息响应参数
+    /imgs_infos:
+        post:
+            operationId: imgs_infos
+            summary: 根据时间线制作图片数据
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            properties:
+                                imgs:
+                                    items:
+                                        type: string
+                                    type: array
+                                    title: Imgs
+                                    description: 图片URL列表
+                                timelines:
+                                    items:
+                                        properties:
+                                            start:
+                                                type: integer
+                                                title: Start
+                                                description: 开始时间（微秒）
+                                            end:
+                                                type: integer
+                                                title: End
+                                                description: 结束时间（微秒）
+                                        type: object
+                                        required:
+                                            - start
+                                            - end
+                                        title: TimelineItem
+                                        description: 时间线项
+                                    type: array
+                                    title: Timelines
+                                    description: 时间线数组
+                                height:
+                                    title: Height
+                                    description: 视频高度
+                                    type: integer
+                                    nullable: true
+                                width:
+                                    title: Width
+                                    description: 视频宽度
+                                    type: integer
+                                    nullable: true
+                                in_animation:
+                                    title: In Animation
+                                    description: 入场动画名称
+                                    type: string
+                                    nullable: true
+                                in_animation_duration:
+                                    title: In Animation Duration
+                                    description: 入场动画时长
+                                    type: integer
+                                    nullable: true
+                                loop_animation:
+                                    title: Loop Animation
+                                    description: 组合动画名称
+                                    type: string
+                                    nullable: true
+                                loop_animation_duration:
+                                    title: Loop Animation Duration
+                                    description: 组合动画时长
+                                    type: integer
+                                    nullable: true
+                                out_animation:
+                                    title: Out Animation
+                                    description: 出场动画名称
+                                    type: string
+                                    nullable: true
+                                out_animation_duration:
+                                    title: Out Animation Duration
+                                    description: 出场动画时长
+                                    type: integer
+                                    nullable: true
+                                transition:
+                                    title: Transition
+                                    description: 转场名称
+                                    type: string
+                                    nullable: true
+                                transition_duration:
+                                    title: Transition Duration
+                                    description: 转场时长
+                                    type: integer
+                                    nullable: true
+                            type: object
+                            required:
+                                - imgs
+                                - timelines
+                            title: ImgsInfosRequest
+                            description: 图片信息请求参数
+                required: true
+            responses:
+                '200':
+                    description: Successful Response
+                    content:
+                        application/json:
+                            schema:
+                                properties:
+                                    infos:
+                                        type: string
+                                        title: Infos
+                                        description: JSON字符串格式的图片信息
+                                type: object
+                                required:
+                                    - infos
+                                title: ImgsInfosResponse
+                                description: 图片信息响应参数
+    /caption_infos:
+        post:
+            operationId: caption_infos
+            summary: 根据时间线制作字幕数据
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            properties:
+                                texts:
+                                    items:
+                                        type: string
+                                    type: array
+                                    title: Texts
+                                    description: 文本列表
+                                timelines:
+                                    items:
+                                        properties:
+                                            start:
+                                                type: integer
+                                                title: Start
+                                                description: 开始时间（微秒）
+                                            end:
+                                                type: integer
+                                                title: End
+                                                description: 结束时间（微秒）
+                                        type: object
+                                        required:
+                                            - start
+                                            - end
+                                        title: TimelineItem
+                                        description: 时间线项
+                                    type: array
+                                    title: Timelines
+                                    description: 时间线数组
+                                font_size:
+                                    title: Font Size
+                                    description: 字体大小
+                                    type: integer
+                                    nullable: true
+                                keyword_color:
+                                    title: Keyword Color
+                                    description: 关键词颜色
+                                    type: string
+                                    nullable: true
+                                keyword_font_size:
+                                    title: Keyword Font Size
+                                    description: 关键词字体大小
+                                    type: integer
+                                    nullable: true
+                                keywords:
+                                    title: Keywords
+                                    description: 文本里面的重点词列表
+                                    items:
+                                        type: string
+                                    type: array
+                                    nullable: true
+                                in_animation:
+                                    title: In Animation
+                                    description: 入场动画名称
+                                    type: string
+                                    nullable: true
+                                in_animation_duration:
+                                    title: In Animation Duration
+                                    description: 入场动画时长
+                                    type: integer
+                                    nullable: true
+                                loop_animation:
+                                    title: Loop Animation
+                                    description: 组合动画名称
+                                    type: string
+                                    nullable: true
+                                loop_animation_duration:
+                                    title: Loop Animation Duration
+                                    description: 组合动画时长
+                                    type: integer
+                                    nullable: true
+                                out_animation:
+                                    title: Out Animation
+                                    description: 出场动画名称
+                                    type: string
+                                    nullable: true
+                                out_animation_duration:
+                                    title: Out Animation Duration
+                                    description: 出场动画时长
+                                    type: integer
+                                    nullable: true
+                                transition:
+                                    title: Transition
+                                    description: 转场名称
+                                    type: string
+                                    nullable: true
+                                transition_duration:
+                                    title: Transition Duration
+                                    description: 转场时长
+                                    type: integer
+                                    nullable: true
+                            type: object
+                            required:
+                                - texts
+                                - timelines
+                            title: CaptionInfosRequest
+                            description: 字幕信息请求参数
+                required: true
+            responses:
+                '200':
+                    description: Successful Response
+                    content:
+                        application/json:
+                            schema:
+                                properties:
+                                    infos:
+                                        type: string
+                                        title: Infos
+                                        description: JSON字符串格式的字幕信息
+                                type: object
+                                required:
+                                    - infos
+                                title: CaptionInfosResponse
+                                description: 字幕信息响应参数
+    /effect_infos:
+        post:
+            operationId: effect_infos
+            summary: 根据时间线关联特效
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            properties:
+                                effects:
+                                    items:
+                                        type: string
+                                    type: array
+                                    title: Effects
+                                    description: 特效名称列表
+                                timelines:
+                                    items:
+                                        properties:
+                                            start:
+                                                type: integer
+                                                title: Start
+                                                description: 开始时间（微秒）
+                                            end:
+                                                type: integer
+                                                title: End
+                                                description: 结束时间（微秒）
+                                        type: object
+                                        required:
+                                            - start
+                                            - end
+                                        title: TimelineItem
+                                        description: 时间线项
+                                    type: array
+                                    title: Timelines
+                                    description: 时间线数组
+                            type: object
+                            required:
+                                - effects
+                                - timelines
+                            title: EffectInfosRequest
+                            description: 特效信息请求参数
+                required: true
+            responses:
+                '200':
+                    description: Successful Response
+                    content:
+                        application/json:
+                            schema:
+                                properties:
+                                    infos:
+                                        type: string
+                                        title: Infos
+                                        description: JSON字符串格式的特效信息
+                                type: object
+                                required:
+                                    - infos
+                                title: EffectInfosResponse
+                                description: 特效信息响应参数
+    /keyframes_infos:
+        post:
+            operationId: keyframes_infos
+            summary: 关键帧数据生成器
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            properties:
+                                ctype:
+                                    type: string
+                                    title: Ctype
+                                    description: '关键帧类型：KFTypePositionX: X轴移动，需要提供width参数，值会被除以width进行归一化 KFTypePositionY: Y轴移动，需要提供height参数，值会被除以height进行归一化 KFTypeRotation: 旋转角度，值范围必须在0-360度之间 UNIFORM_SCALE: 均匀缩放，值范围必须在0.01-5之间 KFTypeAlpha: 透明度，值范围必须在0-1之间'
+                                offsets:
+                                    type: string
+                                    title: Offsets
+                                    description: 需要放置关键帧的位置比例，eg：0|100 这个就是代表在开始和结尾放置，0|50|100代表在开头，中间，结尾放置3个关键帧
+                                values:
+                                    type: string
+                                    title: Values
+                                    description: 对应offsets的值，长度要一致，比如1|2，或者1|2|1
+                                segment_infos:
+                                    items:
+                                        properties:
+                                            id:
+                                                type: string
+                                                title: Id
+                                                description: 片段ID
+                                            start:
+                                                type: integer
+                                                title: Start
+                                                description: 开始时间（微秒）
+                                            end:
+                                                type: integer
+                                                title: End
+                                                description: 结束时间（微秒）
+                                        type: object
+                                        required:
+                                            - id
+                                            - start
+                                            - end
+                                        title: SegmentInfoItem
+                                        description: 轨道数据项
+                                    type: array
+                                    title: Segment Infos
+                                    description: 轨道数据，对象数组
+                                height:
+                                    title: Height
+                                    description: 视频高，可选参数
+                                    type: integer
+                                    nullable: true
+                                width:
+                                    title: Width
+                                    description: 视频宽，可选参数
+                                    type: integer
+                                    nullable: true
+                            type: object
+                            required:
+                                - ctype
+                                - offsets
+                                - values
+                                - segment_infos
+                            title: KeyframesInfosRequest
+                            description: 关键帧信息请求参数
+                required: true
+            responses:
+                '200':
+                    description: Successful Response
+                    content:
+                        application/json:
+                            schema:
+                                properties:
+                                    keyframes_infos:
+                                        type: string
+                                        title: Keyframes Infos
+                                        description: JSON字符串格式的关键帧信息
+                                type: object
+                                required:
+                                    - keyframes_infos
+                                title: KeyframesInfosResponse
+                                description: 关键帧信息响应参数
+    /video_infos:
+        post:
+            operationId: video_infos
+            summary: 根据时间线制作视频数据
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            properties:
+                                video_urls:
+                                    items:
+                                        type: string
+                                    type: array
+                                    title: Video Urls
+                                    description: 视频列表
+                                timelines:
+                                    items:
+                                        properties:
+                                            start:
+                                                type: integer
+                                                title: Start
+                                                description: 开始时间（微秒）
+                                            end:
+                                                type: integer
+                                                title: End
+                                                description: 结束时间（微秒）
+                                        type: object
+                                        required:
+                                            - start
+                                            - end
+                                        title: TimelineItem
+                                        description: 时间线项
+                                    type: array
+                                    title: Timelines
+                                    description: 时间线数组
+                                height:
+                                    title: Height
+                                    description: 视频高
+                                    type: integer
+                                    nullable: true
+                                width:
+                                    title: Width
+                                    description: 视频宽
+                                    type: integer
+                                    nullable: true
+                                mask:
+                                    title: Mask
+                                    description: 视频蒙版，可填写值：圆形，矩形，爱心，星形
+                                    type: string
+                                    nullable: true
+                                transition:
+                                    title: Transition
+                                    description: 转场名称
+                                    type: string
+                                    nullable: true
+                                transition_duration:
+                                    title: Transition Duration
+                                    description: 转场时长，整数
+                                    type: integer
+                                    nullable: true
+                                volume:
+                                    title: Volume
+                                    description: float类型，音量大小，0-10,默认1
+                                    default: 1.0
+                                    type: number
+                                    nullable: true
+                            type: object
+                            required:
+                                - video_urls
+                                - timelines
+                            title: VideoInfosRequest
+                            description: 视频信息请求参数
+                required: true
+            responses:
+                '200':
+                    description: Successful Response
+                    content:
+                        application/json:
+                            schema:
+                                properties:
+                                    infos:
+                                        type: string
+                                        title: Infos
+                                        description: JSON字符串格式的视频信息
+                                type: object
+                                required:
+                                    - infos
+                                title: VideoInfosResponse
+                                description: 视频信息响应参数
+    /search_sticker:
+        post:
+            operationId: search_sticker
+            summary: 查找贴纸
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            properties:
+                                keyword:
+                                    type: string
+                                    title: Keyword
+                                    description: 关键词，必选参数
+                            type: object
+                            required:
+                                - keyword
+                            title: SearchStickerRequest
+                            description: 搜索贴纸请求参数
+                required: true
+            responses:
+                '200':
+                    description: Successful Response
+                    content:
+                        application/json:
+                            schema:
+                                properties:
+                                    data:
+                                        items:
+                                            properties:
+                                                sticker:
+                                                    properties:
+                                                        large_image:
+                                                            properties:
+                                                                image_url:
+                                                                    type: string
+                                                                    title: Image Url
+                                                                    description: 图片URL
+                                                            type: object
+                                                            required:
+                                                                - image_url
+                                                            title: LargeImage
+                                                            description: 大图信息
+                                                        preview_cover:
+                                                            type: string
+                                                            title: Preview Cover
+                                                            description: 预览封面
+                                                        sticker_package:
+                                                            properties:
+                                                                height_per_frame:
+                                                                    type: integer
+                                                                    title: Height Per Frame
+                                                                    description: 每帧高度
+                                                                size:
+                                                                    type: integer
+                                                                    title: Size
+                                                                    description: 贴纸包大小
+                                                                width_per_frame:
+                                                                    type: integer
+                                                                    title: Width Per Frame
+                                                                    description: 每帧宽度
+                                                            type: object
+                                                            required:
+                                                                - height_per_frame
+                                                                - size
+                                                                - width_per_frame
+                                                            title: StickerPackage
+                                                            description: 贴纸包信息
+                                                        sticker_type:
+                                                            type: integer
+                                                            title: Sticker Type
+                                                            description: 贴纸类型
+                                                        track_thumbnail:
+                                                            type: string
+                                                            title: Track Thumbnail
+                                                            description: 轨道缩略图
+                                                    type: object
+                                                    required:
+                                                        - large_image
+                                                        - preview_cover
+                                                        - sticker_package
+                                                        - sticker_type
+                                                        - track_thumbnail
+                                                    title: StickerInfo
+                                                    description: 贴纸信息
+                                                sticker_id:
+                                                    type: string
+                                                    title: Sticker Id
+                                                    description: 贴纸ID
+                                                title:
+                                                    type: string
+                                                    title: Title
+                                                    description: 贴纸标题
+                                            type: object
+                                            required:
+                                                - sticker
+                                                - sticker_id
+                                                - title
+                                            title: StickerItem
+                                            description: 贴纸项
+                                        type: array
+                                        title: Data
+                                        description: 贴纸数据列表
+                                type: object
+                                required:
+                                    - data
+                                title: SearchStickerResponse
+                                description: 搜索贴纸响应参数
+    /get_url:
+        post:
+            operationId: get_url
+            summary: 提取链接，用于多值返回变成单值返回
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            properties:
+                                output:
+                                    type: string
+                                    title: Output
+                                    description: 提取内容
+                            type: object
+                            required:
+                                - output
+                            title: GetUrlRequest
+                            description: 提取链接请求参数
+                required: true
+            responses:
+                '200':
+                    description: Successful Response
+                    content:
+                        application/json:
+                            schema:
+                                properties:
+                                    output:
+                                        type: string
+                                        title: Output
+                                        description: 提取内容
+                                type: object
+                                required:
+                                    - output
+                                title: GetUrlResponse
+                                description: 提取链接响应参数
+    /str_list_to_objs:
+        post:
+            operationId: str_list_to_objs
+            summary: 字符串列表转化成对象列表
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            properties:
+                                infos:
+                                    items:
+                                        type: string
+                                    type: array
+                                    title: Infos
+                                    description: 字符串列表
+                            type: object
+                            required:
+                                - infos
+                            title: StrListToObjsRequest
+                            description: 字符串列表转对象列表请求参数
+                required: true
+            responses:
+                '200':
+                    description: Successful Response
+                    content:
+                        application/json:
+                            schema:
+                                properties:
+                                    infos:
+                                        items:
+                                            properties:
+                                                output:
+                                                    type: string
+                                                    title: Output
+                                                    description: URL地址
+                                            type: object
+                                            required:
+                                                - output
+                                            title: StrListToObjsItem
+                                            description: 字符串列表转对象列表项
+                                        type: array
+                                        title: Infos
+                                        description: 对象列表
+                                type: object
+                                required:
+                                    - infos
+                                title: StrListToObjsResponse
+                                description: 字符串列表转对象列表响应参数
+    /str_to_list:
+        post:
+            operationId: str_to_list
+            summary: 字符转列表
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            properties:
+                                obj:
+                                    type: string
+                                    title: Obj
+                                    description: 对象内容
+                            type: object
+                            required:
+                                - obj
+                            title: StrToListRequest
+                            description: 字符转列表请求参数
+                required: true
+            responses:
+                '200':
+                    description: Successful Response
+                    content:
+                        application/json:
+                            schema:
+                                properties:
+                                    infos:
+                                        items:
+                                            type: string
+                                        type: array
+                                        title: Infos
+                                        description: 字符串列表
+                                type: object
+                                required:
+                                    - infos
+                                title: StrToListResponse
+                                description: 字符转列表响应参数
+    /objs_to_str_list:
+        post:
+            operationId: objs_to_str_list
+            summary: 对象列表转化成字符串列表
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            properties:
+                                outputs:
+                                    items:
+                                        properties:
+                                            output:
+                                                type: string
+                                                title: Output
+                                                description: URL地址
+                                        type: object
+                                        required:
+                                            - output
+                                        title: ObjItem
+                                        description: 对象项
+                                    type: array
+                                    title: Outputs
+                                    description: 数据对象
+                            type: object
+                            required:
+                                - outputs
+                            title: ObjsToStrListRequest
+                            description: 对象列表转化成字符串列表请求参数
+                required: true
+            responses:
+                '200':
+                    description: Successful Response
+                    content:
+                        application/json:
+                            schema:
+                                properties:
+                                    infos:
+                                        items:
+                                            type: string
+                                        type: array
+                                        title: Infos
+                                        description: 字符串列表
+                                type: object
+                                required:
+                                    - infos
+                                title: ObjsToStrListResponse
+                                description: 对象列表转化成字符串列表响应参数
 servers:
     - url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1

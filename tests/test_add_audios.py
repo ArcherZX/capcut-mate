@@ -29,24 +29,23 @@ def test_add_audios():
         audio_infos = [
             {
                 "audio_url": "https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3",
-                "duration": 10000000,  # 10秒 (微秒)
+                "duration": 10000000,  
                 "start": 0,
-                "end": 5000000,  # 前5秒
+                "end": 5000000, 
                 "volume": 0.8,
                 "audio_effect": "reverb"
             },
             {
                 "audio_url": "https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3",
-                "duration": 15000000,  # 15秒 (微秒)
-                "start": 5000000,  # 从第5秒开始
-                "end": 10000000,   # 到第10秒结束
+                "duration": 15000000,  
+                "start": 5000000, 
+                "end": 10000000,  
                 "volume": 1.0
             },
-            # 测试不提供duration字段的情况
             {
                 "audio_url": "https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3",
-                "start": 10000000,  # 从第10秒开始
-                "end": 15000000,    # 到第15秒结束
+                "start": 10000000, 
+                "end": 15000000,    
                 "volume": 0.5
             }
         ]
