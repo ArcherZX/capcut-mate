@@ -29,17 +29,17 @@ def test_caption_keywords():
         captions = [
             {
                 "start": 0,
-                "end": 5000000,  # 5秒
+                "end": 5000000,
                 "text": "欢迎使用剪映字幕功能",
-                "keyword": "剪映|功能",  # 关键词
-                "keyword_color": "#ff0000"  # 红色高亮
+                "keyword": "剪映|功能", 
+                "keyword_color": "#ff0000" 
             },
             {
                 "start": 5000000,
-                "end": 10000000,  # 10秒
+                "end": 10000000,
                 "text": "这是一个测试字幕",
                 "keyword": "测试",
-                "keyword_color": "#00ff00"  # 绿色高亮
+                "keyword_color": "#00ff00" 
             }
         ]
         

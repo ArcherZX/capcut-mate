@@ -28,26 +28,26 @@ def test_add_images():
         add_images_url = "https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/add_images"
         image_infos = [
             {
-                "image_url": "https://example.com/image1.jpg",
+                "image_url": "https://p2.ssl.qhimgs1.com/sdr/400__/t014c6ec5f35e84c688.jpg",
                 "width": 1024,
                 "height": 1024,
                 "start": 0,
-                "end": 2000000,  # 显示2秒
+                "end": 2000000, 
                 "in_animation": "淡入",
                 "out_animation": "淡出",
-                "in_animation_duration": 500000,  # 0.5秒
-                "out_animation_duration": 500000,  # 0.5秒
+                "in_animation_duration": 500000, 
+                "out_animation_duration": 500000,
                 "transition": "淡入淡出",
-                "transition_duration": 500000  # 0.5秒
+                "transition_duration": 500000 
             },
             {
-                "image_url": "https://example.com/image2.png", 
+                "image_url": "https://p2.ssl.qhimgs1.com/sdr/400__/t014c6ec5f35e84c688.jpg", 
                 "width": 800,
                 "height": 600,
-                "start": 2000000,  # 从第2秒开始
-                "end": 5000000,    # 显示到第5秒
+                "start": 2000000,  
+                "end": 5000000,  
                 "loop_animation": "呼吸",
-                "loop_animation_duration": 1000000  # 1秒循环
+                "loop_animation_duration": 1000000 
             }
         ]
         

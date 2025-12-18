@@ -3,21 +3,21 @@ components:
         add_audios:
             value:
                 ReqExample:
-                    audio_infos: '[{"audio_url":"https://www.jcaigc.cn/output/upload/2025-10-27-23/20251027234830.mp3","duration":23184000,"end":23184000,"start":0}]'
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
+                    audio_infos: '[             {                 "audio_url": "https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3",                 "duration": 10000000,                   "start": 0,                 "end": 5000000,                  "volume": 0.8,                 "audio_effect": "reverb"             }]'
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
                 RespExample:
                     audio_ids:
-                        - 9000bc9efb744c3196fb1d225993f43d
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
-                    track_id: a2d21e5a343c4f1eba3c9234bea16658
+                        - e279a13c56e945318d5cac6551ab21f1
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
+                    track_id: 632a073527ff46228c41208a3b589746
         add_captions:
             value:
                 ReqExample:
                     alignment: 1
                     alpha: 1
                     bold: false
-                    captions: '[{"start":0,"end":10000000,"text":"你好，剪映","keyword":"好","keyword_color":"#457616","keyword_font_size":15,"font_size":15}]'
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=2025120615531620e864b1
+                    captions: '[             {                 "start": 0,                 "end": 5000000,                 "text": "欢迎使用剪映字幕功能",                 "keyword": "剪映|功能",                  "keyword_color": "#ff0000"              },             {                 "start": 5000000,                 "end": 10000000,                 "text": "这是一个测试字幕",                 "keyword": "测试",                 "keyword_color": "#00ff00"              }         ]'
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
                     font_size: 15
                     has_shadow: false
                     italic: false
@@ -25,146 +25,208 @@ components:
                     line_spacing: 0
                     scale_x: 1
                     scale_y: 1
-                    shadow_info: '{}'
+                    shadow_info:
+                        shadow_alpha: 1
+                        shadow_angle: 0
+                        shadow_diffuse: 0
+                        shadow_distance: 0
                     style_text: 0
                     text_color: '#ffffff'
                     transform_x: 0
                     transform_y: 0
                     underline: false
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=2025120615531620e864b1
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
                     segment_ids:
-                        - 64af24de7d554170a35e164715a02d56
+                        - d92ae63b23b74460b20e9ff3a67ab87d
+                        - 8176ac1fcd454ea686cf46ef2519e99b
                     segment_infos:
-                        -   end: 10000000
-                            id: 64af24de7d554170a35e164715a02d56
-                            start: 0
+                        - end: 5000000
+                          id: d92ae63b23b74460b20e9ff3a67ab87d
+                          start: 0
+                        - end: 10000000
+                          id: 8176ac1fcd454ea686cf46ef2519e99b
+                          start: 5000000
                     text_ids:
-                        - d3d852b619834d68982d80f9c69c23c9
-                    track_id: 7eaa2b726a9c40cf9136ef4ae1f9e28e
+                        - 2b6551b2647649e1b932fb6fe05c276f
+                        - fba6fc31f5ec4b6b89d2d1a73a432188
+                    track_id: 0a5fd02c9e1d4f7bbae23b5af8927646
         add_effects:
             value:
                 ReqExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
-                    effect_infos: '[{"effect_title": "录制边框 III","start": 0,"end": 5000000}]'
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
+                    effect_infos: '[{"effect_title":"金粉闪闪","end":5000000,"start":0}]'
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
                     effect_ids:
-                        - 34c70fba3619444fa897110b40b39386
+                        - 55a80358997342d9a03c4d3318420888
                     segment_ids:
-                        - 23e0c0900c69427f82e44243183706c9
-                    track_id: 2ffea3839d304f83ae29dadc43a18227
+                        - a2da01ce3d8f4444b0d46ae4ff61d0d1
+                    track_id: 038a075ff50c4274928c7ef6af827de5
         add_images:
             value:
                 ReqExample:
                     alpha: 1
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
-                    image_infos: '[{"image_url":"https://assets.jcaigc.cn/demo.png","width":1920,"height":1080,"start":0,"end":5000000,"duration":5000000,"animation":"淡入淡出","transition":"溶解","transition_duration":500000}]'
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
+                    image_infos: '[             {                 "image_url": "https://p2.ssl.qhimgs1.com/sdr/400__/t014c6ec5f35e84c688.jpg",                 "width": 1024,                 "height": 1024,                 "start": 0,                 "end": 2000000,                  "in_animation": "淡入",                 "out_animation": "淡出",                 "in_animation_duration": 500000,                  "out_animation_duration": 500000,                 "transition": "淡入淡出",                 "transition_duration": 500000              },             {                 "image_url": "https://p2.ssl.qhimgs1.com/sdr/400__/t014c6ec5f35e84c688.jpg",                  "width": 800,                 "height": 600,                 "start": 2000000,                   "end": 5000000,                   "loop_animation": "呼吸",                 "loop_animation_duration": 1000000              }         ]'
                     scale_x: 1
                     scale_y: 1
                     transform_x: 0
                     transform_y: 0
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
                     image_ids:
-                        - fa67760440104ca3adacdfd694fc25da
+                        - 1d2b4d9ca0d84f0c85647d6d17d3800b
+                        - e24bccbc3762475488b4f51e4065e265
                     segment_ids:
-                        - 2d19f38d5f544eecad18847e5eac1745
+                        - 603f56b71a064069bb2c7785a76f318f
+                        - 9b4120f68c2f4149bb8249f0b39b3b06
                     segment_infos:
-                        -   end: 5000000
-                            id: 2d19f38d5f544eecad18847e5eac1745
-                            start: 0
-                    track_id: 38c8dfee92374137998715329494a8f9
+                        - end: 2000000
+                          id: 603f56b71a064069bb2c7785a76f318f
+                          start: 0
+                        - end: 5000000
+                          id: 9b4120f68c2f4149bb8249f0b39b3b06
+                          start: 2000000
+                    track_id: 8b3cd247c13a418bada3892345fcc5d9
         add_keyframes:
             value:
                 ReqExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
-                    keyframes: '[{"segment_id":"81e787883bc14dbda144c4a0f49262c2","property":"KFTypePositionX","offset":0.5,"value":-0.1}]'
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
+                    keyframes: ' [ { "offset": 5000000, "property": "KFTypePositionX", "segment_id": "3e3e2bdb8c82415c84fef5a06979eabe", "value": 0 } ]'
                 RespExample:
                     affected_segments:
-                        - 81e787883bc14dbda144c4a0f49262c2
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
+                        - 3e3e2bdb8c82415c84fef5a06979eabe
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
                     keyframes_added: 1
         add_masks:
             value:
                 ReqExample:
-                    draft_url: 线性
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
                     name: 线性
                     segment_ids:
-                        - beb4adbea83d41d08021cf4e8f219206
-                RespExample: {}
+                        - 3e3e2bdb8c82415c84fef5a06979eabe
+                RespExample:
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
         add_sticker:
             value:
                 ReqExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
-                    end: 5000000
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
+                    end: 3000000
                     scale: 1
                     start: 0
-                    sticker_id: '7326810673609018675'
+                    sticker_id: "6927249213973679363"
                     transform_x: 0
                     transform_y: 0
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262337379d98b90e
-                    duration: 5000000
-                    segment_id: 7902e009fcfb44768f6f73e9432b5d5b
-                    sticker_id: '7326810673609018675'
-                    track_id: 10b612824bcd4dd882ab764d145dd7ce
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
+                    duration: 3000000
+                    segment_id: be4a859f341d46858d45d97b2bccc9b3
+                    sticker_id: "6927249213973679363"
+                    track_id: b3fe6a43b09f4baaa7af40fba814147c
         add_text_style:
             value:
                 ReqExample:
                     font_size: 15
-                    keyword: 五个快乐到死的顶级思维
+                    keyword: 你好
                     keyword_color: '#ff7100'
                     keyword_font_size: 15
-                    text: 快乐|顶级思维
+                    text: 你好
                 RespExample:
-                    text_style: '{"text":"快乐|顶级思维","styles":[{"fill":{"content":{"solid":{"color":[1.0,1.0,1.0]}}},"range":[0,7],"size":15,"font":{"id":"","path":""}}]}'
+                    text_style: '{"text":"你好","styles":[{"fill":{"content":{"solid":{"color":[1.0,0.44313725490196076,0.0]}}},"range":[0,2],"size":15,"font":{"id":"","path":""},"useLetterColor":true}]}'
         add_videos:
             value:
                 ReqExample:
                     alpha: 1
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
                     scale_x: 1
                     scale_y: 1
                     scene_timelines: []
                     transform_x: 0
                     transform_y: 0
-                    video_infos: '[{"video_url": "https://assets.jcaigc.cn/min.mp4","width": 1920,"height": 1080,"start": 0,"end": 3000000,"duration": 6000000,"mask": "","transition": "","transition_duration": 500000,"volume": 1}]'
+                    video_infos: '[             {                 "video_url": "https://dowload-1315996929.cos.ap-shanghai.myqcloud.com/Fangdder%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B_20251201_13212923.mp4",                 "width": 1920,                 "height": 1080,                 "start": 0,                 "end": 3000000,                   "duration": 6000000,                   "volume": 0.8             }]'
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
                     segment_ids:
-                        - 20285056b4194e2c8944b587ceb592a7
-                    track_id: 720274203a11442280b64570caf362c4
+                        - 3e3e2bdb8c82415c84fef5a06979eabe
+                    track_id: c8e6970ba3d94a07b634b94ac1cc26ff
                     video_ids:
-                        - 9b9f47126f384a6f95434cdc3fed5b7c
+                        - 1d2b4d9ca0d84f0c85647d6d17d3800b
+                        - e24bccbc3762475488b4f51e4065e265
+                        - 1c12b6a2c9a449f894fabffc1d72020d
+        audio_infos:
+            value:
+                ReqExample:
+                    mp3_urls:
+                        - https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3
+                        - https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3
+                    timelines:
+                        - end: 5000000
+                          start: 0
+                        - end: 10000000
+                          start: 5000000
+                RespExample:
+                    infos: '[{"audio_url": "https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3", "start": 0, "end": 5000000}, {"audio_url": "https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3", "start": 5000000, "end": 10000000}]'
+        audio_timelines:
+            value:
+                ReqExample:
+                    links:
+                        - https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3
+                RespExample:
+                    all_timelines:
+                        - end: 192783673
+                          start: 0
+                    timelines:
+                        - end: 192783673
+                          start: 0
+        caption_infos:
+            value:
+                ReqExample:
+                    texts:
+                        - 欢迎使用剪映字幕功能
+                        - 这是一个测试字幕
+                    timelines:
+                        - end: 5000000
+                          start: 0
+                        - end: 10000000
+                          start: 5000000
+                RespExample:
+                    infos: '[{"start": 0, "end": 5000000, "text": "欢迎使用剪映字幕功能"}, {"start": 5000000, "end": 10000000, "text": "这是一个测试字幕"}]'
         create_draft:
             value:
                 ReqExample:
                     height: 1920
                     width: 1080
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262111301f5fceff
-                    tip_url: ''
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
+                    tip_url: https://www.dongshangai.com/
         easy_create_material:
             value:
                 ReqExample:
-                    audio_url: https://assets.jcaigc.cn/test1.mp3
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262348074813d881
+                    audio_url: https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
                     font_size: 15
-                    img_url: https://assets.jcaigc.cn/demp.png
-                    text: 简创AIGC官网：www.jcaigc.cn
                     text_color: '#ffffff'
                     text_transform_y: 0
-                    video_url: https://assets.jcaigc.cn/min.mp4
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202511262348074813d881
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
                     message: 成功
+        effect_infos:
+            value:
+                ReqExample:
+                    effects:
+                        - 雪花
+                    timelines:
+                        - end: 0
+                          start: 5000000
+                RespExample:
+                    infos: '[{"effect_title": "雪花", "start": 5000000, "end": 0}]'
         get_audio_duration:
             value:
                 ReqExample:
-                    mp3_url: https://assets.jcaigc.cn/min.mp4
+                    mp3_url: https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3
                 RespExample:
-                    duration: 6900000
+                    duration: 192783673
         get_image_animations:
             value:
                 ReqExample:
@@ -172,62 +234,62 @@ components:
                     type: in
                 RespExample:
                     effects:
-                        -   category_id: pic_ruchang
-                            category_name: 图片入场
-                            duration: 600000
-                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/fade_in_pic_icon
-                            id: '35395179'
-                            material_type: sticker
-                            name: 渐显出现
-                            panel: ''
-                            path: ''
-                            platform: all
-                            request_id: ''
-                            resource_id: '7314291622525538844'
-                            start: 0
-                            type: in
-                        -   category_id: pic_ruchang
-                            category_name: 图片入场
-                            duration: 800000
-                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/scale_in_pic_icon
-                            id: '77035160'
-                            material_type: sticker
-                            name: 缩放入场
-                            panel: ''
-                            path: ''
-                            platform: all
-                            request_id: ''
-                            resource_id: '7397306443147252234'
-                            start: 0
-                            type: in
-                        -   category_id: pic_ruchang
-                            category_name: 图片入场
-                            duration: 700000
-                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/fly_in_pic_icon
-                            id: '12345679'
-                            material_type: sticker
-                            name: 飞入效果
-                            panel: ''
-                            path: ''
-                            platform: all
-                            request_id: ''
-                            resource_id: '7298765432109876544'
-                            start: 0
-                            type: in
-                        -   category_id: pic_ruchang
-                            category_name: 图片入场
-                            duration: 900000
-                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/light_emerge_pic_icon
-                            id: '98765432'
-                            material_type: sticker
-                            name: 光影浮现
-                            panel: ''
-                            path: ''
-                            platform: all
-                            request_id: ''
-                            resource_id: '7456789012345678901'
-                            start: 0
-                            type: in
+                        - category_id: pic_ruchang
+                          category_name: 图片入场
+                          duration: 600000
+                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/fade_in_pic_icon
+                          id: "35395179"
+                          material_type: sticker
+                          name: 渐显出现
+                          panel: ""
+                          path: ""
+                          platform: all
+                          request_id: ""
+                          resource_id: "7314291622525538844"
+                          start: 0
+                          type: in
+                        - category_id: pic_ruchang
+                          category_name: 图片入场
+                          duration: 800000
+                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/scale_in_pic_icon
+                          id: "77035160"
+                          material_type: sticker
+                          name: 缩放入场
+                          panel: ""
+                          path: ""
+                          platform: all
+                          request_id: ""
+                          resource_id: "7397306443147252234"
+                          start: 0
+                          type: in
+                        - category_id: pic_ruchang
+                          category_name: 图片入场
+                          duration: 700000
+                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/fly_in_pic_icon
+                          id: "12345679"
+                          material_type: sticker
+                          name: 飞入效果
+                          panel: ""
+                          path: ""
+                          platform: all
+                          request_id: ""
+                          resource_id: "7298765432109876544"
+                          start: 0
+                          type: in
+                        - category_id: pic_ruchang
+                          category_name: 图片入场
+                          duration: 900000
+                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/light_emerge_pic_icon
+                          id: "98765432"
+                          material_type: sticker
+                          name: 光影浮现
+                          panel: ""
+                          path: ""
+                          platform: all
+                          request_id: ""
+                          resource_id: "7456789012345678901"
+                          start: 0
+                          type: in
         get_text_animations:
             value:
                 ReqExample:
@@ -235,55 +297,746 @@ components:
                     type: in
                 RespExample:
                     effects:
-                        -   category_id: ruchang
-                            category_name: 入场
-                            duration: 500000
-                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/459c196951cadbd024456a63db89481f
-                            id: '35395178'
-                            material_type: sticker
-                            name: 冰雪飘动
-                            panel: ''
-                            path: ''
-                            platform: all
-                            request_id: ''
-                            resource_id: '7314291622525538843'
-                            start: 0
-                            type: in
-                        -   category_id: ruchang
-                            category_name: 入场
-                            duration: 500000
-                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/c15f5c313f8170c558043abf300a0692
-                            id: '77035159'
-                            material_type: sticker
-                            name: 变色输入
-                            panel: ''
-                            path: ''
-                            platform: all
-                            request_id: ''
-                            resource_id: '7397306443147252233'
-                            start: 0
-                            type: in
-                        -   category_id: ruchang
-                            category_name: 入场
-                            duration: 750000
-                            icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/fade_in_icon
-                            id: '12345678'
-                            material_type: sticker
-                            name: 渐显入场
-                            panel: ''
-                            path: ''
-                            platform: all
-                            request_id: ''
-                            resource_id: '7298765432109876543'
-                            start: 0
-                            type: in
+                        - category_id: ruchang
+                          category_name: 入场
+                          duration: 500000
+                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/459c196951cadbd024456a63db89481f
+                          id: "35395178"
+                          material_type: sticker
+                          name: 冰雪飘动
+                          panel: ""
+                          path: ""
+                          platform: all
+                          request_id: ""
+                          resource_id: "7314291622525538843"
+                          start: 0
+                          type: in
+                        - category_id: ruchang
+                          category_name: 入场
+                          duration: 500000
+                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/c15f5c313f8170c558043abf300a0692
+                          id: "77035159"
+                          material_type: sticker
+                          name: 变色输入
+                          panel: ""
+                          path: ""
+                          platform: all
+                          request_id: ""
+                          resource_id: "7397306443147252233"
+                          start: 0
+                          type: in
+                        - category_id: ruchang
+                          category_name: 入场
+                          duration: 750000
+                          icon_url: https://lf5-hl-hw-effectcdn-tos.byteeffecttos.com/obj/ies.fe.effect/fade_in_icon
+                          id: "12345678"
+                          material_type: sticker
+                          name: 渐显入场
+                          panel: ""
+                          path: ""
+                          platform: all
+                          request_id: ""
+                          resource_id: "7298765432109876543"
+                          start: 0
+                          type: in
+        get_url:
+            value:
+                ReqExample:
+                    output: https://ark-content-generation-cn-beijing.tos-cn-beijing.volces.com/doubao-seedance-1-0-lite-i2v/02176558695167100000000000000000000ffffac1514364c462a.mp4?X-Tos-Algorithm=TOS4-HMAC-SHA256&X-Tos-Credential=AKLTYWJkZTExNjA1ZDUyNDc3YzhjNTM5OGIyNjBhNDcyOTQ%2F20251213%2Fcn-beijing%2Ftos%2Frequest&X-Tos-Date=20251213T004926Z&X-Tos-Expires=86400&X-Tos-Signature=2c9ca9ad32e2bf6f93f98f944cec81cf1a042a3622ffd86ebfaa4cc6f853f047&X-Tos-SignedHeaders=host
+                RespExample:
+                    output: https://ark-content-generation-cn-beijing.tos-cn-beijing.volces.com/doubao-seedance-1-0-lite-i2v/02176558695167100000000000000000000ffffac1514364c462a.mp4?X-Tos-Algorithm=TOS4-HMAC-SHA256&X-Tos-Credential=AKLTYWJkZTExNjA1ZDUyNDc3YzhjNTM5OGIyNjBhNDcyOTQ%2F20251213%2Fcn-beijing%2Ftos%2Frequest&X-Tos-Date=20251213T004926Z&X-Tos-Expires=86400&X-Tos-Signature=2c9ca9ad32e2bf6f93f98f944cec81cf1a042a3622ffd86ebfaa4cc6f853f047&X-Tos-SignedHeaders=host
+        imgs_infos:
+            value:
+                ReqExample:
+                    imgs:
+                        - https://p2.ssl.qhimgs1.com/sdr/400__/t014c6ec5f35e84c688.jpg
+                    timelines:
+                        - end: 2000000
+                          start: 0
+                RespExample:
+                    infos: '[{"image_url": "https://p2.ssl.qhimgs1.com/sdr/400__/t014c6ec5f35e84c688.jpg", "start": 0, "end": 2000000}]'
+        keyframes_infos:
+            value:
+                ReqExample:
+                    ctype: KFTypePositionX
+                    offsets: 0|50|100
+                    segment_infos:
+                        - end: 3000000
+                          id: 3e3e2bdb8c82415c84fef5a06979eabe
+                          start: 0
+                    values: 1|2|1
+                    width: 1920
+                RespExample:
+                    keyframes_infos: '[{"offset": 0, "property": "KFTypePositionX", "segment_id": "3e3e2bdb8c82415c84fef5a06979eabe", "value": 0.0005208333333333333}, {"offset": 1500000, "property": "KFTypePositionX", "segment_id": "3e3e2bdb8c82415c84fef5a06979eabe", "value": 0.0010416666666666667}, {"offset": 3000000, "property": "KFTypePositionX", "segment_id": "3e3e2bdb8c82415c84fef5a06979eabe", "value": 0.0005208333333333333}]'
+        objs_to_str_list:
+            value:
+                ReqExample:
+                    outputs:
+                        - output: https://p2.ssl.qhimgs1.com/sdr/400__/t014c6ec5f35e84c688.jpg
+                RespExample:
+                    infos:
+                        - https://p2.ssl.qhimgs1.com/sdr/400__/t014c6ec5f35e84c688.jpg
         save_draft:
             value:
                 ReqExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=20251126220753b7e35362
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
                 RespExample:
-                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=20251126220753b7e35362
+                    draft_url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
                     message: 成功
+        search_sticker:
+            value:
+                ReqExample:
+                    keyword: 雪
+                RespExample:
+                    data:
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/2ef8c844c04845c1961c0da2f7c71a95~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797308541&x-signature=BYCLcYyGmuJIYsu8ICYJUAqu5CI%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 280
+                                size: 130400
+                                width_per_frame: 209
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/2ef8c844c04845c1961c0da2f7c71a95~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308541&x-signature=%2FmTIi4KgKZLXLCp%2Btutf4SwCblU%3D&format=.png
+                          sticker_id: "7029603624288390430"
+                          title: 冬日冬季梦幻飘雪雪花
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/34e2fcc6ed6649d88f3c5664787f33ee~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797308541&x-signature=u8pjW%2Fo3MsqipnzFvcU96SvJzqQ%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 280
+                                size: 7332
+                                width_per_frame: 280
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/34e2fcc6ed6649d88f3c5664787f33ee~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308541&x-signature=WzT06GwHx7Ash%2BdbTBSTVmoj5rg%3D&format=.png
+                          sticker_id: "7068169444723313950"
+                          title: 大雪，动图
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/a87dd57af5bc4d889b52fbe742bb734e~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308570&x-signature=emkO8mfMnGfIxOcoSH1lqJoodp8%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 137098
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/a87dd57af5bc4d889b52fbe742bb734e~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308570&x-signature=rDFuFqrPHTgklp9LjzAsr3jzwIg%3D&format=.png
+                          sticker_id: "7051138497616284936"
+                          title: 虎年春节新年小年雪地放鞭炮
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/38ece837c193416696a75c73d05766b8~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797308657&x-signature=Lw52CylpxiFYmkTSymUhDs6TMs4%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 280
+                                size: 80837
+                                width_per_frame: 280
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/38ece837c193416696a75c73d05766b8~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308657&x-signature=%2FxIOeUL7aZHASI8SE%2BB9t1Wu9%2FI%3D&format=.png
+                          sticker_id: "7036038170063965448"
+                          title: 圣诞节雪人圣诞树
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/834c426e43de4aa684cc093477ae6b03~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308672&x-signature=KzDD6Dd6yKLBQFJ8JTBsYPTTBNY%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 307410
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/834c426e43de4aa684cc093477ae6b03~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308672&x-signature=3Jp2RIRwj%2B0GanbibX5j%2FmQ3Ajw%3D&format=.png
+                          sticker_id: "7023978059908844808"
+                          title: '  冬天冬季二十四节气节气小雪习俗冬腊风腌蓄以御冬毛笔字 '
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/4b4081b154bb44d194540aa24938c206~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308682&x-signature=KZW7S6de6MW0qblt%2BstG3zJseFM%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 486
+                                size: 317060
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/4b4081b154bb44d194540aa24938c206~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308682&x-signature=YqykOsuWMT9IEIuGO650tXe0dCU%3D&format=.png
+                          sticker_id: "7049643552434867470"
+                          title: ' 冬天冬季冬日小寒大寒节气手绘蓝色雪花垂吊边框 '
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/2d09efe74b374eda8b8f8ed89092c9b5~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308694&x-signature=253gPyJGUQXS8bYUoV9xOGyZvJg%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 360
+                                size: 150422
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/2d09efe74b374eda8b8f8ed89092c9b5~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308694&x-signature=2lAT1yGiTgF8eYkWQUnFlGm4B10%3D&format=.png
+                          sticker_id: "7027344519318211876"
+                          title: '冬天冬季立冬小雪大雪初雪冬至节气农俗晒鱼干 '
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/2426d876181a424cb2255affb3479f98~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308699&x-signature=56R5fvLeZrE1TjJ%2FAarfULG8P7U%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 99390
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/2426d876181a424cb2255affb3479f98~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308699&x-signature=Bk3Hry00wrwVYg5i6%2FHo0xYwU4o%3D&format=.png
+                          sticker_id: "7146008521438448931"
+                          title: 石塑粘土-可爱雪糕筒路障
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/7cb7516e947b47ea929e3a71f0da3574~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308699&x-signature=NUZlyCV398jcYHGC0vtlC5MsKqE%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 320
+                                size: 83698
+                                width_per_frame: 320
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/7cb7516e947b47ea929e3a71f0da3574~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308699&x-signature=G9NY%2Bq%2Fc9PfyNgTqEp9wFyHWnuI%3D&format=.png
+                          sticker_id: "7016494545164569869"
+                          title: 交通标识物雪糕筒
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/f6ad5f36f210491d96463f760dc4c2a7~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308699&x-signature=l7CkO09f8Iel9%2FYnzWJaROpZsGs%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 500
+                                size: 28453
+                                width_per_frame: 500
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/f6ad5f36f210491d96463f760dc4c2a7~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308699&x-signature=JR%2BUpOl4Te%2FtBGekuO%2FLIdeAeK8%3D&format=.png
+                          sticker_id: "7205028468365462796"
+                          title: 卡通拦路雪糕筒贴纸
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/25f3fb650d614fa9ad89589c340763aa~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308700&x-signature=aBHmpxzzagA3Zr1kX%2FkKyFiC5as%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 216
+                                size: 62630
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/25f3fb650d614fa9ad89589c340763aa~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308700&x-signature=5C3TulyJ1RMumB3zoMfdHgiQg1E%3D&format=.png
+                          sticker_id: "7028071750244093198"
+                          title: 我是檐上三寸雪你是人间惊鸿客 冬天下雪 情侣 旅行 手写字体
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/4652b7205b584bb39410bbce9b659367~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308766&x-signature=5FiwA2zlTYhWb%2FZfYmGAYjR5e2g%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 94967
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/4652b7205b584bb39410bbce9b659367~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308766&x-signature=449coRzq2pmKnyEMRLBTXlf5PXs%3D&format=.png
+                          sticker_id: "7029542968251960589"
+                          title: 可爱小清新钱袋礼物袋雪花圣诞节元素橙色
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/a604d0dc00ed45a8b0b4d5fe3a00796d~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797308773&x-signature=GuO4dqsO8YvQaHOuufOro9IzG10%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 282
+                                size: 2478771
+                                width_per_frame: 282
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/a604d0dc00ed45a8b0b4d5fe3a00796d~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308773&x-signature=saLk8VskwgC%2Fxsn9mXFt5Hg03v8%3D&format=.png
+                          sticker_id: "6915326123194715399"
+                          title: 金雪表情包“人是铁饭是钢一顿不吃饿的慌”
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/cf2cebf120e54a45a8c5fe0031b8f2c5~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797308787&x-signature=uUKy2uXeR8RLRe4ax0dgKdqLwdA%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 280
+                                size: 31630
+                                width_per_frame: 280
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/cf2cebf120e54a45a8c5fe0031b8f2c5~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308787&x-signature=bl3Ob7O2qqU3Pih1%2B10HpLA8jk0%3D&format=.png
+                          sticker_id: "7434348649544502582"
+                          title: 纵享冰雪
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/fc1e8f3d66d8481a904f36c14d500caa~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308787&x-signature=Y4Ow4UZIt0a%2FLVRaAW88chTE4WA%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 174908
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/fc1e8f3d66d8481a904f36c14d500caa~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308787&x-signature=NkSYGF64wHKq1IXiHPMmhfv21LA%3D&format=.png
+                          sticker_id: "7434351747302231330"
+                          title: 纵享冰雪
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/1c401de79b1f4102a63db32b775a3081~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308809&x-signature=6usvbZsfGANWZ4sooy9a9S9I6Do%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 483
+                                size: 113457
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/1c401de79b1f4102a63db32b775a3081~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308809&x-signature=hHl9UJVBnZCp2pTjgXG1jDP2N9Q%3D&format=.png
+                          sticker_id: "7026257101001329950"
+                          title: 温柔的风柔软的云里还有橘子味的拥抱 冬天下雪假期旅行手写字体
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/d216dcfbcf9b42b4b4240bf926f45ff4~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797308811&x-signature=kI88iMd9CFSJCJJr4PMFkX%2FGRE0%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 280
+                                size: 791719
+                                width_per_frame: 224
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/d216dcfbcf9b42b4b4240bf926f45ff4~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308811&x-signature=H7HoeqsIfN8NJo0IHuF2AfeYpm0%3D&format=.png
+                          sticker_id: "6916062793460419848"
+                          title: 金雪端起碗喝汤“一饮而尽”
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/b0bc6f47450f4382a03f8d1fedb2277b~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797308853&x-signature=P618zzTxBiw3nyTriikzOq31zmM%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 240
+                                size: 2240717
+                                width_per_frame: 240
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/b0bc6f47450f4382a03f8d1fedb2277b~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308853&x-signature=wqgpEK04%2BxssFX9MKWBuYnGAlzw%3D&format=.png
+                          sticker_id: "6915326686988995854"
+                          title: 雪姨撑着墙壁回头笑道“真是一场好戏啊”
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/05500f5c723048738302cd1b5a646483~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308890&x-signature=voRiYsmtrfePsbfbJ%2BzP5XvjODQ%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 209
+                                size: 81159
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/05500f5c723048738302cd1b5a646483~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308890&x-signature=hDlzeNtOJbo49mpMzlwpJ9BWgzY%3D&format=.png
+                          sticker_id: "7058176510926081312"
+                          title: 雪花 贴纸 下雪了
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/5504cd91ec62489d915fa10cb3a3e63e~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797308907&x-signature=JLi9PKQZPx4O9%2FX6R9AQMIa3pCo%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 158
+                                size: 1008677
+                                width_per_frame: 280
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/5504cd91ec62489d915fa10cb3a3e63e~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308907&x-signature=p9fPvYhcoUn2dSSllxwMKtIRobg%3D&format=.png
+                          sticker_id: "6913787169614138637"
+                          title: 可爱兔子小黄鸡滑雪橇贴纸
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/c35e134f053d4297982a3fbdfa62deca~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797308963&x-signature=3iqluzd%2Bu6KM0qfy%2BWivKlY9Tuw%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 280
+                                size: 115566
+                                width_per_frame: 280
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/c35e134f053d4297982a3fbdfa62deca~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308963&x-signature=SjQByGVwkGx1nsO1Rmh5MmHwo0g%3D&format=.png
+                          sticker_id: "7048620720129182984"
+                          title: ' 冬天小寒大寒节气白色落雪下雪雪花飘飘'
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/8e58d4ffdd2b44d884a4709c78d014d5~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308963&x-signature=zp%2BWeLvh%2BweliICTWG%2F%2FtVXPAuM%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 267844
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/8e58d4ffdd2b44d884a4709c78d014d5~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308963&x-signature=4s%2FTPIUtECKbdUUA8d3QN5OKBKI%3D&format=.png
+                          sticker_id: "7050446376827653406"
+                          title: ' 冬天冬季大寒节气小年白色唯美雪花飘雪下雪元素  '
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/b472ba6119a744ffb82422b65e74ef70~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308963&x-signature=enKU%2BQNlZDxsTH56xwESht%2Bxy%2BA%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 221420
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/b472ba6119a744ffb82422b65e74ef70~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308963&x-signature=4PHho4zKqgs7mZPGFA3aPAvwKiw%3D&format=.png
+                          sticker_id: "7050484926289808648"
+                          title: ' 冬天冬季大寒节气小年白色唯美雪花飘雪下雪元素  '
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/e915380af8584db6968e58a5aba7963e~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308963&x-signature=riCCqjdMCrIlVdKvcdNRy%2F%2B4aK0%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 59872
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/e915380af8584db6968e58a5aba7963e~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308963&x-signature=SS5i6UrQAXzallrQ63AwbYDtMqc%3D&format=.png
+                          sticker_id: "7050405598411738375"
+                          title: ' 冬天冬季大寒节气小年白色唯美雪花飘雪下雪元素 '
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/61bbf6468d664423a50b97a150c0bf85~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308963&x-signature=%2FTkdu4sTjPLw5Wm6LDzlEv9O9mI%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 165090
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/61bbf6468d664423a50b97a150c0bf85~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308963&x-signature=mte2v%2BmZ4IKxIsmp7pfwQiE1Zb4%3D&format=.png
+                          sticker_id: "7050390294386232606"
+                          title: ' 冬天冬季大寒节气小年白色唯美雪花飘雪下雪元素'
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/aa055bba65314e49a4232531d0efb361~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308963&x-signature=Oa6qYykf9GF%2F51Gkl%2ByM%2FZJxvqI%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 532
+                                size: 212927
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/aa055bba65314e49a4232531d0efb361~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308963&x-signature=xZhHG0zK7Er3M7AaUHmhpEFFS74%3D&format=.png
+                          sticker_id: "7050446377129725192"
+                          title: ' 冬天冬季大寒节气小年白色唯美雪花飘雪下雪元素 '
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/e6e05ff5af96401ca0d5927857af6e9f~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797308963&x-signature=LW1yYYIKFH24I4K2pZHOtNHHIcM%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 249031
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/e6e05ff5af96401ca0d5927857af6e9f~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308963&x-signature=sF030%2FM0S1EoHgNK90BqKLLgNEY%3D&format=.png
+                          sticker_id: "7050389988164373790"
+                          title: ' 冬天冬季大寒节气小年白色唯美雪花飘雪下雪元素  '
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/bf4d0b8a3bb84df497358aa7945b198d~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797308965&x-signature=fCo1kcvTrEAwwVQUC4KOPwLam%2BQ%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 280
+                                size: 222561
+                                width_per_frame: 280
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/bf4d0b8a3bb84df497358aa7945b198d~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308965&x-signature=kBPqP28pKjoNHekk%2BeGWhVfGWlI%3D&format=.png
+                          sticker_id: "7298573812000476452"
+                          title: 冰雪雪花飘落
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/d3e260082ebd4a08adbab164fdb6acbc~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797308965&x-signature=CF4o3BQPsqScK1b2rLYGd6Fp5C4%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 280
+                                size: 40891
+                                width_per_frame: 280
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/d3e260082ebd4a08adbab164fdb6acbc~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797308965&x-signature=ZHCBQxNndMclk36myI13oBYrp90%3D&format=.png
+                          sticker_id: "7295780097733233974"
+                          title: 雪花
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/d2aa66c900be4f95aec7d0b6326832b1~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797309004&x-signature=bmi%2Ft2lBSxaFEGjgusuopvXuUdg%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 280
+                                size: 146781
+                                width_per_frame: 280
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/d2aa66c900be4f95aec7d0b6326832b1~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309004&x-signature=BNSMfdiPZQu89Isd%2FoGAafk0VjU%3D&format=.png
+                          sticker_id: "7046600513407700237"
+                          title: 初一边框，雪花，手写字，英文，红色黄色
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/e812a6a8ffb240ea941b286e5394ff34~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797309004&x-signature=uxBa1KG%2BLEL%2Bcp1NUL9psX7otn0%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 143122
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/e812a6a8ffb240ea941b286e5394ff34~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309004&x-signature=LdtYACAf6CTbUlvoAT5K6riey%2BQ%3D&format=.png
+                          sticker_id: "7045902174102048008"
+                          title: 动图，节日边框，大年初一，红色瑞雪黄色英文
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/ebd3e3eab5944489b7dce71966069b1a~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797309022&x-signature=8shHA9VkVydtnLGX935rLocgLEM%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 112
+                                size: 18665
+                                width_per_frame: 100
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/ebd3e3eab5944489b7dce71966069b1a~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309022&x-signature=rdfDzZqI6D9o8tZI38l8IrfcuGU%3D&format=.png
+                          sticker_id: "7012625259216047391"
+                          title: 容我喝杯82年的雪碧压压惊表情包
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/ff6c5260568a47968c0a317ff20a1509~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797309028&x-signature=RLya4B%2FRQXhdjOPwL5G4k%2F0HOTU%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 280
+                                size: 47820
+                                width_per_frame: 280
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/ff6c5260568a47968c0a317ff20a1509~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309028&x-signature=15AN6aP9Xgepu3H5T76aPqyGqLA%3D&format=.png
+                          sticker_id: "7574722858740452632"
+                          title: 糖雪暖光圣诞树
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/046247e2ece64af8857df6a8bb427bbc~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797309098&x-signature=gdgtMnxsEwIKVKqiKXnSSFp04Mg%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 197
+                                size: 31562
+                                width_per_frame: 280
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/046247e2ece64af8857df6a8bb427bbc~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309098&x-signature=hbTS9MLjx0mhj46fZZN9D6DOFO8%3D&format=.png
+                          sticker_id: "7016269636744334623"
+                          title: 雪花
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/ccadc4f41b244b2f80ab75c8fa238fc4~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797309099&x-signature=C2PvCDmpdT8no%2BVfVKQulGgVCdo%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 281313
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/ccadc4f41b244b2f80ab75c8fa238fc4~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309099&x-signature=rUyq%2BB8l91kzq8gnXaqGS6VWhOg%3D&format=.png
+                          sticker_id: "7300984259198618931"
+                          title: 下雪北极熊国风梅花渐变冬季新中式
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/13fd9f39623d48299e57ba6d18e57878~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797309099&x-signature=EddNbs3OevfJXfgaojyhTElhQew%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 282
+                                size: 322960
+                                width_per_frame: 282
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/13fd9f39623d48299e57ba6d18e57878~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309099&x-signature=G0K1tqPjt5ooF9kgryLOV%2BfEhL0%3D&format=.png
+                          sticker_id: "6926858733377146126"
+                          title: 冬天雪花动态贴纸
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/92152cef630d4a7f859e7df0b41aa22e~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797309099&x-signature=1osJPiI1SJHAOE%2BLFObfqVi1mvQ%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 282
+                                size: 36914
+                                width_per_frame: 282
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/92152cef630d4a7f859e7df0b41aa22e~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309099&x-signature=ETMToUjxxibAiYQyHkJ%2FUU6btS0%3D&format=.png
+                          sticker_id: "6912260407931473159"
+                          title: ' 可爱冬日下雪雪花飘飘动态贴纸'
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/65856354f956452b83ac7dfde58d0e72~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797309099&x-signature=fBgQfWx6Cf2fZ4AWIkNSiUMYpis%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 282
+                                size: 318222
+                                width_per_frame: 282
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/65856354f956452b83ac7dfde58d0e72~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309099&x-signature=hdL5o%2FNtecxFzJxRMlfVrng9w54%3D&format=.png
+                          sticker_id: "6927160144426028303"
+                          title: 雪花动态贴纸
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/c7d4e23ef77e4195b9f4c2cc116e680a~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797309099&x-signature=oMt%2Bk4PBaoPIXdSAzQCe1q9Xnpw%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 282
+                                size: 270027
+                                width_per_frame: 282
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/c7d4e23ef77e4195b9f4c2cc116e680a~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309099&x-signature=sQzJRLXOM1RJg59w0%2BTBBJHwR5E%3D&format=.png
+                          sticker_id: "6927160144426011919"
+                          title: 雪花动态贴纸
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/5a45eaffeea144c8a27a36d15649aaa1~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797309099&x-signature=cveItXwGz9U3GwIFdrZACYkfMPw%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 280
+                                size: 280515
+                                width_per_frame: 250
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/5a45eaffeea144c8a27a36d15649aaa1~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309099&x-signature=Yqk1N%2BVowCYE7I5prkhqCnKf7Pg%3D&format=.png
+                          sticker_id: "6912260410863291661"
+                          title: 文艺可爱冬日雪人动态贴纸
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/9538e947366d4c2e9cc008cd03d5eea1~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797309099&x-signature=LIJ4bRUkIZrKXVlpALMSpRyvv8M%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 282
+                                size: 278850
+                                width_per_frame: 282
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/9538e947366d4c2e9cc008cd03d5eea1~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309099&x-signature=LaFIVwQjGPEJqFr80QsHvq0Qveg%3D&format=.png
+                          sticker_id: "6927160139363454220"
+                          title: 雪花动态贴纸
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/fc15c83b82514316905dcf78525fd440~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797309151&x-signature=yLzw3r%2BB4fs%2Ftvx7vxIS2tqWjDc%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 280
+                                size: 9300
+                                width_per_frame: 280
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/fc15c83b82514316905dcf78525fd440~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309151&x-signature=O%2BlMH59Magm5qc7dv%2BYkS9kfjKw%3D&format=.png
+                          sticker_id: "7068155966792994079"
+                          title: 大雪，大雪纷飞阴天灰色
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/e1420b6bf07c4707b11c45fe031b61df~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797309153&x-signature=4MG4hWvlf3Kqe%2FEoj%2FppaOb76f4%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 185354
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/e1420b6bf07c4707b11c45fe031b61df~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309153&x-signature=0UBXjcOlkRBVZpgpG3bE9PtUz9I%3D&format=.png
+                          sticker_id: "7039478700986912007"
+                          title: 圣诞雪花挂饰顶边
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/7c52182fbf7e4384ba7324ddad98270a~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797309153&x-signature=C%2BVXIc%2FdR1fpPjbMNO5ZVoKDhXg%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 152
+                                size: 58936
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/7c52182fbf7e4384ba7324ddad98270a~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309153&x-signature=o7Grg91MtIn1HDvNOLUwmZJ%2BlPw%3D&format=.png
+                          sticker_id: "7030666264322280712"
+                          title: 雪
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/038dec2a38884011a705405b57fc7fe6~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797309165&x-signature=mzTXcgtzsGPvizGdL3Yxc4dg7zc%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 181901
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/038dec2a38884011a705405b57fc7fe6~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309165&x-signature=d5sRHzDrUs1WRqd4U8Sb4J5GDFw%3D&format=.png
+                          sticker_id: "7169777446890360094"
+                          title: 古风冬天下雪树元素
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/bff40be23fa847138226a09ee9b3407a~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797309166&x-signature=f%2BPzowT%2BUwfNieBESjZjNKL3uMs%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 59520
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/bff40be23fa847138226a09ee9b3407a~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309166&x-signature=wAcqMrA%2F1EgKXdi9SxDGUz2HJxM%3D&format=.png
+                          sticker_id: "7323098345046576410"
+                          title: 雪满人间 浅冬薄念 冬日浪漫文案手写字
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/59e1b660fcbf49ca943f56ebae1c010b~tplv-3jr8j4ixpe-resize:1920:1920.gif?x-expires=1797309174&x-signature=xDNUm45uEUFu272H0XDTcb7dNF8%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 280
+                                size: 552075
+                                width_per_frame: 280
+                            sticker_type: 2
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/59e1b660fcbf49ca943f56ebae1c010b~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309174&x-signature=I8%2FeWeVT8gAalO7sIVNnNDdlmVw%3D&format=.png
+                          sticker_id: "7029649938996792589"
+                          title: 冬日冬季梦幻飘雪雪花
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/8eac24a8da6d4b2189d41d562aa22f03~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797309197&x-signature=KDoa7x5y1O3W0zcvioWRbEiKgHo%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 153688
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/8eac24a8da6d4b2189d41d562aa22f03~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309197&x-signature=V5KLI5%2Fh6Omox8QPw71hpR0cehw%3D&format=.png
+                          sticker_id: "7032582536391970085"
+                          title: 铺满雪的圣诞屋
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/94314b792a3c4dc6b992a261c5c23680~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797309205&x-signature=3fZJSdw%2F%2B0060RFMIQqayDA5hhM%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 332
+                                size: 73944
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/94314b792a3c4dc6b992a261c5c23680~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309205&x-signature=01hD0pzkDuy9WZM26IogUzfV0NQ%3D&format=.png
+                          sticker_id: "7028475930318359838"
+                          title: 文艺手写字  下雪了世界都变很柔
+                        - sticker:
+                            large_image:
+                                image_url: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/25f9bae0f0264890be3ee70d3449d500~tplv-3jr8j4ixpe-resize:1920:1920.png?x-expires=1797309211&x-signature=mxXx4klS2wJGnoUsdK4DL4Jmji8%3D
+                            preview_cover: ""
+                            sticker_package:
+                                height_per_frame: 540
+                                size: 52650
+                                width_per_frame: 540
+                            sticker_type: 1
+                            track_thumbnail: https://p3-heycan-jy-sign.byteimg.com/tos-cn-i-3jr8j4ixpe/25f9bae0f0264890be3ee70d3449d500~tplv-3jr8j4ixpe-resize:120:120.png?x-expires=1797309211&x-signature=cJkRNlhlFn%2Fe3dO0X%2BFs4TQD7WQ%3D&format=.png
+                          sticker_id: "7176879734024965436"
+                          title: 扁平风格可爱雪人
+        str_list_to_objs:
+            value:
+                ReqExample:
+                    infos:
+                        - https://p2.ssl.qhimgs1.com/sdr/400__/t014c6ec5f35e84c688.jpg
+                RespExample:
+                    infos:
+                        - output: https://p2.ssl.qhimgs1.com/sdr/400__/t014c6ec5f35e84c688.jpg
+        str_to_list:
+            value:
+                ReqExample:
+                    obj: '[{\"image_url\": \"https://p2.ssl.qhimgs1.com/sdr/400__/t014c6ec5f35e84c688.jpg\", \"start\": 0, \"end\": 2000000}]'
+                RespExample:
+                    infos:
+                        - '[{\"image_url\": \"https://p2.ssl.qhimgs1.com/sdr/400__/t014c6ec5f35e84c688.jpg\", \"start\": 0, \"end\": 2000000}]'
+        timelines:
+            value:
+                ReqExample:
+                    duration: 10000000
+                    num: 5
+                    start: 0
+                    type: 0
+                RespExample:
+                    all_timelines:
+                        - end: 10000000
+                          start: 0
+                    timelines:
+                        - end: 2000000
+                          start: 0
+                        - end: 4000000
+                          start: 2000000
+                        - end: 6000000
+                          start: 4000000
+                        - end: 8000000
+                          start: 6000000
+                        - end: 10000000
+                          start: 8000000
+        video_infos:
+            value:
+                ReqExample:
+                    timelines:
+                        - end: 3000000
+                          start: 0
+                    video_urls:
+                        - https://dowload-1315996929.cos.ap-shanghai.myqcloud.com/Fangdder%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B_20251201_13212923.mp4
+                    volume: 1
+                RespExample:
+                    infos: '[{"video_url": "https://dowload-1315996929.cos.ap-shanghai.myqcloud.com/Fangdder%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B_20251201_13212923.mp4", "start": 0, "end": 3000000, "duration": 3000000, "volume": 1.0}]'
 info:
     description: 剪映小助手一个开源且免费的剪映插件，兼容剪映V5.9及以上所有版本。
     title: 开源剪映小助手
@@ -309,7 +1062,7 @@ paths:
                                 - audio_infos
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -442,7 +1195,7 @@ paths:
                                 - captions
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -498,7 +1251,7 @@ paths:
                                 - effect_infos
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -563,7 +1316,7 @@ paths:
                                 - image_infos
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -619,7 +1372,7 @@ paths:
                                 - keyframes
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -652,7 +1405,7 @@ paths:
                                 X:
                                     description: 对应剪映的X位置
                                     type: integer
-                                Y:
+                                "Y":
                                     description: 对应剪映的Y位置
                                     type: integer
                                 draft_url:
@@ -691,7 +1444,7 @@ paths:
                                 - name
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -759,7 +1512,7 @@ paths:
                                 - sticker_id
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -814,7 +1567,7 @@ paths:
                                 - text
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -885,7 +1638,7 @@ paths:
                                 - video_infos
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -911,6 +1664,268 @@ paths:
                                 type: object
                     description: new desc
             summary: 批量添加视频
+    /audio_infos:
+        post:
+            operationId: audio_infos
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            description: 音频信息请求参数
+                            properties:
+                                audio_effect:
+                                    description: 音频效果
+                                    nullable: true
+                                    title: Audio Effect
+                                    type: string
+                                mp3_urls:
+                                    description: 音频文件URL数组
+                                    items:
+                                        type: string
+                                    title: Mp3 Urls
+                                    type: array
+                                timelines:
+                                    description: 时间线数组
+                                    items:
+                                        description: 时间线项
+                                        properties:
+                                            end:
+                                                description: 结束时间（微秒）
+                                                title: End
+                                                type: integer
+                                            start:
+                                                description: 开始时间（微秒）
+                                                title: Start
+                                                type: integer
+                                        required:
+                                            - start
+                                            - end
+                                        title: TimelineItem
+                                        type: object
+                                    title: Timelines
+                                    type: array
+                                volume:
+                                    description: 音量
+                                    nullable: true
+                                    title: Volume
+                                    type: number
+                            required:
+                                - mp3_urls
+                                - timelines
+                            title: AudioInfosRequest
+                            type: object
+                required: true
+            responses:
+                "200":
+                    content:
+                        application/json:
+                            schema:
+                                description: 音频信息响应参数
+                                properties:
+                                    infos:
+                                        description: JSON字符串格式的音频信息
+                                        title: Infos
+                                        type: string
+                                required:
+                                    - infos
+                                title: AudioInfosResponse
+                                type: object
+                    description: Successful Response
+            summary: 根据时间线制作音频数据
+    /audio_timelines:
+        post:
+            operationId: audio_timelines
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            description: 音频时间线请求参数
+                            properties:
+                                links:
+                                    description: 音频文件URL数组
+                                    items:
+                                        type: string
+                                    title: Links
+                                    type: array
+                            required:
+                                - links
+                            title: AudioTimelinesRequest
+                            type: object
+                required: true
+            responses:
+                "200":
+                    content:
+                        application/json:
+                            schema:
+                                description: 音频时间线响应参数
+                                properties:
+                                    all_timelines:
+                                        description: 完整的时间线列表
+                                        items:
+                                            description: 时间线项
+                                            properties:
+                                                end:
+                                                    description: 结束时间（微秒）
+                                                    title: End
+                                                    type: integer
+                                                start:
+                                                    description: 开始时间（微秒）
+                                                    title: Start
+                                                    type: integer
+                                            required:
+                                                - start
+                                                - end
+                                            title: TimelineItem
+                                            type: object
+                                        title: All Timelines
+                                        type: array
+                                    timelines:
+                                        description: 分割后的时间线列表
+                                        items:
+                                            description: 时间线项
+                                            properties:
+                                                end:
+                                                    description: 结束时间（微秒）
+                                                    title: End
+                                                    type: integer
+                                                start:
+                                                    description: 开始时间（微秒）
+                                                    title: Start
+                                                    type: integer
+                                            required:
+                                                - start
+                                                - end
+                                            title: TimelineItem
+                                            type: object
+                                        title: Timelines
+                                        type: array
+                                required:
+                                    - timelines
+                                    - all_timelines
+                                title: AudioTimelinesResponse
+                                type: object
+                    description: Successful Response
+            summary: 从音频列表中获取时间线列表
+    /caption_infos:
+        post:
+            operationId: caption_infos
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            description: 字幕信息请求参数
+                            properties:
+                                font_size:
+                                    description: 字体大小
+                                    nullable: true
+                                    title: Font Size
+                                    type: integer
+                                in_animation:
+                                    description: 入场动画名称
+                                    nullable: true
+                                    title: In Animation
+                                    type: string
+                                in_animation_duration:
+                                    description: 入场动画时长
+                                    nullable: true
+                                    title: In Animation Duration
+                                    type: integer
+                                keyword_color:
+                                    description: 关键词颜色
+                                    nullable: true
+                                    title: Keyword Color
+                                    type: string
+                                keyword_font_size:
+                                    description: 关键词字体大小
+                                    nullable: true
+                                    title: Keyword Font Size
+                                    type: integer
+                                keywords:
+                                    description: 文本里面的重点词列表
+                                    items:
+                                        type: string
+                                    nullable: true
+                                    title: Keywords
+                                    type: array
+                                loop_animation:
+                                    description: 组合动画名称
+                                    nullable: true
+                                    title: Loop Animation
+                                    type: string
+                                loop_animation_duration:
+                                    description: 组合动画时长
+                                    nullable: true
+                                    title: Loop Animation Duration
+                                    type: integer
+                                out_animation:
+                                    description: 出场动画名称
+                                    nullable: true
+                                    title: Out Animation
+                                    type: string
+                                out_animation_duration:
+                                    description: 出场动画时长
+                                    nullable: true
+                                    title: Out Animation Duration
+                                    type: integer
+                                texts:
+                                    description: 文本列表
+                                    items:
+                                        type: string
+                                    title: Texts
+                                    type: array
+                                timelines:
+                                    description: 时间线数组
+                                    items:
+                                        description: 时间线项
+                                        properties:
+                                            end:
+                                                description: 结束时间（微秒）
+                                                title: End
+                                                type: integer
+                                            start:
+                                                description: 开始时间（微秒）
+                                                title: Start
+                                                type: integer
+                                        required:
+                                            - start
+                                            - end
+                                        title: TimelineItem
+                                        type: object
+                                    title: Timelines
+                                    type: array
+                                transition:
+                                    description: 转场名称
+                                    nullable: true
+                                    title: Transition
+                                    type: string
+                                transition_duration:
+                                    description: 转场时长
+                                    nullable: true
+                                    title: Transition Duration
+                                    type: integer
+                            required:
+                                - texts
+                                - timelines
+                            title: CaptionInfosRequest
+                            type: object
+                required: true
+            responses:
+                "200":
+                    content:
+                        application/json:
+                            schema:
+                                description: 字幕信息响应参数
+                                properties:
+                                    infos:
+                                        description: JSON字符串格式的字幕信息
+                                        title: Infos
+                                        type: string
+                                required:
+                                    - infos
+                                title: CaptionInfosResponse
+                                type: object
+                    description: Successful Response
+            summary: 根据时间线制作字幕数据
     /create_draft:
         post:
             operationId: create_draft
@@ -929,7 +1944,7 @@ paths:
                                     type: integer
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -987,7 +2002,7 @@ paths:
                                 - draft_url
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -1001,9 +2016,67 @@ paths:
                                         type: string
                                 type: object
                     description: new desc
-            summary: '快速上手，简易创建素材轨道
-
-                create_draft+easy_create_material即可'
+            summary: |-
+                快速上手，简易创建素材轨道
+                create_draft+easy_create_material即可
+    /effect_infos:
+        post:
+            operationId: effect_infos
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            description: 特效信息请求参数
+                            properties:
+                                effects:
+                                    description: 特效名称列表
+                                    items:
+                                        type: string
+                                    title: Effects
+                                    type: array
+                                timelines:
+                                    description: 时间线数组
+                                    items:
+                                        description: 时间线项
+                                        properties:
+                                            end:
+                                                description: 结束时间（微秒）
+                                                title: End
+                                                type: integer
+                                            start:
+                                                description: 开始时间（微秒）
+                                                title: Start
+                                                type: integer
+                                        required:
+                                            - start
+                                            - end
+                                        title: TimelineItem
+                                        type: object
+                                    title: Timelines
+                                    type: array
+                            required:
+                                - effects
+                                - timelines
+                            title: EffectInfosRequest
+                            type: object
+                required: true
+            responses:
+                "200":
+                    content:
+                        application/json:
+                            schema:
+                                description: 特效信息响应参数
+                                properties:
+                                    infos:
+                                        description: JSON字符串格式的特效信息
+                                        title: Infos
+                                        type: string
+                                required:
+                                    - infos
+                                title: EffectInfosResponse
+                                type: object
+                    description: Successful Response
+            summary: 根据时间线关联特效
     /get_audio_duration:
         post:
             operationId: get_audio_duration
@@ -1019,7 +2092,7 @@ paths:
                                 - mp3_url
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -1053,7 +2126,7 @@ paths:
                                     type: string
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -1118,7 +2191,7 @@ paths:
                                     type: string
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -1165,6 +2238,278 @@ paths:
                                 type: object
                     description: new desc
             summary: 获取文字出入场动画
+    /get_url:
+        post:
+            operationId: get_url
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            description: 提取链接请求参数
+                            properties:
+                                output:
+                                    description: 提取内容
+                                    title: Output
+                                    type: string
+                            required:
+                                - output
+                            title: GetUrlRequest
+                            type: object
+                required: true
+            responses:
+                "200":
+                    content:
+                        application/json:
+                            schema:
+                                description: 提取链接响应参数
+                                properties:
+                                    output:
+                                        description: 提取内容
+                                        title: Output
+                                        type: string
+                                required:
+                                    - output
+                                title: GetUrlResponse
+                                type: object
+                    description: Successful Response
+            summary: 提取链接，用于多值返回变成单值返回
+    /imgs_infos:
+        post:
+            operationId: imgs_infos
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            description: 图片信息请求参数
+                            properties:
+                                height:
+                                    description: 视频高度
+                                    nullable: true
+                                    title: Height
+                                    type: integer
+                                imgs:
+                                    description: 图片URL列表
+                                    items:
+                                        type: string
+                                    title: Imgs
+                                    type: array
+                                in_animation:
+                                    description: 入场动画名称
+                                    nullable: true
+                                    title: In Animation
+                                    type: string
+                                in_animation_duration:
+                                    description: 入场动画时长
+                                    nullable: true
+                                    title: In Animation Duration
+                                    type: integer
+                                loop_animation:
+                                    description: 组合动画名称
+                                    nullable: true
+                                    title: Loop Animation
+                                    type: string
+                                loop_animation_duration:
+                                    description: 组合动画时长
+                                    nullable: true
+                                    title: Loop Animation Duration
+                                    type: integer
+                                out_animation:
+                                    description: 出场动画名称
+                                    nullable: true
+                                    title: Out Animation
+                                    type: string
+                                out_animation_duration:
+                                    description: 出场动画时长
+                                    nullable: true
+                                    title: Out Animation Duration
+                                    type: integer
+                                timelines:
+                                    description: 时间线数组
+                                    items:
+                                        description: 时间线项
+                                        properties:
+                                            end:
+                                                description: 结束时间（微秒）
+                                                title: End
+                                                type: integer
+                                            start:
+                                                description: 开始时间（微秒）
+                                                title: Start
+                                                type: integer
+                                        required:
+                                            - start
+                                            - end
+                                        title: TimelineItem
+                                        type: object
+                                    title: Timelines
+                                    type: array
+                                transition:
+                                    description: 转场名称
+                                    nullable: true
+                                    title: Transition
+                                    type: string
+                                transition_duration:
+                                    description: 转场时长
+                                    nullable: true
+                                    title: Transition Duration
+                                    type: integer
+                                width:
+                                    description: 视频宽度
+                                    nullable: true
+                                    title: Width
+                                    type: integer
+                            required:
+                                - imgs
+                                - timelines
+                            title: ImgsInfosRequest
+                            type: object
+                required: true
+            responses:
+                "200":
+                    content:
+                        application/json:
+                            schema:
+                                description: 图片信息响应参数
+                                properties:
+                                    infos:
+                                        description: JSON字符串格式的图片信息
+                                        title: Infos
+                                        type: string
+                                required:
+                                    - infos
+                                title: ImgsInfosResponse
+                                type: object
+                    description: Successful Response
+            summary: 根据时间线制作图片数据
+    /keyframes_infos:
+        post:
+            operationId: keyframes_infos
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            description: 关键帧信息请求参数
+                            properties:
+                                ctype:
+                                    description: '关键帧类型：KFTypePositionX: X轴移动，需要提供width参数，值会被除以width进行归一化 KFTypePositionY: Y轴移动，需要提供height参数，值会被除以height进行归一化 KFTypeRotation: 旋转角度，值范围必须在0-360度之间 UNIFORM_SCALE: 均匀缩放，值范围必须在0.01-5之间 KFTypeAlpha: 透明度，值范围必须在0-1之间'
+                                    title: Ctype
+                                    type: string
+                                height:
+                                    description: 视频高，可选参数
+                                    nullable: true
+                                    title: Height
+                                    type: integer
+                                offsets:
+                                    description: 需要放置关键帧的位置比例，eg：0|100 这个就是代表在开始和结尾放置，0|50|100代表在开头，中间，结尾放置3个关键帧
+                                    title: Offsets
+                                    type: string
+                                segment_infos:
+                                    description: 轨道数据，对象数组
+                                    items:
+                                        description: 轨道数据项
+                                        properties:
+                                            end:
+                                                description: 结束时间（微秒）
+                                                title: End
+                                                type: integer
+                                            id:
+                                                description: 片段ID
+                                                title: Id
+                                                type: string
+                                            start:
+                                                description: 开始时间（微秒）
+                                                title: Start
+                                                type: integer
+                                        required:
+                                            - id
+                                            - start
+                                            - end
+                                        title: SegmentInfoItem
+                                        type: object
+                                    title: Segment Infos
+                                    type: array
+                                values:
+                                    description: 对应offsets的值，长度要一致，比如1|2，或者1|2|1
+                                    title: Values
+                                    type: string
+                                width:
+                                    description: 视频宽，可选参数
+                                    nullable: true
+                                    title: Width
+                                    type: integer
+                            required:
+                                - ctype
+                                - offsets
+                                - values
+                                - segment_infos
+                            title: KeyframesInfosRequest
+                            type: object
+                required: true
+            responses:
+                "200":
+                    content:
+                        application/json:
+                            schema:
+                                description: 关键帧信息响应参数
+                                properties:
+                                    keyframes_infos:
+                                        description: JSON字符串格式的关键帧信息
+                                        title: Keyframes Infos
+                                        type: string
+                                required:
+                                    - keyframes_infos
+                                title: KeyframesInfosResponse
+                                type: object
+                    description: Successful Response
+            summary: 关键帧数据生成器
+    /objs_to_str_list:
+        post:
+            operationId: objs_to_str_list
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            description: 对象列表转化成字符串列表请求参数
+                            properties:
+                                outputs:
+                                    description: 数据对象
+                                    items:
+                                        description: 对象项
+                                        properties:
+                                            output:
+                                                description: URL地址
+                                                title: Output
+                                                type: string
+                                        required:
+                                            - output
+                                        title: ObjItem
+                                        type: object
+                                    title: Outputs
+                                    type: array
+                            required:
+                                - outputs
+                            title: ObjsToStrListRequest
+                            type: object
+                required: true
+            responses:
+                "200":
+                    content:
+                        application/json:
+                            schema:
+                                description: 对象列表转化成字符串列表响应参数
+                                properties:
+                                    infos:
+                                        description: 字符串列表
+                                        items:
+                                            type: string
+                                        title: Infos
+                                        type: array
+                                required:
+                                    - infos
+                                title: ObjsToStrListResponse
+                                type: object
+                    description: Successful Response
+            summary: 对象列表转化成字符串列表
     /save_draft:
         post:
             operationId: save_draft
@@ -1180,7 +2525,7 @@ paths:
                                 - draft_url
                             type: object
             responses:
-                '200':
+                "200":
                     content:
                         application/json:
                             schema:
@@ -1195,767 +2540,83 @@ paths:
                                 type: object
                     description: new desc
             summary: 保存剪映草稿
-    /timelines:
-        post:
-            operationId: timelines
-            summary: 自定义创建时间线列表
-            requestBody:
-                content:
-                    application/json:
-                        schema:
-                            properties:
-                                duration:
-                                    type: integer
-                                    title: Duration
-                                    description: 总时长
-                                num:
-                                    type: integer
-                                    title: Num
-                                    description: 时间线的个数，值为2即表示将总时长分为2个小段
-                                start:
-                                    type: integer
-                                    title: Start
-                                    description: 开始时间
-                                type:
-                                    type: integer
-                                    title: Type
-                                    description: '0: 平均分，1：随机'
-                            type: object
-                            required:
-                                - duration
-                                - num
-                                - start
-                                - type
-                            title: TimelinesRequest
-                            description: 时间线请求参数
-                required: true
-            responses:
-                '200':
-                    description: Successful Response
-                    content:
-                        application/json:
-                            schema:
-                                properties:
-                                    timelines:
-                                        items:
-                                            properties:
-                                                start:
-                                                    type: integer
-                                                    title: Start
-                                                    description: 开始时间
-                                                end:
-                                                    type: integer
-                                                    title: End
-                                                    description: 结束时间
-                                            type: object
-                                            required:
-                                                - start
-                                                - end
-                                            title: TimelineItem
-                                            description: 时间线项
-                                        type: array
-                                        title: Timelines
-                                        description: 分割后的时间线列表
-                                    all_timelines:
-                                        items:
-                                            properties:
-                                                start:
-                                                    type: integer
-                                                    title: Start
-                                                    description: 开始时间
-                                                end:
-                                                    type: integer
-                                                    title: End
-                                                    description: 结束时间
-                                            type: object
-                                            required:
-                                                - start
-                                                - end
-                                            title: TimelineItem
-                                            description: 时间线项
-                                        type: array
-                                        title: All Timelines
-                                        description: 完整的时间线列表
-                                type: object
-                                required:
-                                    - timelines
-                                    - all_timelines
-                                title: TimelinesResponse
-                                description: 时间线响应参数
-    /audio_timelines:
-        post:
-            operationId: audio_timelines
-            summary: 从音频列表中获取时间线列表
-            requestBody:
-                content:
-                    application/json:
-                        schema:
-                            properties:
-                                links:
-                                    items:
-                                        type: string
-                                    type: array
-                                    title: Links
-                                    description: 音频文件URL数组
-                            type: object
-                            required:
-                                - links
-                            title: AudioTimelinesRequest
-                            description: 音频时间线请求参数
-                required: true
-            responses:
-                '200':
-                    description: Successful Response
-                    content:
-                        application/json:
-                            schema:
-                                properties:
-                                    timelines:
-                                        items:
-                                            properties:
-                                                start:
-                                                    type: integer
-                                                    title: Start
-                                                    description: 开始时间（微秒）
-                                                end:
-                                                    type: integer
-                                                    title: End
-                                                    description: 结束时间（微秒）
-                                            type: object
-                                            required:
-                                                - start
-                                                - end
-                                            title: TimelineItem
-                                            description: 时间线项
-                                        type: array
-                                        title: Timelines
-                                        description: 分割后的时间线列表
-                                    all_timelines:
-                                        items:
-                                            properties:
-                                                start:
-                                                    type: integer
-                                                    title: Start
-                                                    description: 开始时间（微秒）
-                                                end:
-                                                    type: integer
-                                                    title: End
-                                                    description: 结束时间（微秒）
-                                            type: object
-                                            required:
-                                                - start
-                                                - end
-                                            title: TimelineItem
-                                            description: 时间线项
-                                        type: array
-                                        title: All Timelines
-                                        description: 完整的时间线列表
-                                type: object
-                                required:
-                                    - timelines
-                                    - all_timelines
-                                title: AudioTimelinesResponse
-                                description: 音频时间线响应参数
-    /audio_infos:
-        post:
-            operationId: audio_infos
-            summary: 根据时间线制作音频数据
-            requestBody:
-                content:
-                    application/json:
-                        schema:
-                            properties:
-                                mp3_urls:
-                                    items:
-                                        type: string
-                                    type: array
-                                    title: Mp3 Urls
-                                    description: 音频文件URL数组
-                                timelines:
-                                    items:
-                                        properties:
-                                            start:
-                                                type: integer
-                                                title: Start
-                                                description: 开始时间（微秒）
-                                            end:
-                                                type: integer
-                                                title: End
-                                                description: 结束时间（微秒）
-                                        type: object
-                                        required:
-                                            - start
-                                            - end
-                                        title: TimelineItem
-                                        description: 时间线项
-                                    type: array
-                                    title: Timelines
-                                    description: 时间线数组
-                                audio_effect:
-                                    title: Audio Effect
-                                    description: 音频效果
-                                    type: string
-                                    nullable: true
-                                volume:
-                                    title: Volume
-                                    description: 音量
-                                    type: number
-                                    nullable: true
-                            type: object
-                            required:
-                                - mp3_urls
-                                - timelines
-                            title: AudioInfosRequest
-                            description: 音频信息请求参数
-                required: true
-            responses:
-                '200':
-                    description: Successful Response
-                    content:
-                        application/json:
-                            schema:
-                                properties:
-                                    infos:
-                                        type: string
-                                        title: Infos
-                                        description: JSON字符串格式的音频信息
-                                type: object
-                                required:
-                                    - infos
-                                title: AudioInfosResponse
-                                description: 音频信息响应参数
-    /imgs_infos:
-        post:
-            operationId: imgs_infos
-            summary: 根据时间线制作图片数据
-            requestBody:
-                content:
-                    application/json:
-                        schema:
-                            properties:
-                                imgs:
-                                    items:
-                                        type: string
-                                    type: array
-                                    title: Imgs
-                                    description: 图片URL列表
-                                timelines:
-                                    items:
-                                        properties:
-                                            start:
-                                                type: integer
-                                                title: Start
-                                                description: 开始时间（微秒）
-                                            end:
-                                                type: integer
-                                                title: End
-                                                description: 结束时间（微秒）
-                                        type: object
-                                        required:
-                                            - start
-                                            - end
-                                        title: TimelineItem
-                                        description: 时间线项
-                                    type: array
-                                    title: Timelines
-                                    description: 时间线数组
-                                height:
-                                    title: Height
-                                    description: 视频高度
-                                    type: integer
-                                    nullable: true
-                                width:
-                                    title: Width
-                                    description: 视频宽度
-                                    type: integer
-                                    nullable: true
-                                in_animation:
-                                    title: In Animation
-                                    description: 入场动画名称
-                                    type: string
-                                    nullable: true
-                                in_animation_duration:
-                                    title: In Animation Duration
-                                    description: 入场动画时长
-                                    type: integer
-                                    nullable: true
-                                loop_animation:
-                                    title: Loop Animation
-                                    description: 组合动画名称
-                                    type: string
-                                    nullable: true
-                                loop_animation_duration:
-                                    title: Loop Animation Duration
-                                    description: 组合动画时长
-                                    type: integer
-                                    nullable: true
-                                out_animation:
-                                    title: Out Animation
-                                    description: 出场动画名称
-                                    type: string
-                                    nullable: true
-                                out_animation_duration:
-                                    title: Out Animation Duration
-                                    description: 出场动画时长
-                                    type: integer
-                                    nullable: true
-                                transition:
-                                    title: Transition
-                                    description: 转场名称
-                                    type: string
-                                    nullable: true
-                                transition_duration:
-                                    title: Transition Duration
-                                    description: 转场时长
-                                    type: integer
-                                    nullable: true
-                            type: object
-                            required:
-                                - imgs
-                                - timelines
-                            title: ImgsInfosRequest
-                            description: 图片信息请求参数
-                required: true
-            responses:
-                '200':
-                    description: Successful Response
-                    content:
-                        application/json:
-                            schema:
-                                properties:
-                                    infos:
-                                        type: string
-                                        title: Infos
-                                        description: JSON字符串格式的图片信息
-                                type: object
-                                required:
-                                    - infos
-                                title: ImgsInfosResponse
-                                description: 图片信息响应参数
-    /caption_infos:
-        post:
-            operationId: caption_infos
-            summary: 根据时间线制作字幕数据
-            requestBody:
-                content:
-                    application/json:
-                        schema:
-                            properties:
-                                texts:
-                                    items:
-                                        type: string
-                                    type: array
-                                    title: Texts
-                                    description: 文本列表
-                                timelines:
-                                    items:
-                                        properties:
-                                            start:
-                                                type: integer
-                                                title: Start
-                                                description: 开始时间（微秒）
-                                            end:
-                                                type: integer
-                                                title: End
-                                                description: 结束时间（微秒）
-                                        type: object
-                                        required:
-                                            - start
-                                            - end
-                                        title: TimelineItem
-                                        description: 时间线项
-                                    type: array
-                                    title: Timelines
-                                    description: 时间线数组
-                                font_size:
-                                    title: Font Size
-                                    description: 字体大小
-                                    type: integer
-                                    nullable: true
-                                keyword_color:
-                                    title: Keyword Color
-                                    description: 关键词颜色
-                                    type: string
-                                    nullable: true
-                                keyword_font_size:
-                                    title: Keyword Font Size
-                                    description: 关键词字体大小
-                                    type: integer
-                                    nullable: true
-                                keywords:
-                                    title: Keywords
-                                    description: 文本里面的重点词列表
-                                    items:
-                                        type: string
-                                    type: array
-                                    nullable: true
-                                in_animation:
-                                    title: In Animation
-                                    description: 入场动画名称
-                                    type: string
-                                    nullable: true
-                                in_animation_duration:
-                                    title: In Animation Duration
-                                    description: 入场动画时长
-                                    type: integer
-                                    nullable: true
-                                loop_animation:
-                                    title: Loop Animation
-                                    description: 组合动画名称
-                                    type: string
-                                    nullable: true
-                                loop_animation_duration:
-                                    title: Loop Animation Duration
-                                    description: 组合动画时长
-                                    type: integer
-                                    nullable: true
-                                out_animation:
-                                    title: Out Animation
-                                    description: 出场动画名称
-                                    type: string
-                                    nullable: true
-                                out_animation_duration:
-                                    title: Out Animation Duration
-                                    description: 出场动画时长
-                                    type: integer
-                                    nullable: true
-                                transition:
-                                    title: Transition
-                                    description: 转场名称
-                                    type: string
-                                    nullable: true
-                                transition_duration:
-                                    title: Transition Duration
-                                    description: 转场时长
-                                    type: integer
-                                    nullable: true
-                            type: object
-                            required:
-                                - texts
-                                - timelines
-                            title: CaptionInfosRequest
-                            description: 字幕信息请求参数
-                required: true
-            responses:
-                '200':
-                    description: Successful Response
-                    content:
-                        application/json:
-                            schema:
-                                properties:
-                                    infos:
-                                        type: string
-                                        title: Infos
-                                        description: JSON字符串格式的字幕信息
-                                type: object
-                                required:
-                                    - infos
-                                title: CaptionInfosResponse
-                                description: 字幕信息响应参数
-    /effect_infos:
-        post:
-            operationId: effect_infos
-            summary: 根据时间线关联特效
-            requestBody:
-                content:
-                    application/json:
-                        schema:
-                            properties:
-                                effects:
-                                    items:
-                                        type: string
-                                    type: array
-                                    title: Effects
-                                    description: 特效名称列表
-                                timelines:
-                                    items:
-                                        properties:
-                                            start:
-                                                type: integer
-                                                title: Start
-                                                description: 开始时间（微秒）
-                                            end:
-                                                type: integer
-                                                title: End
-                                                description: 结束时间（微秒）
-                                        type: object
-                                        required:
-                                            - start
-                                            - end
-                                        title: TimelineItem
-                                        description: 时间线项
-                                    type: array
-                                    title: Timelines
-                                    description: 时间线数组
-                            type: object
-                            required:
-                                - effects
-                                - timelines
-                            title: EffectInfosRequest
-                            description: 特效信息请求参数
-                required: true
-            responses:
-                '200':
-                    description: Successful Response
-                    content:
-                        application/json:
-                            schema:
-                                properties:
-                                    infos:
-                                        type: string
-                                        title: Infos
-                                        description: JSON字符串格式的特效信息
-                                type: object
-                                required:
-                                    - infos
-                                title: EffectInfosResponse
-                                description: 特效信息响应参数
-    /keyframes_infos:
-        post:
-            operationId: keyframes_infos
-            summary: 关键帧数据生成器
-            requestBody:
-                content:
-                    application/json:
-                        schema:
-                            properties:
-                                ctype:
-                                    type: string
-                                    title: Ctype
-                                    description: '关键帧类型：KFTypePositionX: X轴移动，需要提供width参数，值会被除以width进行归一化 KFTypePositionY: Y轴移动，需要提供height参数，值会被除以height进行归一化 KFTypeRotation: 旋转角度，值范围必须在0-360度之间 UNIFORM_SCALE: 均匀缩放，值范围必须在0.01-5之间 KFTypeAlpha: 透明度，值范围必须在0-1之间'
-                                offsets:
-                                    type: string
-                                    title: Offsets
-                                    description: 需要放置关键帧的位置比例，eg：0|100 这个就是代表在开始和结尾放置，0|50|100代表在开头，中间，结尾放置3个关键帧
-                                values:
-                                    type: string
-                                    title: Values
-                                    description: 对应offsets的值，长度要一致，比如1|2，或者1|2|1
-                                segment_infos:
-                                    items:
-                                        properties:
-                                            id:
-                                                type: string
-                                                title: Id
-                                                description: 片段ID
-                                            start:
-                                                type: integer
-                                                title: Start
-                                                description: 开始时间（微秒）
-                                            end:
-                                                type: integer
-                                                title: End
-                                                description: 结束时间（微秒）
-                                        type: object
-                                        required:
-                                            - id
-                                            - start
-                                            - end
-                                        title: SegmentInfoItem
-                                        description: 轨道数据项
-                                    type: array
-                                    title: Segment Infos
-                                    description: 轨道数据，对象数组
-                                height:
-                                    title: Height
-                                    description: 视频高，可选参数
-                                    type: integer
-                                    nullable: true
-                                width:
-                                    title: Width
-                                    description: 视频宽，可选参数
-                                    type: integer
-                                    nullable: true
-                            type: object
-                            required:
-                                - ctype
-                                - offsets
-                                - values
-                                - segment_infos
-                            title: KeyframesInfosRequest
-                            description: 关键帧信息请求参数
-                required: true
-            responses:
-                '200':
-                    description: Successful Response
-                    content:
-                        application/json:
-                            schema:
-                                properties:
-                                    keyframes_infos:
-                                        type: string
-                                        title: Keyframes Infos
-                                        description: JSON字符串格式的关键帧信息
-                                type: object
-                                required:
-                                    - keyframes_infos
-                                title: KeyframesInfosResponse
-                                description: 关键帧信息响应参数
-    /video_infos:
-        post:
-            operationId: video_infos
-            summary: 根据时间线制作视频数据
-            requestBody:
-                content:
-                    application/json:
-                        schema:
-                            properties:
-                                video_urls:
-                                    items:
-                                        type: string
-                                    type: array
-                                    title: Video Urls
-                                    description: 视频列表
-                                timelines:
-                                    items:
-                                        properties:
-                                            start:
-                                                type: integer
-                                                title: Start
-                                                description: 开始时间（微秒）
-                                            end:
-                                                type: integer
-                                                title: End
-                                                description: 结束时间（微秒）
-                                        type: object
-                                        required:
-                                            - start
-                                            - end
-                                        title: TimelineItem
-                                        description: 时间线项
-                                    type: array
-                                    title: Timelines
-                                    description: 时间线数组
-                                height:
-                                    title: Height
-                                    description: 视频高
-                                    type: integer
-                                    nullable: true
-                                width:
-                                    title: Width
-                                    description: 视频宽
-                                    type: integer
-                                    nullable: true
-                                mask:
-                                    title: Mask
-                                    description: 视频蒙版，可填写值：圆形，矩形，爱心，星形
-                                    type: string
-                                    nullable: true
-                                transition:
-                                    title: Transition
-                                    description: 转场名称
-                                    type: string
-                                    nullable: true
-                                transition_duration:
-                                    title: Transition Duration
-                                    description: 转场时长，整数
-                                    type: integer
-                                    nullable: true
-                                volume:
-                                    title: Volume
-                                    description: float类型，音量大小，0-10,默认1
-                                    default: 1.0
-                                    type: number
-                                    nullable: true
-                            type: object
-                            required:
-                                - video_urls
-                                - timelines
-                            title: VideoInfosRequest
-                            description: 视频信息请求参数
-                required: true
-            responses:
-                '200':
-                    description: Successful Response
-                    content:
-                        application/json:
-                            schema:
-                                properties:
-                                    infos:
-                                        type: string
-                                        title: Infos
-                                        description: JSON字符串格式的视频信息
-                                type: object
-                                required:
-                                    - infos
-                                title: VideoInfosResponse
-                                description: 视频信息响应参数
     /search_sticker:
         post:
             operationId: search_sticker
-            summary: 查找贴纸
             requestBody:
                 content:
                     application/json:
                         schema:
+                            description: 搜索贴纸请求参数
                             properties:
                                 keyword:
-                                    type: string
-                                    title: Keyword
                                     description: 关键词，必选参数
-                            type: object
+                                    title: Keyword
+                                    type: string
                             required:
                                 - keyword
                             title: SearchStickerRequest
-                            description: 搜索贴纸请求参数
+                            type: object
                 required: true
             responses:
-                '200':
-                    description: Successful Response
+                "200":
                     content:
                         application/json:
                             schema:
+                                description: 搜索贴纸响应参数
                                 properties:
                                     data:
+                                        description: 贴纸数据列表
                                         items:
+                                            description: 贴纸项
                                             properties:
                                                 sticker:
+                                                    description: 贴纸信息
                                                     properties:
                                                         large_image:
+                                                            description: 大图信息
                                                             properties:
                                                                 image_url:
-                                                                    type: string
-                                                                    title: Image Url
                                                                     description: 图片URL
-                                                            type: object
+                                                                    title: Image Url
+                                                                    type: string
                                                             required:
                                                                 - image_url
                                                             title: LargeImage
-                                                            description: 大图信息
+                                                            type: object
                                                         preview_cover:
-                                                            type: string
-                                                            title: Preview Cover
                                                             description: 预览封面
+                                                            title: Preview Cover
+                                                            type: string
                                                         sticker_package:
+                                                            description: 贴纸包信息
                                                             properties:
                                                                 height_per_frame:
-                                                                    type: integer
-                                                                    title: Height Per Frame
                                                                     description: 每帧高度
+                                                                    title: Height Per Frame
+                                                                    type: integer
                                                                 size:
-                                                                    type: integer
-                                                                    title: Size
                                                                     description: 贴纸包大小
-                                                                width_per_frame:
+                                                                    title: Size
                                                                     type: integer
-                                                                    title: Width Per Frame
+                                                                width_per_frame:
                                                                     description: 每帧宽度
-                                                            type: object
+                                                                    title: Width Per Frame
+                                                                    type: integer
                                                             required:
                                                                 - height_per_frame
                                                                 - size
                                                                 - width_per_frame
                                                             title: StickerPackage
-                                                            description: 贴纸包信息
+                                                            type: object
                                                         sticker_type:
-                                                            type: integer
-                                                            title: Sticker Type
                                                             description: 贴纸类型
+                                                            title: Sticker Type
+                                                            type: integer
                                                         track_thumbnail:
-                                                            type: string
-                                                            title: Track Thumbnail
                                                             description: 轨道缩略图
-                                                    type: object
+                                                            title: Track Thumbnail
+                                                            type: string
                                                     required:
                                                         - large_image
                                                         - preview_cover
@@ -1963,197 +2624,289 @@ paths:
                                                         - sticker_type
                                                         - track_thumbnail
                                                     title: StickerInfo
-                                                    description: 贴纸信息
+                                                    type: object
                                                 sticker_id:
-                                                    type: string
-                                                    title: Sticker Id
                                                     description: 贴纸ID
-                                                title:
+                                                    title: Sticker Id
                                                     type: string
-                                                    title: Title
+                                                title:
                                                     description: 贴纸标题
-                                            type: object
+                                                    title: Title
+                                                    type: string
                                             required:
                                                 - sticker
                                                 - sticker_id
                                                 - title
                                             title: StickerItem
-                                            description: 贴纸项
-                                        type: array
+                                            type: object
                                         title: Data
-                                        description: 贴纸数据列表
-                                type: object
+                                        type: array
                                 required:
                                     - data
                                 title: SearchStickerResponse
-                                description: 搜索贴纸响应参数
-    /get_url:
-        post:
-            operationId: get_url
-            summary: 提取链接，用于多值返回变成单值返回
-            requestBody:
-                content:
-                    application/json:
-                        schema:
-                            properties:
-                                output:
-                                    type: string
-                                    title: Output
-                                    description: 提取内容
-                            type: object
-                            required:
-                                - output
-                            title: GetUrlRequest
-                            description: 提取链接请求参数
-                required: true
-            responses:
-                '200':
-                    description: Successful Response
-                    content:
-                        application/json:
-                            schema:
-                                properties:
-                                    output:
-                                        type: string
-                                        title: Output
-                                        description: 提取内容
                                 type: object
-                                required:
-                                    - output
-                                title: GetUrlResponse
-                                description: 提取链接响应参数
+                    description: Successful Response
+            summary: 查找贴纸
     /str_list_to_objs:
         post:
             operationId: str_list_to_objs
-            summary: 字符串列表转化成对象列表
             requestBody:
                 content:
                     application/json:
                         schema:
+                            description: 字符串列表转对象列表请求参数
                             properties:
                                 infos:
+                                    description: 字符串列表
                                     items:
                                         type: string
-                                    type: array
                                     title: Infos
-                                    description: 字符串列表
-                            type: object
+                                    type: array
                             required:
                                 - infos
                             title: StrListToObjsRequest
-                            description: 字符串列表转对象列表请求参数
+                            type: object
                 required: true
             responses:
-                '200':
-                    description: Successful Response
+                "200":
                     content:
                         application/json:
                             schema:
+                                description: 字符串列表转对象列表响应参数
                                 properties:
                                     infos:
+                                        description: 对象列表
                                         items:
+                                            description: 字符串列表转对象列表项
                                             properties:
                                                 output:
-                                                    type: string
-                                                    title: Output
                                                     description: URL地址
-                                            type: object
+                                                    title: Output
+                                                    type: string
                                             required:
                                                 - output
                                             title: StrListToObjsItem
-                                            description: 字符串列表转对象列表项
-                                        type: array
+                                            type: object
                                         title: Infos
-                                        description: 对象列表
-                                type: object
+                                        type: array
                                 required:
                                     - infos
                                 title: StrListToObjsResponse
-                                description: 字符串列表转对象列表响应参数
+                                type: object
+                    description: Successful Response
+            summary: 字符串列表转化成对象列表
     /str_to_list:
         post:
             operationId: str_to_list
-            summary: 字符转列表
             requestBody:
                 content:
                     application/json:
                         schema:
+                            description: 字符转列表请求参数
                             properties:
                                 obj:
-                                    type: string
-                                    title: Obj
                                     description: 对象内容
-                            type: object
+                                    title: Obj
+                                    type: string
                             required:
                                 - obj
                             title: StrToListRequest
-                            description: 字符转列表请求参数
+                            type: object
                 required: true
             responses:
-                '200':
-                    description: Successful Response
+                "200":
                     content:
                         application/json:
                             schema:
+                                description: 字符转列表响应参数
                                 properties:
                                     infos:
+                                        description: 字符串列表
                                         items:
                                             type: string
-                                        type: array
                                         title: Infos
-                                        description: 字符串列表
-                                type: object
+                                        type: array
                                 required:
                                     - infos
                                 title: StrToListResponse
-                                description: 字符转列表响应参数
-    /objs_to_str_list:
+                                type: object
+                    description: Successful Response
+            summary: 字符转列表
+    /timelines:
         post:
-            operationId: objs_to_str_list
-            summary: 对象列表转化成字符串列表
+            operationId: timelines
             requestBody:
                 content:
                     application/json:
                         schema:
+                            description: 时间线请求参数
                             properties:
-                                outputs:
-                                    items:
-                                        properties:
-                                            output:
-                                                type: string
-                                                title: Output
-                                                description: URL地址
-                                        type: object
-                                        required:
-                                            - output
-                                        title: ObjItem
-                                        description: 对象项
-                                    type: array
-                                    title: Outputs
-                                    description: 数据对象
-                            type: object
+                                duration:
+                                    description: 总时长
+                                    title: Duration
+                                    type: integer
+                                num:
+                                    description: 时间线的个数，值为2即表示将总时长分为2个小段
+                                    title: Num
+                                    type: integer
+                                start:
+                                    description: 开始时间
+                                    title: Start
+                                    type: integer
+                                type:
+                                    description: '0: 平均分，1：随机'
+                                    title: Type
+                                    type: integer
                             required:
-                                - outputs
-                            title: ObjsToStrListRequest
-                            description: 对象列表转化成字符串列表请求参数
+                                - duration
+                                - num
+                                - start
+                                - type
+                            title: TimelinesRequest
+                            type: object
                 required: true
             responses:
-                '200':
-                    description: Successful Response
+                "200":
                     content:
                         application/json:
                             schema:
+                                description: 时间线响应参数
+                                properties:
+                                    all_timelines:
+                                        description: 完整的时间线列表
+                                        items:
+                                            description: 时间线项
+                                            properties:
+                                                end:
+                                                    description: 结束时间
+                                                    title: End
+                                                    type: integer
+                                                start:
+                                                    description: 开始时间
+                                                    title: Start
+                                                    type: integer
+                                            required:
+                                                - start
+                                                - end
+                                            title: TimelineItem
+                                            type: object
+                                        title: All Timelines
+                                        type: array
+                                    timelines:
+                                        description: 分割后的时间线列表
+                                        items:
+                                            description: 时间线项
+                                            properties:
+                                                end:
+                                                    description: 结束时间
+                                                    title: End
+                                                    type: integer
+                                                start:
+                                                    description: 开始时间
+                                                    title: Start
+                                                    type: integer
+                                            required:
+                                                - start
+                                                - end
+                                            title: TimelineItem
+                                            type: object
+                                        title: Timelines
+                                        type: array
+                                required:
+                                    - timelines
+                                    - all_timelines
+                                title: TimelinesResponse
+                                type: object
+                    description: Successful Response
+            summary: 自定义创建时间线列表
+    /video_infos:
+        post:
+            operationId: video_infos
+            requestBody:
+                content:
+                    application/json:
+                        schema:
+                            description: 视频信息请求参数
+                            properties:
+                                height:
+                                    description: 视频高
+                                    nullable: true
+                                    title: Height
+                                    type: integer
+                                mask:
+                                    description: 视频蒙版，可填写值：圆形，矩形，爱心，星形
+                                    nullable: true
+                                    title: Mask
+                                    type: string
+                                timelines:
+                                    description: 时间线数组
+                                    items:
+                                        description: 时间线项
+                                        properties:
+                                            end:
+                                                description: 结束时间（微秒）
+                                                title: End
+                                                type: integer
+                                            start:
+                                                description: 开始时间（微秒）
+                                                title: Start
+                                                type: integer
+                                        required:
+                                            - start
+                                            - end
+                                        title: TimelineItem
+                                        type: object
+                                    title: Timelines
+                                    type: array
+                                transition:
+                                    description: 转场名称
+                                    nullable: true
+                                    title: Transition
+                                    type: string
+                                transition_duration:
+                                    description: 转场时长，整数
+                                    nullable: true
+                                    title: Transition Duration
+                                    type: integer
+                                video_urls:
+                                    description: 视频列表
+                                    items:
+                                        type: string
+                                    title: Video Urls
+                                    type: array
+                                volume:
+                                    default: 1
+                                    description: float类型，音量大小，0-10,默认1
+                                    nullable: true
+                                    title: Volume
+                                    type: number
+                                width:
+                                    description: 视频宽
+                                    nullable: true
+                                    title: Width
+                                    type: integer
+                            required:
+                                - video_urls
+                                - timelines
+                            title: VideoInfosRequest
+                            type: object
+                required: true
+            responses:
+                "200":
+                    content:
+                        application/json:
+                            schema:
+                                description: 视频信息响应参数
                                 properties:
                                     infos:
-                                        items:
-                                            type: string
-                                        type: array
+                                        description: JSON字符串格式的视频信息
                                         title: Infos
-                                        description: 字符串列表
-                                type: object
+                                        type: string
                                 required:
                                     - infos
-                                title: ObjsToStrListResponse
-                                description: 对象列表转化成字符串列表响应参数
+                                title: VideoInfosResponse
+                                type: object
+                    description: Successful Response
+            summary: 根据时间线制作视频数据
 servers:
     - url: https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1

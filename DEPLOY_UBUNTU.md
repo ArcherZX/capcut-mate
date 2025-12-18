@@ -216,3 +216,4 @@ git pull
 uv sync
 sudo systemctl restart capcut-mate
 ```
+https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9

@@ -188,14 +188,3 @@ curl -X POST "http://localhost:30000/openapi/capcut-mate/v1/add_videos" \
 - 本地访问: http://localhost:30000/docs
 - ReDoc 版本: http://localhost:30000/redoc
 
-## 开源社区问题交流群
-- 微信群：
-
-  <img src="./assets/wechat-q.jpg" width="344" height="498" alt="剪映小助手">
-
-## 商业合作
-- 微信：
-
-  <img src="./assets/wechat.jpg" width="220" height="220" alt="技术支持微信">
-
-- 邮箱：taohongmin51@gmail.com
