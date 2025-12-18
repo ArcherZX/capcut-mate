@@ -160,6 +160,8 @@ sudo systemctl status capcut-mate
 
 ### 4.1 编辑 Caddyfile
 
+你可以直接使用项目根目录下的 `Caddyfile`，或者手动编辑 `/etc/caddy/Caddyfile`。
+
 ```bash
 sudo vim /etc/caddy/Caddyfile
 ```
@@ -168,8 +170,18 @@ sudo vim /etc/caddy/Caddyfile
 
 ```caddy
 capcuthelper.dongshangai.com {
-    # 反向代理到本地服务
-    reverse_proxy localhost:30000
+    # 1. 静态文件服务：处理 /output/* 开头的请求
+    handle /output/* {
+        # 设置网站根目录为项目所在目录
+        root * /var/www/capcut-mate
+        # 开启文件服务
+        file_server
+    }
+
+    # 2. API 反向代理：处理其他所有请求
+    handle {
+        reverse_proxy localhost:30000
+    }
 
     # 启用压缩 (可选)
     encode gzip
