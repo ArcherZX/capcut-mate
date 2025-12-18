@@ -2,16 +2,19 @@
 import os
 
 
+# 项目根目录
+PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__))
+
 # 保存剪映草稿的目录
-DRAFT_DIR = os.path.join(os.path.dirname(__file__), "output", "draft")
+DRAFT_DIR = os.path.join(PROJECT_ROOT, "output", "draft")
 
 # 临时文件目录
-TEMP_DIR = os.path.join(os.path.dirname(__file__), "temp")
+TEMP_DIR = os.path.join(PROJECT_ROOT, "temp")
 
 # 剪映草稿的下载路径
 DRAFT_URL = os.getenv("DRAFT_URL", "https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft")
 
-# 将容器内的文件路径转成一个下载路径，执行替换操作，即将/app/ -> https://capcuthelper.dongshangai.com/
+# 将容器内的文件路径转成一个下载路径，执行替换操作，即将/var/www/capcut-mate/ -> https://capcuthelper.dongshangai.com/
 DOWNLOAD_URL = os.getenv("DOWNLOAD_URL", "https://capcuthelper.dongshangai.com/")
 
 # 草稿提示URL
