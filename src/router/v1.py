@@ -343,46 +343,46 @@ def get_image_animations(giar: GetImageAnimationsRequest) -> GetImageAnimationsR
         effects=effects
     )
 
-@router.get(path="/get_draft", response_model=GetDraftResponse)
-def get_draft(params: Annotated[GetDraftRequest, Depends()]) -> GetDraftResponse:
-    """
-    获取草稿 - 获取所有文件列表
-    """
+# @router.get(path="/get_draft", response_model=GetDraftResponse)
+# def get_draft(params: Annotated[GetDraftRequest, Depends()]) -> GetDraftResponse:
+#     """
+#     获取草稿 - 获取所有文件列表
+#     """
 
-    # 调用service层处理业务逻辑
-    files = service.get_draft(
-        draft_id=params.draft_id,
-    )
+#     # 调用service层处理业务逻辑
+#     files = service.get_draft(
+#         draft_id=params.draft_id,
+#     )
 
-    return GetDraftResponse(files=files)
+#     return GetDraftResponse(files=files)
 
 # 生成视频 - 根据草稿URL，导出视频
-@router.post(path="/gen_video", response_model=GenVideoResponse)
-def gen_video(request: Request, gvr: GenVideoRequest) -> GenVideoResponse:
-    """
-    生成视频 - 根据草稿URL，导出视频
-    """
+# @router.post(path="/gen_video", response_model=GenVideoResponse)
+# def gen_video(request: Request, gvr: GenVideoRequest) -> GenVideoResponse:
+#     """
+#     生成视频 - 根据草稿URL，导出视频
+#     """
 
-    # 调用service层处理业务逻辑
-    message = service.gen_video(
-        draft_url=gvr.draft_url,
-    )
+#     # 调用service层处理业务逻辑
+#     message = service.gen_video(
+#         draft_url=gvr.draft_url,
+#     )
 
-    return GenVideoResponse(message=message)
+#     return GenVideoResponse(message=message)
 
 
-@router.post(path="/gen_video_status", response_model=GenVideoStatusResponse)
-def gen_video_status(gvsr: GenVideoStatusRequest) -> GenVideoStatusResponse:
-    """
-    查询视频生成任务状态 (v1版本)
-    """
+# @router.post(path="/gen_video_status", response_model=GenVideoStatusResponse)
+# def gen_video_status(gvsr: GenVideoStatusRequest) -> GenVideoStatusResponse:
+#     """
+#     查询视频生成任务状态 (v1版本)
+#     """
 
-    # 调用service层处理业务逻辑
-    status_info = service.gen_video_status(
-        draft_url=gvsr.draft_url
-    )
+#     # 调用service层处理业务逻辑
+#     status_info = service.gen_video_status(
+#         draft_url=gvsr.draft_url
+#     )
 
-    return GenVideoStatusResponse(**status_info)
+#     return GenVideoStatusResponse(**status_info)
 
 
 @router.post(path="/get_audio_duration", response_model=GetAudioDurationResponse)
