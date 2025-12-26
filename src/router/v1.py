@@ -214,7 +214,7 @@ def add_captions(acr: AddCaptionsRequest) -> AddCaptionsResponse:
     )
 
     return AddCaptionsResponse(
-        draft_url=draft_url,
+        draft_id=draft_id,
         track_id=track_id,
         text_ids=text_ids,
         segment_ids=segment_ids,
@@ -247,8 +247,8 @@ def add_masks(amr: AddMasksRequest) -> AddMasksResponse:
     """
 
     # 调用service层处理业务逻辑
-    draft_url, masks_added, affected_segments, mask_ids = service.add_masks(
-        draft_url=amr.draft_url,
+    draft_id, masks_added, affected_segments, mask_ids = service.add_masks(
+        draft_id=amr.draft_id,
         segment_ids=amr.segment_ids,
         name=amr.name,
         X=amr.X,
@@ -262,7 +262,7 @@ def add_masks(amr: AddMasksRequest) -> AddMasksResponse:
     )
 
     return AddMasksResponse(
-        draft_url=draft_url,
+        draft_id=draft_id,
         masks_added=masks_added,
         affected_segments=affected_segments,
         mask_ids=mask_ids
