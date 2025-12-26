@@ -6,14 +6,14 @@ from urllib.parse import urlparse
 from src.utils.logger import logger
 from src.pyJianYingDraft import ScriptFile, TrackType, trange, TextSegment, TextStyle, ClipSettings
 import src.pyJianYingDraft as draft
-from src.utils.draft_cache import DRAFT_CACHE
+from src.utils.draft_cache import DRAFT_CACHE, get_draft
 from exceptions import CustomException, CustomError
 from src.utils import helper
 import config
 
 
 def easy_create_material(
-    draft_url: str,
+    draft_id: str,
     audio_url: str,
     text: Optional[str] = None,
     img_url: Optional[str] = None,
@@ -26,7 +26,7 @@ def easy_create_material(
     在现有草稿中添加多种类型的素材内容，包括音频、视频、图片和文字
     
     Args:
-        draft_url: 目标草稿的完整URL，必选参数
+        draft_id: 目标草稿ID，必选参数
         audio_url: 音频文件URL，必选参数，不能为空或"null"
         text: 要添加的文字内容，可选参数，默认为None
         img_url: 图片文件URL，可选参数，默认为None
@@ -36,18 +36,18 @@ def easy_create_material(
         text_transform_y: 文字Y轴位置偏移，默认值：0
     
     Returns:
-        draft_url: 草稿URL
+        draft_id: 草稿ID
     
     Raises:
         CustomException: 素材创建失败
     """
-    logger.info(f"easy_create_material started, draft_url: {draft_url}, audio_url: {audio_url}")
+    logger.info(f"easy_create_material started, draft_id: {draft_id}, audio_url: {audio_url}")
     logger.info(f"Materials to add - text: {text is not None}, img_url: {img_url is not None}, video_url: {video_url is not None}")
 
     # 1. 提取草稿ID并验证
-    draft_id = helper.get_url_param(draft_url, "draft_id")
-    if (not draft_id) or (draft_id not in DRAFT_CACHE):
-        logger.error(f"Invalid draft_url or draft not found in cache: {draft_url}")
+    script = get_draft(draft_id)
+    if (not draft_id) or (not script):
+        logger.error(f"Invalid draft_id or draft not found in cache: {draft_id}")
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
     # 2. 验证音频URL（必选参数）
@@ -55,8 +55,8 @@ def easy_create_material(
         logger.error("Audio URL is required and cannot be empty or null")
         raise CustomException(CustomError.MATERIAL_CREATE_FAILED)
 
-    # 3. 从缓存中获取草稿
-    script: ScriptFile = DRAFT_CACHE[draft_id]
+    # 3. 从缓存中获取草稿 (already loaded)
+    # script: ScriptFile = DRAFT_CACHE[draft_id]
     logger.info(f"Retrieved script from cache, draft_id: {draft_id}")
 
     try:

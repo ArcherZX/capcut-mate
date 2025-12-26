@@ -5,7 +5,7 @@ from src.utils.logger import logger
 from src.pyJianYingDraft import ScriptFile
 from src.pyJianYingDraft.keyframe import KeyframeProperty
 from src.pyJianYingDraft.segment import VisualSegment
-from src.utils.draft_cache import DRAFT_CACHE
+from src.utils.draft_cache import DRAFT_CACHE, get_draft
 from exceptions import CustomException, CustomError
 from src.utils import helper
 
@@ -40,7 +40,8 @@ def add_keyframes(
     logger.info(f"add_keyframes started, draft_id: {draft_id}, keyframes: {keyframes}")
 
     # 1. 校验草稿ID
-    if (not draft_id) or (draft_id not in DRAFT_CACHE):
+    script = get_draft(draft_id)
+    if (not draft_id) or (not script):
         logger.error(f"Invalid draft_id or draft not found in cache: {draft_id}")
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
@@ -52,8 +53,8 @@ def add_keyframes(
 
     logger.info(f"Parsed {len(keyframe_items)} keyframe items")
 
-    # 3. 从缓存中获取草稿
-    script: ScriptFile = DRAFT_CACHE[draft_id]
+    # 3. 从缓存中获取草稿 (already loaded)
+    # script: ScriptFile = DRAFT_CACHE[draft_id]
 
     # 4. 处理每个关键帧
     keyframes_added = 0

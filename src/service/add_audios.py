@@ -2,7 +2,7 @@ from src.utils.logger import logger
 from src.pyJianYingDraft import ScriptFile, trange
 import src.pyJianYingDraft as draft
 from src.pyJianYingDraft.local_materials import AudioMaterial
-from src.utils.draft_cache import DRAFT_CACHE
+from src.utils.draft_cache import DRAFT_CACHE, get_draft
 from exceptions import CustomException, CustomError
 import os
 from src.utils import helper
@@ -44,7 +44,8 @@ def add_audios(
     logger.info(f"add_audios, draft_id: {draft_id}, audio_infos: {audio_infos}")
 
     # 1. 校验草稿ID
-    if (not draft_id) or (draft_id not in DRAFT_CACHE):
+    script = get_draft(draft_id)
+    if (not draft_id) or (not script):
         logger.error(f"Invalid draft ID or draft not found in cache, draft_id: {draft_id}")
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
@@ -61,8 +62,8 @@ def add_audios(
         raise CustomException(CustomError.INVALID_AUDIO_INFO)
     logger.info(f"Parsed {len(audios)} audio items")
 
-    # 4. 从缓存中获取草稿
-    script: ScriptFile = DRAFT_CACHE[draft_id]
+    # 4. 从缓存中获取草稿 (already loaded)
+    # script: ScriptFile = DRAFT_CACHE[draft_id]
 
     # 5. 添加音频轨道（明确说明不使用主轨道，并设置合适的渲染层级）
     track_name = f"audio_track_{helper.gen_unique_id()}"

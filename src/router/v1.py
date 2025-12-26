@@ -170,13 +170,13 @@ def add_keyframes(akr: AddKeyframesRequest) -> AddKeyframesResponse:
     """
 
     # 调用service层处理业务逻辑
-    draft_url, keyframes_added, affected_segments = service.add_keyframes(
-        draft_url=akr.draft_url,
+    draft_id, keyframes_added, affected_segments = service.add_keyframes(
+        draft_id=akr.draft_id,
         keyframes=akr.keyframes
     )
 
     return AddKeyframesResponse(
-        draft_url=draft_url,
+        draft_id=draft_id,
         keyframes_added=keyframes_added,
         affected_segments=affected_segments
     )
@@ -190,8 +190,8 @@ def add_captions(acr: AddCaptionsRequest) -> AddCaptionsResponse:
     logger.info(f"add_captions request params: {acr.model_dump_json()}")
 
     # 调用service层处理业务逻辑
-    draft_url, track_id, text_ids, segment_ids, segment_infos = service.add_captions(
-        draft_url=acr.draft_url,
+    draft_id, track_id, text_ids, segment_ids, segment_infos = service.add_captions(
+        draft_id=acr.draft_id,
         captions=acr.captions,
         text_color=acr.text_color,
         border_color=acr.border_color,
@@ -228,13 +228,13 @@ def add_effects(aer: AddEffectsRequest) -> AddEffectsResponse:
     """
 
     # 调用service层处理业务逻辑
-    draft_url, track_id, effect_ids, segment_ids = service.add_effects(
-        draft_url=aer.draft_url,
+    draft_id, track_id, effect_ids, segment_ids = service.add_effects(
+        draft_id=aer.draft_id,
         effect_infos=aer.effect_infos
     )
 
     return AddEffectsResponse(
-        draft_url=draft_url,
+        draft_id=draft_id,
         track_id=track_id,
         effect_ids=effect_ids,
         segment_ids=segment_ids

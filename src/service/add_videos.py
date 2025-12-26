@@ -4,7 +4,7 @@ from src.pyJianYingDraft.video_segment import VideoSegment
 from src.utils.logger import logger
 from src.pyJianYingDraft import ScriptFile, trange, IntroType
 import src.pyJianYingDraft as draft
-from src.utils.draft_cache import DRAFT_CACHE
+from src.utils.draft_cache import DRAFT_CACHE, get_draft
 from exceptions import CustomException, CustomError
 import os
 from src.utils import helper
@@ -62,7 +62,8 @@ def add_videos(
     logger.info(f"add_videos, draft_id: {draft_id}, video_infos: {video_infos}, alpha: {alpha}, scale_x: {scale_x}, scale_y: {scale_y}, transform_x: {transform_x}, transform_y: {transform_y}")
 
     # 1. 校验草稿ID
-    if (not draft_id) or (draft_id not in DRAFT_CACHE):
+    script = get_draft(draft_id)
+    if (not draft_id) or (not script):
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
     # 2. 创建保存视频资源的目录
@@ -76,8 +77,8 @@ def add_videos(
         logger.info(f"No video info, draft_id: {draft_id}")
         raise CustomException(CustomError.INVALID_VIDEO_INFO)
 
-    # 4. 从缓存中获取草稿
-    script: ScriptFile = DRAFT_CACHE[draft_id]
+    # 4. 从缓存中获取草稿 (already loaded)
+    # script: ScriptFile = DRAFT_CACHE[draft_id]
 
     # 5. 添加视频轨道（明确说明不使用主轨道，并设置合适的渲染层级）
     track_name = f"video_track_{helper.gen_unique_id()}"

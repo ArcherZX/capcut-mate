@@ -1,6 +1,6 @@
 from src.utils.logger import logger
 import src.pyJianYingDraft as draft
-from src.utils.draft_cache import DRAFT_CACHE
+from src.utils.draft_cache import DRAFT_CACHE, get_draft
 from src.utils import helper
 from exceptions import CustomException, CustomError
 import config
@@ -20,12 +20,13 @@ def save_draft(draft_id: str) -> str:
     """
 
     # 校验草稿ID
-    if (not draft_id) or (draft_id not in DRAFT_CACHE):
+    script = get_draft(draft_id)
+    if (not draft_id) or (not script):
         logger.info("invalid draft id: %s", draft_id)
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
-    # 从缓存中获取草稿
-    script = DRAFT_CACHE[draft_id]
+    # 从缓存中获取草稿 (already loaded)
+    # script = DRAFT_CACHE[draft_id]
 
     # 保存草稿
     script.save()

@@ -1,7 +1,7 @@
 from src.utils.logger import logger
 from src.pyJianYingDraft import ScriptFile, trange, StickerSegment, ClipSettings
 import src.pyJianYingDraft as draft
-from src.utils.draft_cache import DRAFT_CACHE
+from src.utils.draft_cache import DRAFT_CACHE, get_draft
 from exceptions import CustomException, CustomError
 import os
 from src.utils import helper
@@ -10,7 +10,7 @@ from typing import Tuple
 
 
 def add_sticker(
-    draft_url: str,
+    draft_id: str,
     sticker_id: str,
     start: int,
     end: int,
@@ -22,7 +22,7 @@ def add_sticker(
     添加贴纸到剪映草稿的业务逻辑
     
     Args:
-        draft_url: 草稿URL，必选参数
+        draft_id: 草稿ID，必选参数
         sticker_id: 贴纸的唯一标识ID，必选参数
         start: 贴纸开始时间（微秒），必选参数
         end: 贴纸结束时间（微秒），必选参数
@@ -32,7 +32,7 @@ def add_sticker(
     
     Returns:
         Tuple[str, str, str, str, int]: 返回元组包含以下信息
-        - draft_url: 草稿URL
+        - draft_id: 草稿ID
         - sticker_id: 贴纸的唯一标识ID
         - track_id: 轨道ID
         - segment_id: 片段ID
@@ -41,7 +41,7 @@ def add_sticker(
     Raises:
         CustomException: 贴纸添加失败
     """
-    logger.info(f"add_sticker starting, draft_url: {draft_url}, sticker_id: {sticker_id}, start: {start}, end: {end}, scale: {scale}, transform_x: {transform_x}, transform_y: {transform_y}")
+    logger.info(f"add_sticker starting, draft_id: {draft_id}, sticker_id: {sticker_id}, start: {start}, end: {end}, scale: {scale}, transform_x: {transform_x}, transform_y: {transform_y}")
 
     # 1. 验证时间参数
     if end <= start:
@@ -52,14 +52,14 @@ def add_sticker(
     duration = end - start
     logger.info(f"Calculated sticker duration: {duration} microseconds")
 
-    # 2. 提取草稿ID
-    draft_id = helper.get_url_param(draft_url, "draft_id")
-    if (not draft_id) or (draft_id not in DRAFT_CACHE):
-        logger.error(f"Invalid draft_url or draft not found in cache, draft_id: {draft_id}")
+    # 2. 校验草稿ID
+    script = get_draft(draft_id)
+    if (not draft_id) or (not script):
+        logger.error(f"Invalid draft_id or draft not found in cache: {draft_id}")
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
-    # 3. 从缓存中获取草稿
-    script: ScriptFile = DRAFT_CACHE[draft_id]
+    # 3. 从缓存中获取草稿 (already loaded)
+    # script: ScriptFile = DRAFT_CACHE[draft_id]
     logger.info(f"Retrieved script from cache, draft_id: {draft_id}")
 
     # 4. 创建贴纸轨道（如果不存在）

@@ -4,7 +4,7 @@ from typing import List, Dict, Any, Tuple, Optional, Union
 from src.utils.logger import logger
 from src.pyJianYingDraft import ScriptFile, TrackType, EffectSegment, Timerange
 from src.pyJianYingDraft.metadata import VideoSceneEffectType, VideoCharacterEffectType
-from src.utils.draft_cache import DRAFT_CACHE
+from src.utils.draft_cache import DRAFT_CACHE, get_draft
 from exceptions import CustomException, CustomError
 from src.utils import helper
 
@@ -39,7 +39,8 @@ def add_effects(
     logger.info(f"add_effects started, draft_id: {draft_id}, effects count: {len(json.loads(effect_infos) if effect_infos else [])}")
 
     # 1. 校验草稿ID
-    if (not draft_id) or (draft_id not in DRAFT_CACHE):
+    script = get_draft(draft_id)
+    if (not draft_id) or (not script):
         logger.error(f"Invalid draft_id or draft not found in cache: {draft_id}")
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
@@ -51,8 +52,8 @@ def add_effects(
 
     logger.info(f"Parsed {len(effect_items)} effect items")
 
-    # 3. 从缓存中获取草稿
-    script: ScriptFile = DRAFT_CACHE[draft_id]
+    # 3. 从缓存中获取草稿 (already loaded)
+    # script: ScriptFile = DRAFT_CACHE[draft_id]
 
     # 4. 添加特效轨道
     track_name = f"effect_track_{helper.gen_unique_id()}"

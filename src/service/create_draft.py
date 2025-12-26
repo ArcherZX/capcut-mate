@@ -16,7 +16,7 @@ def create_draft(width: int, height: int) -> str:
         height: 草稿高度
     
     Returns:
-        draft_url: 草稿URL
+        draft_id: 草稿ID
 
     Raises:
         CustomException: 草稿创建失败

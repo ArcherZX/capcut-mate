@@ -39,7 +39,6 @@ class TaskStatus(Enum):
 @dataclass
 class VideoGenTask:
     """视频生成任务数据类"""
-    draft_url: str
     draft_id: str
     status: TaskStatus
     created_at: datetime
@@ -68,7 +67,7 @@ class VideoGenTaskManager:
             return
         self._initialized = True
         
-        # 任务存储：{draft_url: VideoGenTask}
+        # 任务存储：{draft_id: VideoGenTask}
         self.tasks: Dict[str, VideoGenTask] = {}
         # 任务队列
         self.task_queue: asyncio.Queue = asyncio.Queue()
@@ -81,35 +80,32 @@ class VideoGenTaskManager:
         
         logger.info("VideoGenTaskManager initialized")
     
-    def submit_task(self, draft_url: str) -> None:
+    def submit_task(self, draft_id: str) -> None:
         """
         提交视频生成任务
         
         Args:
-            draft_url: 草稿URL
+            draft_id: 草稿ID
         """
-        # 提取草稿ID
-        draft_id = helper.get_url_param(draft_url, "draft_id")
         if not draft_id:
-            raise ValueError("无效的草稿URL")
+            raise ValueError("无效的草稿ID")
         
         # 检查是否已有相同草稿的任务在进行
-        if draft_url in self.tasks:
-            existing_task = self.tasks[draft_url]
+        if draft_id in self.tasks:
+            existing_task = self.tasks[draft_id]
             if existing_task.status in [TaskStatus.PENDING, TaskStatus.PROCESSING]:
-                logger.info(f"Task already exists for draft_url: {draft_url}")
+                logger.info(f"Task already exists for draft_id: {draft_id}")
                 return
         
         # 创建新任务
         task = VideoGenTask(
-            draft_url=draft_url,
             draft_id=draft_id,
             status=TaskStatus.PENDING,
             created_at=datetime.now()
         )
         
         # 存储任务
-        self.tasks[draft_url] = task
+        self.tasks[draft_id] = task
         
         # 添加到队列
         asyncio.create_task(self._add_to_queue(task))
@@ -117,29 +113,29 @@ class VideoGenTaskManager:
         # 启动工作线程（如果还没启动）
         self._ensure_worker_running()
         
-        logger.info(f"Task submitted for draft_url: {draft_url}")
+        logger.info(f"Task submitted for draft_id: {draft_id}")
     
     async def _add_to_queue(self, task: VideoGenTask):
         """将任务添加到队列"""
         await self.task_queue.put(task)
-        logger.info(f"Task added to queue: {task.draft_url}")
+        logger.info(f"Task added to queue: {task.draft_id}")
     
-    def get_task_status(self, draft_url: str) -> Optional[Dict[str, Any]]:
+    def get_task_status(self, draft_id: str) -> Optional[Dict[str, Any]]:
         """
-        根据草稿URL获取任务状态
+        根据草稿ID获取任务状态
         
         Args:
-            draft_url: 草稿URL
+            draft_id: 草稿ID
             
         Returns:
             任务状态信息，如果不存在返回None
         """
-        task = self.tasks.get(draft_url)
+        task = self.tasks.get(draft_id)
         if not task:
             return None
         
         return {
-            "draft_url": task.draft_url,
+            "draft_id": task.draft_id,
             "status": task.status.value,
             "progress": task.progress,
             "video_url": task.video_url,

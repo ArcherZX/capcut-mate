@@ -3,7 +3,7 @@ from typing import List, Dict, Any, Tuple, Optional, Literal
 
 from src.utils.logger import logger
 from src.pyJianYingDraft import ScriptFile, TrackType, TextSegment, TextStyle, ClipSettings, Timerange, FontType, TextBorder, TextShadow
-from src.utils.draft_cache import DRAFT_CACHE
+from src.utils.draft_cache import DRAFT_CACHE, get_draft
 from exceptions import CustomException, CustomError
 from src.utils import helper
 from src.schemas.add_captions import ShadowInfo
@@ -90,7 +90,8 @@ def add_captions(
     
     try:
         # 1. 校验草稿ID
-        if (not draft_id) or (draft_id not in DRAFT_CACHE):
+        script = get_draft(draft_id)
+        if (not draft_id) or (not script):
             logger.error(f"Invalid draft_id or draft not found in cache: {draft_id}")
             raise CustomException(CustomError.INVALID_DRAFT_URL)
 
@@ -102,8 +103,8 @@ def add_captions(
 
         logger.info(f"Parsed {len(caption_items)} caption items")
 
-        # 3. 从缓存中获取草稿
-        script: ScriptFile = DRAFT_CACHE[draft_id]
+        # 3. 从缓存中获取草稿 (already loaded)
+        # script: ScriptFile = DRAFT_CACHE[draft_id]
 
         # 4. 添加字幕轨道
         track_name = f"caption_track_{helper.gen_unique_id()}"

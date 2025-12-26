@@ -4,7 +4,7 @@ from typing import Optional
 
 class EasyCreateMaterialRequest(BaseModel):
     """快速创建素材轨道请求参数"""
-    draft_url: str = Field(..., description="目标草稿的完整URL")
+    draft_id: str = Field(..., description="目标草稿ID")
     audio_url: str = Field(..., description="音频文件URL，不能为空或null")
     text: Optional[str] = Field(default=None, description="要添加的文字内容")
     img_url: Optional[str] = Field(default=None, description="图片文件URL")

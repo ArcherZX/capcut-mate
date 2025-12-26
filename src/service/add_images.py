@@ -1,7 +1,7 @@
 from src.utils.logger import logger
 from src.pyJianYingDraft import ScriptFile, trange
 import src.pyJianYingDraft as draft
-from src.utils.draft_cache import DRAFT_CACHE
+from src.utils.draft_cache import DRAFT_CACHE, get_draft
 from exceptions import CustomException, CustomError
 from src.schemas.add_images import SegmentInfo
 import os
@@ -63,7 +63,8 @@ def add_images(
     logger.info(f"add_images started, draft_id: {draft_id}, alpha: {alpha}, scale_x: {scale_x}, scale_y: {scale_y}, transform_x: {transform_x}, transform_y: {transform_y}")
 
     # 1. 校验草稿ID
-    if (not draft_id) or (draft_id not in DRAFT_CACHE):
+    script = get_draft(draft_id)
+    if (not draft_id) or (not script):
         logger.error(f"Invalid draft ID or draft not found in cache, draft_id: {draft_id}")
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
@@ -80,8 +81,8 @@ def add_images(
         raise CustomException(CustomError.INVALID_IMAGE_INFO)
     logger.info(f"Parsed {len(images)} image items")
 
-    # 4. 从缓存中获取草稿
-    script: ScriptFile = DRAFT_CACHE[draft_id]
+    # 4. 从缓存中获取草稿 (already loaded)
+    # script: ScriptFile = DRAFT_CACHE[draft_id]
 
     # 5. 添加图片轨道（明确说明不使用主轨道，并设置合适的渲染层级）
     track_name = f"image_track_{helper.gen_unique_id()}"
