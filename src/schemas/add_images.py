@@ -22,7 +22,7 @@ class SegmentInfo(BaseModel):
 
 class AddImagesResponse(BaseModel):
     """添加图片响应参数"""
-    draft_url: str = Field(default="", description="草稿URL")
+    draft_id: str = Field(default="", description="草稿ID")
     track_id: str = Field(default="", description="视频轨道ID")
     image_ids: List[str] = Field(default=[], description="图片ID列表")
     segment_ids: List[str] = Field(default=[], description="片段ID列表")

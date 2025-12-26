@@ -49,4 +49,4 @@ def create_draft(width: int, height: int) -> str:
     update_cache(draft_id, script)
 
     logger.info(f"create draft success: {draft_id}")
-    return config.DRAFT_URL + "?draft_id=" + draft_id
+    return draft_id

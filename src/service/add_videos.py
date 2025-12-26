@@ -15,7 +15,7 @@ from typing import List, Dict, Any, Tuple, Optional
 
 
 def add_videos(
-    draft_url: str, 
+    draft_id: str, 
     video_infos: str,
     alpha: float = 1.0, 
     scale_x: float = 1.0, 
@@ -27,7 +27,7 @@ def add_videos(
     添加视频到剪映草稿的业务逻辑
     
     Args:
-        draft_url: ""  // [必选] 草稿URL
+        draft_id: ""  // [必选] 草稿ID
         video_infos: [ 
             {
                 "video_url": "https://example.com/video1.mp4", // [必选] 视频文件的URL地址
@@ -49,7 +49,7 @@ def add_videos(
         transform_y: Y轴位置偏移(像素)[可选]，默认值为0
     
     Returns:
-        "draft_url": "https://capcuthelper.dongshangai.com/openapi/capcut-mate/openapi/capcut-mate/v1/get_draft?draft_id=...",
+        "draft_id": "draft_id",
         "track_id": "video-track-uuid",
         "video_ids": ["video1-uuid", "video2-uuid", "video3-uuid"],
         "segment_ids": ["segment1-uuid", "segment2-uuid", "segment3-uuid"],
@@ -59,10 +59,9 @@ def add_videos(
     Raises:
         CustomException: 视频批量添加失败
     """
-    logger.info(f"add_videos, draft_url: {draft_url}, video_infos: {video_infos}, alpha: {alpha}, scale_x: {scale_x}, scale_y: {scale_y}, transform_x: {transform_x}, transform_y: {transform_y}")
+    logger.info(f"add_videos, draft_id: {draft_id}, video_infos: {video_infos}, alpha: {alpha}, scale_x: {scale_x}, scale_y: {scale_y}, transform_x: {transform_x}, transform_y: {transform_y}")
 
-    # 1. 提取草稿ID
-    draft_id = helper.get_url_param(draft_url, "draft_id")
+    # 1. 校验草稿ID
     if (not draft_id) or (draft_id not in DRAFT_CACHE):
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
@@ -110,7 +109,7 @@ def add_videos(
     logger.info(f"draft_id: {draft_id}, video_ids: {video_ids}")
 
     # TODO: 这里还是有点小问题，为什么得到的video_ids与segment_ids的结果一样
-    return draft_url, track_id, video_ids, segment_ids
+    return draft_id, track_id, video_ids, segment_ids
 
 def add_video_to_draft(
     script: ScriptFile,

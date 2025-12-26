@@ -21,8 +21,8 @@ def test_add_videos_with_duration():
             print(create_response.text)
             return
             
-        draft_url = create_response.json()["draft_url"]
-        print(f"Draft created successfully: {draft_url}")
+        draft_id = create_response.json()["draft_id"]
+        print(f"Draft created successfully: {draft_id}")
         
         # 2. 添加视频 - 测试指定duration的情况
         add_videos_url = "https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/add_videos"
@@ -57,7 +57,7 @@ def test_add_videos_with_duration():
         ]
         
         add_videos_data = {
-            "draft_url": draft_url,
+            "draft_id": draft_id,
             "video_infos": json.dumps(video_infos),
             "alpha": 1.0,
             "scale_x": 1.0,
@@ -75,7 +75,7 @@ def test_add_videos_with_duration():
             print(f"Track ID: {result['track_id']}")
             print(f"Video IDs: {result['video_ids']}")
             print(f"Segment IDs: {result['segment_ids']}")
-            print(f"Draft URL: {result['draft_url']}")
+            print(f"Draft ID: {result['draft_id']}")
         else:
             print(f"Failed to add videos: {add_response.status_code}")
             print(add_response.text)

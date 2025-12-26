@@ -3,7 +3,7 @@ from pydantic import BaseModel, Field
 
 class GenVideoRequest(BaseModel):
     """根据草稿导出视频"""
-    draft_url: str = Field(default="", description="草稿URL")
+    draft_id: str = Field(default="", description="草稿ID")
 
 
 class GenVideoResponse(BaseModel):

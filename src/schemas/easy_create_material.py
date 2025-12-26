@@ -16,4 +16,4 @@ class EasyCreateMaterialRequest(BaseModel):
 
 class EasyCreateMaterialResponse(BaseModel):
     """快速创建素材轨道响应参数"""
-    draft_url: str = Field(default="", description="草稿URL")
+    draft_id: str = Field(default="", description="草稿ID")

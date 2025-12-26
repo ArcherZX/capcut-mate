@@ -21,8 +21,8 @@ def test_add_images():
             print(create_response.text)
             return
             
-        draft_url = create_response.json()["draft_url"]
-        print(f"Draft created successfully: {draft_url}")
+        draft_id = create_response.json()["draft_id"]
+        print(f"Draft created successfully: {draft_id}")
         
         # 2. 添加图片
         add_images_url = "https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/add_images"
@@ -52,7 +52,7 @@ def test_add_images():
         ]
         
         add_images_data = {
-            "draft_url": draft_url,
+            "draft_id": draft_id,
             "image_infos": json.dumps(image_infos),
             "alpha": 0.9,
             "scale_x": 1.2,
@@ -73,7 +73,7 @@ def test_add_images():
             print(f"Segment Infos:")
             for seg_info in result['segment_infos']:
                 print(f"  - ID: {seg_info['id']}, Start: {seg_info['start']}, End: {seg_info['end']}")
-            print(f"Draft URL: {result['draft_url']}")
+            print(f"Draft ID: {result['draft_id']}")
         else:
             print(f"Failed to add images: {add_response.status_code}")
             print(add_response.text)

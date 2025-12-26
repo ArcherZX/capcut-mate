@@ -197,7 +197,7 @@ class VideoGenTaskManager:
         """
         # 获取处理锁（确保同时只处理一个任务）
         with self.processing_lock:
-            logger.info(f"Processing task: {task.draft_url}")
+            logger.info(f"Processing task: {task.draft_id}")
             
             # 更新任务状态
             task.status = TaskStatus.PROCESSING
@@ -213,20 +213,20 @@ class VideoGenTaskManager:
                     task.status = TaskStatus.COMPLETED
                     task.video_url = video_url
                     task.progress = 100
-                    logger.info(f"Task completed successfully: {task.draft_url}")
+                    logger.info(f"Task completed successfully: {task.draft_id}")
                 else:
                     # 失败
                     task.status = TaskStatus.FAILED
                     task.error_message = error_message
                     task.progress = 0
-                    logger.error(f"Task failed: {task.draft_url}, error: {error_message}")
+                    logger.error(f"Task failed: {task.draft_id}, error: {error_message}")
                     
             except Exception as e:
                 # 异常
                 task.status = TaskStatus.FAILED
                 task.error_message = str(e)
                 task.progress = 0
-                logger.exception(f"Task exception: {task.draft_url}, error: {e}")
+                logger.exception(f"Task exception: {task.draft_id}, error: {e}")
             
             finally:
                 task.completed_at = datetime.now()

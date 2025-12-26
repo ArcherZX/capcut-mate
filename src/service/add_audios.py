@@ -13,14 +13,14 @@ from typing import List, Dict, Any, Tuple
 
 
 def add_audios(
-    draft_url: str, 
+    draft_id: str, 
     audio_infos: str
 ) -> Tuple[str, str, List[str]]:
     """
     添加音频到剪映草稿的业务逻辑
     
     Args:
-        draft_url: 草稿URL，必选参数
+        draft_id: 草稿ID，必选参数
         audio_infos: 音频信息JSON字符串，格式如下：
         [
             {
@@ -34,19 +34,18 @@ def add_audios(
         ]
         
     Returns:
-        draft_url: 草稿URL
+        draft_id: 草稿ID
         track_id: 音频轨道ID（非主轨道）
         audio_ids: 音频ID列表
 
     Raises:
         CustomException: 音频批量添加失败
     """
-    logger.info(f"add_audios, draft_url: {draft_url}, audio_infos: {audio_infos}")
+    logger.info(f"add_audios, draft_id: {draft_id}, audio_infos: {audio_infos}")
 
-    # 1. 提取草稿ID
-    draft_id = helper.get_url_param(draft_url, "draft_id")
+    # 1. 校验草稿ID
     if (not draft_id) or (draft_id not in DRAFT_CACHE):
-        logger.error(f"Invalid draft URL or draft not found in cache, draft_id: {draft_id}")
+        logger.error(f"Invalid draft ID or draft not found in cache, draft_id: {draft_id}")
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
     # 2. 创建保存音频资源的目录
@@ -94,7 +93,7 @@ def add_audios(
             break
     logger.info(f"Audio track created, draft_id: {draft_id}, track_id: {track_id}")
 
-    return draft_url, track_id, audio_ids
+    return draft_id, track_id, audio_ids
 
 
 def add_audio_to_draft(

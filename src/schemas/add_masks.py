@@ -4,7 +4,7 @@ from typing import List
 
 class AddMasksRequest(BaseModel):
     """添加遮罩请求参数"""
-    draft_url: str = Field(default="", description="草稿URL")
+    draft_id: str = Field(default="", description="草稿ID")
     segment_ids: List[str] = Field(default=[], description="要应用遮罩的片段ID数组")
     name: str = Field(default="线性", description="遮罩类型名称")
     X: int = Field(default=0, description="遮罩中心X坐标（像素）")
@@ -19,7 +19,7 @@ class AddMasksRequest(BaseModel):
 
 class AddMasksResponse(BaseModel):
     """添加遮罩响应参数"""
-    draft_url: str = Field(default="", description="草稿URL")
+    draft_id: str = Field(default="", description="草稿ID")
     masks_added: int = Field(default=0, description="成功添加的遮罩数量")
     affected_segments: List[str] = Field(default=[], description="受影响的片段ID列表")
     mask_ids: List[str] = Field(default=[], description="遮罩ID列表")

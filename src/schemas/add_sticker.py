@@ -3,7 +3,7 @@ from typing import List
 
 class AddStickerRequest(BaseModel):
     """添加贴纸请求参数"""
-    draft_url: str = Field(..., description="草稿URL")
+    draft_id: str = Field(..., description="草稿ID")
     sticker_id: str = Field(..., description="贴纸的唯一标识ID")
     start: int = Field(..., description="贴纸开始时间（微秒）")
     end: int = Field(..., description="贴纸结束时间（微秒）")
@@ -13,7 +13,7 @@ class AddStickerRequest(BaseModel):
 
 class AddStickerResponse(BaseModel):
     """添加贴纸响应参数"""
-    draft_url: str = Field(default="", description="草稿URL")
+    draft_id: str = Field(default="", description="草稿ID")
     sticker_id: str = Field(default="", description="贴纸的唯一标识ID")
     track_id: str = Field(default="", description="轨道ID")
     segment_id: str = Field(default="", description="片段ID")

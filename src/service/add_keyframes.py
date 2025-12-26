@@ -11,14 +11,14 @@ from src.utils import helper
 
 
 def add_keyframes(
-    draft_url: str,
+    draft_id: str,
     keyframes: str
 ) -> Tuple[str, int, List[str]]:
     """
     添加关键帧到剪映草稿的业务逻辑
     
     Args:
-        draft_url: 草稿URL
+        draft_id: 草稿ID
         keyframes: 关键帧信息列表的JSON字符串，格式如下：
             [
                 {
@@ -30,19 +30,18 @@ def add_keyframes(
             ]
     
     Returns:
-        draft_url: 草稿URL
+        draft_id: 草稿ID
         keyframes_added: 添加的关键帧数量
         affected_segments: 受影响的片段ID列表
     
     Raises:
         CustomException: 关键帧添加失败
     """
-    logger.info(f"add_keyframes started, draft_url: {draft_url}, keyframes: {keyframes}")
+    logger.info(f"add_keyframes started, draft_id: {draft_id}, keyframes: {keyframes}")
 
-    # 1. 提取草稿ID
-    draft_id = helper.get_url_param(draft_url, "draft_id")
+    # 1. 校验草稿ID
     if (not draft_id) or (draft_id not in DRAFT_CACHE):
-        logger.error(f"Invalid draft_url or draft not found in cache: {draft_url}")
+        logger.error(f"Invalid draft_id or draft not found in cache: {draft_id}")
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
     # 2. 解析关键帧信息
@@ -125,7 +124,7 @@ def add_keyframes(
     
     logger.info(f"add_keyframes completed - draft_id: {draft_id}, keyframes_added: {keyframes_added}, affected_segments: {affected_segments}, failed_keyframes: {failed_keyframes}")
     
-    return draft_url, keyframes_added, affected_segments
+    return draft_id, keyframes_added, affected_segments
 
 
 def find_segment_by_id(script: ScriptFile, segment_id: str) -> Optional[VisualSegment]:

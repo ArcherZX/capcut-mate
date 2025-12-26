@@ -84,7 +84,7 @@ def easy_create_material(
         logger.info(f"Draft saved successfully")
 
         logger.info(f"easy_create_material completed successfully - draft_id: {draft_id}")
-        return draft_url
+        return draft_id
 
     except Exception as e:
         logger.error(f"Failed to create materials: {str(e)}")

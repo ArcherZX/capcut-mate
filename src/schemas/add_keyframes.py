@@ -4,7 +4,7 @@ from typing import List
 
 class AddKeyframesRequest(BaseModel):
     """添加关键帧请求参数"""
-    draft_url: str = Field(default="", description="草稿URL")
+    draft_id: str = Field(default="", description="草稿ID")
     keyframes: str = Field(default="", description="关键帧信息列表, 用JSON字符串表示")
 
 
@@ -18,6 +18,6 @@ class KeyframeItem(BaseModel):
 
 class AddKeyframesResponse(BaseModel):
     """添加关键帧响应参数"""
-    draft_url: str = Field(default="", description="草稿URL")
+    draft_id: str = Field(default="", description="草稿ID")
     keyframes_added: int = Field(default=0, description="添加的关键帧数量")
     affected_segments: List[str] = Field(default=[], description="受影响的片段ID列表")

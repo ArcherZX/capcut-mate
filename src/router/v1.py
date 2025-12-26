@@ -61,12 +61,12 @@ def create_draft(cdr: CreateDraftRequest) -> CreateDraftResponse:
     """
     
     # 调用service层处理业务逻辑
-    draft_url = service.create_draft(
+    draft_id = service.create_draft(
         width=cdr.width,
         height=cdr.height
     )
 
-    return CreateDraftResponse(draft_url=draft_url, tip_url=config.TIP_URL)
+    return CreateDraftResponse(draft_id=draft_id, tip_url=config.TIP_URL)
 
 @router.post(path="/save_draft", response_model=SaveDraftResponse)
 def save_draft(sdr: SaveDraftRequest) -> SaveDraftResponse:
@@ -74,11 +74,11 @@ def save_draft(sdr: SaveDraftRequest) -> SaveDraftResponse:
     保存剪映草稿 (v1版本)
     """
     # 调用service层处理业务逻辑
-    draft_url = service.save_draft(
-        draft_url=sdr.draft_url,
+    draft_id = service.save_draft(
+        draft_id=sdr.draft_id,
     )
 
-    return SaveDraftResponse(draft_url=draft_url)
+    return SaveDraftResponse(draft_id=draft_id)
 
 @router.post(path="/add_videos", response_model=AddVideosResponse)
 def add_videos(avr: AddVideosRequest) -> AddVideosResponse:
@@ -87,8 +87,8 @@ def add_videos(avr: AddVideosRequest) -> AddVideosResponse:
     """
 
     # 调用service层处理业务逻辑
-    draft_url, track_id, video_ids, segment_ids = service.add_videos(
-        draft_url=avr.draft_url,
+    draft_id, track_id, video_ids, segment_ids = service.add_videos(
+        draft_id=avr.draft_id,
         video_infos=avr.video_infos,
         alpha=avr.alpha,
         scale_x=avr.scale_x,
@@ -97,7 +97,7 @@ def add_videos(avr: AddVideosRequest) -> AddVideosResponse:
         transform_y=avr.transform_y
     )
 
-    return AddVideosResponse(draft_url=draft_url, track_id=track_id, video_ids=video_ids, segment_ids=segment_ids)
+    return AddVideosResponse(draft_id=draft_id, track_id=track_id, video_ids=video_ids, segment_ids=segment_ids)
 
 @router.post(path="/add_audios", response_model=AddAudiosResponse)
 def add_audios(aar: AddAudiosRequest) -> AddAudiosResponse:
@@ -106,12 +106,12 @@ def add_audios(aar: AddAudiosRequest) -> AddAudiosResponse:
     """
 
     # 调用service层处理业务逻辑
-    draft_url, track_id, audio_ids = service.add_audios(
-        draft_url=aar.draft_url,
+    draft_id, track_id, audio_ids = service.add_audios(
+        draft_id=aar.draft_id,
         audio_infos=aar.audio_infos
     )
 
-    return AddAudiosResponse(draft_url=draft_url, track_id=track_id, audio_ids=audio_ids)
+    return AddAudiosResponse(draft_id=draft_id, track_id=track_id, audio_ids=audio_ids)
 
 @router.post(path="/add_images", response_model=AddImagesResponse)
 def add_images(air: AddImagesRequest) -> AddImagesResponse:
@@ -120,8 +120,8 @@ def add_images(air: AddImagesRequest) -> AddImagesResponse:
     """
 
     # 调用service层处理业务逻辑
-    draft_url, track_id, image_ids, segment_ids, segment_infos = service.add_images(
-        draft_url=air.draft_url,
+    draft_id, track_id, image_ids, segment_ids, segment_infos = service.add_images(
+        draft_id=air.draft_id,
         image_infos=air.image_infos,
         alpha=air.alpha,
         scale_x=air.scale_x,
@@ -131,7 +131,7 @@ def add_images(air: AddImagesRequest) -> AddImagesResponse:
     )
 
     return AddImagesResponse(
-        draft_url=draft_url, 
+        draft_id=draft_id, 
         track_id=track_id, 
         image_ids=image_ids, 
         segment_ids=segment_ids, 
@@ -145,8 +145,8 @@ def add_sticker(asr: AddStickerRequest) -> AddStickerResponse:
     """
 
     # 调用service层处理业务逻辑
-    draft_url, sticker_id, track_id, segment_id, duration = service.add_sticker(
-        draft_url=asr.draft_url,
+    draft_id, sticker_id, track_id, segment_id, duration = service.add_sticker(
+        draft_id=asr.draft_id,
         sticker_id=asr.sticker_id,
         start=asr.start,
         end=asr.end,
@@ -156,7 +156,7 @@ def add_sticker(asr: AddStickerRequest) -> AddStickerResponse:
     )
 
     return AddStickerResponse(
-        draft_url=draft_url,
+        draft_id=draft_id,
         sticker_id=sticker_id,
         track_id=track_id,
         segment_id=segment_id,
@@ -294,8 +294,8 @@ def easy_create_material(ecmr: EasyCreateMaterialRequest) -> EasyCreateMaterialR
     """
 
     # 调用service层处理业务逻辑
-    draft_url = service.easy_create_material(
-        draft_url=ecmr.draft_url,
+    draft_id = service.easy_create_material(
+        draft_id=ecmr.draft_id,
         audio_url=ecmr.audio_url,
         text=ecmr.text,
         img_url=ecmr.img_url,
@@ -306,7 +306,7 @@ def easy_create_material(ecmr: EasyCreateMaterialRequest) -> EasyCreateMaterialR
     )
 
     return EasyCreateMaterialResponse(
-        draft_url=draft_url
+        draft_id=draft_id
     )
 
 @router.post(path="/get_text_animations", response_model=GetTextAnimationsResponse)

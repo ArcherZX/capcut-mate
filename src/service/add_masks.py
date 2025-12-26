@@ -9,7 +9,7 @@ from src.utils import helper
 
 
 def add_masks(
-    draft_url: str,
+    draft_id: str,
     segment_ids: List[str],
     name: str = "线性",
     X: int = 0,
@@ -25,7 +25,7 @@ def add_masks(
     向现有草稿中的指定片段添加遮罩效果的业务逻辑
     
     Args:
-        draft_url: 草稿URL，必选参数
+        draft_id: 草稿ID，必选参数
         segment_ids: 要应用遮罩的片段ID数组，必选参数
         name: 遮罩类型名称，默认值："线性"。支持："线性", "镜面", "圆形", "矩形", "爱心", "星形"
         X: 遮罩中心X坐标（像素），默认值：0
@@ -39,7 +39,7 @@ def add_masks(
     
     Returns:
         Tuple[str, int, List[str], List[str]]: 返回元组包含以下信息
-        - draft_url: 草稿URL
+        - draft_id: 草稿ID
         - masks_added: 成功添加的遮罩数量
         - affected_segments: 受影响的片段ID列表
         - mask_ids: 遮罩ID列表
@@ -47,12 +47,11 @@ def add_masks(
     Raises:
         CustomException: 遮罩添加失败
     """
-    logger.info(f"add_masks started, draft_url: {draft_url}, segment_ids: {segment_ids}, mask_name: {name}")
+    logger.info(f"add_masks started, draft_id: {draft_id}, segment_ids: {segment_ids}, mask_name: {name}")
 
-    # 1. 提取草稿ID
-    draft_id = helper.get_url_param(draft_url, "draft_id")
+    # 1. 校验草稿ID
     if (not draft_id) or (draft_id not in DRAFT_CACHE):
-        logger.error(f"Invalid draft_url or draft not found in cache: {draft_url}")
+        logger.error(f"Invalid draft_id or draft not found in cache: {draft_id}")
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
     # 2. 验证片段ID列表
@@ -109,7 +108,7 @@ def add_masks(
 
     logger.info(f"add_masks completed successfully - draft_id: {draft_id}, masks_added: {masks_added}")
     
-    return draft_url, masks_added, affected_segments, mask_ids
+    return draft_id, masks_added, affected_segments, mask_ids
 
 
 def add_mask_to_segment(

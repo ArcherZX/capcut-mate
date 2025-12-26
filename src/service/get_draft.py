@@ -51,16 +51,16 @@ def get_draft(draft_id: str) -> List[str]:
     获取剪映草稿的业务逻辑
     
     Args:
-        draft_url: 草稿URL
+        draft_id: 草稿ID
     
     Returns:
         files: 文件列表
-
+    
     Raises:
         CustomException: 自定义异常
     """
 
-    # 1. 从URL中提取草稿ID
+    # 1. 校验草稿ID
     if not draft_id:
         logger.info("draft_id is empty")
         raise CustomException(CustomError.INVALID_DRAFT_URL)

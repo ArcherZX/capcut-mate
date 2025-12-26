@@ -127,4 +127,4 @@ def add_sticker(
 
     logger.info(f"add_sticker completed successfully - draft_id: {draft_id}, track_id: {track_id}, segment_id: {segment_id}, duration: {duration}")
     
-    return draft_url, sticker_id, track_id, segment_id, duration
+    return draft_id, sticker_id, track_id, segment_id, duration

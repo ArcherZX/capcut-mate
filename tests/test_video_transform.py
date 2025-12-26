@@ -25,8 +25,8 @@ def test_video_transform():
             print(create_response.text)
             return
             
-        draft_url = create_response.json()["draft_url"]
-        print(f"Draft created successfully: {draft_url}")
+        draft_id = create_response.json()["draft_id"]
+        print(f"Draft created successfully: {draft_id}")
         
         # 2. 添加带位置变换的视频
         add_videos_url = "https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/add_videos"
@@ -42,7 +42,7 @@ def test_video_transform():
         ]
         
         add_videos_data = {
-            "draft_url": draft_url,
+            "draft_id": draft_id,
             "video_infos": json.dumps(video_infos),
             "transform_x": 100,  # X轴位置偏移100像素
             "transform_y": -50   # Y轴位置偏移-50像素
@@ -57,7 +57,7 @@ def test_video_transform():
             print(f"Track ID: {result['track_id']}")
             print(f"Video IDs: {result['video_ids']}")
             print(f"Segment IDs: {result['segment_ids']}")
-            print(f"Draft URL: {result['draft_url']}")
+            print(f"Draft ID: {result['draft_id']}")
         else:
             print(f"Failed to add videos: {add_response.status_code}")
             print(add_response.text)

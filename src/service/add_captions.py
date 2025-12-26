@@ -10,7 +10,7 @@ from src.schemas.add_captions import ShadowInfo
 
 
 def add_captions(
-    draft_url: str,
+    draft_id: str,
     captions: str,
     text_color: str = "#ffffff",
     border_color: Optional[str] = None,
@@ -35,7 +35,7 @@ def add_captions(
     批量添加字幕到剪映草稿的业务逻辑
     
     Args:
-        draft_url: 草稿URL
+        draft_id: 草稿ID
         captions: 字幕信息列表的JSON字符串，格式如下：
             [
                 {
@@ -72,7 +72,7 @@ def add_captions(
         bold: 文本加粗开关，默认False
     
     Returns:
-        draft_url: 草稿URL
+        draft_id: 草稿ID
         track_id: 字幕轨道ID
         text_ids: 字幕ID列表
         segment_ids: 字幕片段ID列表
@@ -82,17 +82,16 @@ def add_captions(
         CustomException: 字幕添加失败
     """
     # 记录函数入口参数，便于调试
-    logger.info(f"add_captions started, draft_url: {draft_url}")
+    logger.info(f"add_captions started, draft_id: {draft_id}")
     logger.debug(f"Function parameters - text_color: {text_color}, border_color: {border_color}, "
                  f"alignment: {alignment}, alpha: {alpha}, font: {font}, font_size: {font_size}, "
                  f"scale_x: {scale_x}, scale_y: {scale_y}, transform_x: {transform_x}, transform_y: {transform_y}, "
                  f"style_text: {style_text}, underline: {underline}, italic: {italic}, bold: {bold}, has_shadow: {has_shadow}, shadow_info: {shadow_info}")
     
     try:
-        # 1. 提取草稿ID
-        draft_id = helper.get_url_param(draft_url, "draft_id")
+        # 1. 校验草稿ID
         if (not draft_id) or (draft_id not in DRAFT_CACHE):
-            logger.error(f"Invalid draft_url or draft not found in cache: {draft_url}")
+            logger.error(f"Invalid draft_id or draft not found in cache: {draft_id}")
             raise CustomException(CustomError.INVALID_DRAFT_URL)
 
         # 2. 解析字幕信息
@@ -163,7 +162,7 @@ def add_captions(
 
         logger.info(f"add_captions completed successfully - draft_id: {draft_id}, track_id: {track_id}, captions_added: {len(caption_items)}")
         
-        return draft_url, track_id, text_ids, segment_ids, segment_infos
+        return draft_id, track_id, text_ids, segment_ids, segment_infos
         
     except CustomException:
         # 重新抛出自定义异常

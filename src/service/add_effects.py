@@ -10,14 +10,14 @@ from src.utils import helper
 
 
 def add_effects(
-    draft_url: str,
+    draft_id: str,
     effect_infos: str
 ) -> Tuple[str, str, List[str], List[str]]:
     """
     添加特效到剪映草稿的业务逻辑
     
     Args:
-        draft_url: 草稿URL
+        draft_id: 草稿ID
         effect_infos: 特效信息列表的JSON字符串，格式如下：
             [
                 {
@@ -28,7 +28,7 @@ def add_effects(
             ]
     
     Returns:
-        draft_url: 草稿URL
+        draft_id: 草稿ID
         track_id: 特效轨道ID
         effect_ids: 特效ID列表
         segment_ids: 特效片段ID列表
@@ -36,12 +36,11 @@ def add_effects(
     Raises:
         CustomException: 特效添加失败
     """
-    logger.info(f"add_effects started, draft_url: {draft_url}, effects count: {len(json.loads(effect_infos) if effect_infos else [])}")
+    logger.info(f"add_effects started, draft_id: {draft_id}, effects count: {len(json.loads(effect_infos) if effect_infos else [])}")
 
-    # 1. 提取草稿ID
-    draft_id = helper.get_url_param(draft_url, "draft_id")
+    # 1. 校验草稿ID
     if (not draft_id) or (draft_id not in DRAFT_CACHE):
-        logger.error(f"Invalid draft_url or draft not found in cache: {draft_url}")
+        logger.error(f"Invalid draft_id or draft not found in cache: {draft_id}")
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
     # 2. 解析特效信息
@@ -91,7 +90,7 @@ def add_effects(
 
     logger.info(f"add_effects completed successfully - draft_id: {draft_id}, track_id: {track_id}, effects_added: {len(effect_items)}")
     
-    return draft_url, track_id, effect_ids, segment_ids
+    return draft_id, track_id, effect_ids, segment_ids
 
 
 def add_effect_to_draft(

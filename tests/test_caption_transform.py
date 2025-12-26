@@ -21,8 +21,8 @@ def test_caption_transform():
             print(create_response.text)
             return
             
-        draft_url = create_response.json()["draft_url"]
-        print(f"Draft created successfully: {draft_url}")
+        draft_id = create_response.json()["draft_id"]
+        print(f"Draft created successfully: {draft_id}")
         
         # 2. 添加带位置变换的字幕
         add_captions_url = "https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/add_captions"
@@ -35,7 +35,7 @@ def test_caption_transform():
         ]
         
         add_captions_data = {
-            "draft_url": draft_url,
+            "draft_id": draft_id,
             "captions": json.dumps(captions),
             "text_color": "#ffffff",  # 默认白色文本
             "font_size": 16,
@@ -52,7 +52,7 @@ def test_caption_transform():
             print(f"Track ID: {result['track_id']}")
             print(f"Text IDs: {result['text_ids']}")
             print(f"Segment IDs: {result['segment_ids']}")
-            print(f"Draft URL: {result['draft_url']}")
+            print(f"Draft ID: {result['draft_id']}")
         else:
             print(f"Failed to add captions: {add_response.status_code}")
             print(add_response.text)

@@ -13,7 +13,7 @@ from typing import List, Dict, Any, Tuple
 
 
 def add_images(
-    draft_url: str, 
+    draft_id: str, 
     image_infos: str,
     alpha: float = 1.0, 
     scale_x: float = 1.0, 
@@ -25,7 +25,7 @@ def add_images(
     添加图片到剪映草稿的业务逻辑
     
     Args:
-        draft_url: 草稿URL，必选参数
+        draft_id: 草稿ID，必选参数
         image_infos: 图片信息JSON字符串，格式如下：
         [
             {
@@ -51,7 +51,7 @@ def add_images(
         transform_y: Y轴位置偏移(像素)，默认值为0
     
     Returns:
-        draft_url: 草稿URL
+        draft_id: 草稿ID
         track_id: 图片轨道ID（非主轨道）
         image_ids: 图片ID列表
         segment_ids: 片段ID列表
@@ -60,12 +60,11 @@ def add_images(
     Raises:
         CustomException: 图片批量添加失败
     """
-    logger.info(f"add_images started, draft_url: {draft_url}, alpha: {alpha}, scale_x: {scale_x}, scale_y: {scale_y}, transform_x: {transform_x}, transform_y: {transform_y}")
+    logger.info(f"add_images started, draft_id: {draft_id}, alpha: {alpha}, scale_x: {scale_x}, scale_y: {scale_y}, transform_x: {transform_x}, transform_y: {transform_y}")
 
-    # 1. 提取草稿ID
-    draft_id = helper.get_url_param(draft_url, "draft_id")
+    # 1. 校验草稿ID
     if (not draft_id) or (draft_id not in DRAFT_CACHE):
-        logger.error(f"Invalid draft URL or draft not found in cache, draft_id: {draft_id}")
+        logger.error(f"Invalid draft ID or draft not found in cache, draft_id: {draft_id}")
         raise CustomException(CustomError.INVALID_DRAFT_URL)
 
     # 2. 创建保存图片资源的目录
@@ -128,7 +127,7 @@ def add_images(
     image_ids = [video.material_id for video in script.materials.videos if video.material_type == "photo"]
     logger.info(f"Image track completed, draft_id: {draft_id}, image_ids: {image_ids}")
 
-    return draft_url, track_id, image_ids, segment_ids, segment_infos
+    return draft_id, track_id, image_ids, segment_ids, segment_infos
 
 
 def add_image_to_draft(

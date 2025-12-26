@@ -13,7 +13,7 @@ class ShadowInfo(BaseModel):
 
 class AddCaptionsRequest(BaseModel):
     """批量添加字幕请求参数"""
-    draft_url: str = Field(default="", description="草稿URL")
+    draft_id: str = Field(default="", description="草稿ID")
     captions: str = Field(default="", description="字幕信息列表, 用JSON字符串表示")
     text_color: str = Field(default="#ffffff", description="文本颜色（十六进制）")
     border_color: Optional[str] = Field(default=None, description="边框颜色（十六进制）")
@@ -61,7 +61,7 @@ class SegmentInfo(BaseModel):
 
 class AddCaptionsResponse(BaseModel):
     """添加字幕响应参数"""
-    draft_url: str = Field(default="", description="草稿URL")
+    draft_id: str = Field(default="", description="草稿ID")
     track_id: str = Field(default="", description="字幕轨道ID")
     text_ids: List[str] = Field(default=[], description="字幕ID列表")
     segment_ids: List[str] = Field(default=[], description="字幕片段ID列表")
