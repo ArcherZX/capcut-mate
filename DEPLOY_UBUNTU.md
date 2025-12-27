@@ -228,4 +228,34 @@ git pull
 uv sync
 sudo systemctl restart capcut-mate
 ```
-https://capcuthelper.dongshangai.com/openapi/capcut-mate/v1/get_draft?draft_id=202512181445455eb960a9
+
+---
+
+## 6. 配置定时清理任务
+
+为了防止服务器磁盘被过期的草稿占满，建议配置 cron 定时任务，每小时运行一次清理脚本，自动删除超过 48 小时的草稿。
+
+### 6.1 编辑 Crontab
+
+```bash
+crontab -e
+```
+
+### 6.2 添加定时任务
+
+在打开的编辑器末尾添加以下行（请根据实际部署路径调整）：
+
+```bash
+# 每小时运行一次清理脚本
+0 * * * * /var/www/capcut-mate/.venv/bin/python /var/www/capcut-mate/scripts/cleanup_drafts.py >> /var/www/capcut-mate/scripts/cleanup_cron.log 2>&1
+```
+
+### 6.3 验证
+
+保存退出后，cron 会自动加载新任务。你可以通过以下命令确认：
+
+```bash
+crontab -l
+```
+
+脚本运行日志将保存在 `scripts/cleanup.log` (脚本内部逻辑) 和 `scripts/cleanup_cron.log` (cron执行日志) 中。
