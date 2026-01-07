@@ -273,9 +273,8 @@ class TextSegment(VisualSegment):
     """文本气泡效果, 在放入轨道时加入素材列表中"""
     effect: Optional[TextEffect]
     """文本花字效果, 在放入轨道时加入素材列表中, 目前仅支持一部分花字效果"""
-    
     extra_styles: List[Dict[str, Any]]
-    """额外的文本样式，用于关键词高亮等功能"""
+    """额外的文本样式，用于关键词高亮等特殊样式"""
 
     def __init__(self, text: str, timerange: Timerange, *,
                  font: Optional[FontType] = None,
@@ -307,7 +306,7 @@ class TextSegment(VisualSegment):
 
         self.bubble = None
         self.effect = None
-        self.extra_styles = []  # 初始化额外样式列表
+        self.extra_styles = []
 
     @classmethod
     def create_from_template(cls, text: str, timerange: Timerange, template: "TextSegment") -> "TextSegment":
@@ -316,7 +315,6 @@ class TextSegment(VisualSegment):
                           border=deepcopy(template.border), background=deepcopy(template.background),
                           shadow=deepcopy(template.shadow))
         new_segment.font = deepcopy(template.font)
-        new_segment.extra_styles = deepcopy(template.extra_styles)
 
         # 处理动画等
         if template.animations_instance:
@@ -418,10 +416,8 @@ class TextSegment(VisualSegment):
         }
         
         # 合并基础样式和额外样式
-        styles = [base_style]
-        if self.extra_styles:
-            styles.extend(self.extra_styles)
-
+        styles = [base_style] + self.extra_styles
+        
         content_json = {
             "styles": styles,
             "text": self.text

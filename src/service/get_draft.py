@@ -24,7 +24,7 @@ def gen_download_url(file_path: str) -> str:
 
     # 将系统路径分隔符转换为URL的正斜杠
     relative_path = relative_path.replace(os.sep, "/")
-    
+
     # 拼接URL
     base_url = config.DOWNLOAD_URL.rstrip("/")
     download_url = f"{base_url}/{relative_path}"
@@ -55,7 +55,7 @@ def get_draft(draft_id: str) -> List[str]:
     
     Returns:
         files: 文件列表
-    
+
     Raises:
         CustomException: 自定义异常
     """

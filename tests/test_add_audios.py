@@ -29,23 +29,23 @@ def test_add_audios():
         audio_infos = [
             {
                 "audio_url": "https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3",
-                "duration": 10000000,  
+                "duration": 10000000,
                 "start": 0,
-                "end": 5000000, 
+                "end": 5000000,
                 "volume": 0.8,
                 "audio_effect": "reverb"
             },
             {
                 "audio_url": "https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3",
-                "duration": 15000000,  
-                "start": 5000000, 
-                "end": 10000000,  
+                "duration": 15000000,
+                "start": 5000000,
+                "end": 10000000,
                 "volume": 1.0
             },
             {
                 "audio_url": "https://ve-template-0920.oss-cn-shanghai.aliyuncs.com/uploads/1752207976590_oihrjdq8s3f.mp3",
-                "start": 10000000, 
-                "end": 15000000,    
+                "start": 10000000,
+                "end": 15000000,
                 "volume": 0.5
             }
         ]
